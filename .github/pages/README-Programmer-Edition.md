@@ -16,6 +16,19 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 11 月 29 号添加
+
+#### 上线搭子 - [GitHub](https://github.com/mclamee)
+* :white_check_mark: [上线搭子 Lite](https://github.com/mclamee/ship-buddy)：本地运行的 App 提审预检工具，给出权限、订阅等常见问题的代码位置；另可定位国区 AI 声明需要核对的模型和分享入口。两个 Python 脚本免费开源，无需注册或上传项目，可装进编程 Agent - [国区与海外模型同时出现时的可运行示例](https://github.com/mclamee/ship-buddy/tree/master/examples/china-filing)
+
+### 2026 年 11 月 28 号添加
+
+#### Exam Cram Coach 团队 - [GitHub](https://github.com/ZeKaiNie/universal-examprep-skill)
+* :white_check_mark: [期末极速备考教练](https://github.com/ZeKaiNie/universal-examprep-skill)：装进 Claude Code、Codex、Cursor 等编程智能体的复习技能，用你自己的课件、作业和往年卷一道一道讲题，每道解答从公式表写起，讲完出一道只改一个条件的变形题，再逐行对照得分步骤检查你的答案；句句标出处，离线运行，免费开源
+
+#### Qiaohan - [GitHub](https://github.com/porcelaintech)
+* :white_check_mark: [Pararepo](https://github.com/porcelaintech/pararepo-releases)：在同一仓库并行使用多个编程 Agent 时，每项任务在独立 Git 工作树中完成；在 Mac 看板上核对哪些改动已经接收，在原对话查看结果；支持 Apple 芯片 Mac，提供简体中文和英文版本 - [当前版本与安装说明](https://github.com/porcelaintech/pararepo-releases/releases/tag/v0.2.0)
+
 ### 2026 年 11 月 27 号添加
 
 #### Jerry - [Github](https://github.com/jerry-token)

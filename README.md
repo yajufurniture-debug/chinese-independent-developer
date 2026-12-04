@@ -24,6 +24,35 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 4 号添加
+
+#### frank(上海) - [GitHub](https://github.com/fxxqq)
+* :white_check_mark: [袋码刷题](https://v5pc.com)：程序员面试刷题工具，覆盖前端、后端，leetcode等面试知识点，支持顺序/随机/专项练习、个人题库收录真题、AI 解析讲解与码豆打卡激励，网页打开即用，免费无需注册
+
+#### willump- - [Github](https://github.com/2017303100)
+* :white_check_mark: [帧灵 FrameSprite](https://cn.framesprite.com/)：面向 2D 独立游戏开发者与美术的 AI 序列帧动画与透明精灵图生成器，上传单张角色图即可生成走/跑/攻击等 14 种动作序列并自动色键抠图，导出 Unity/Godot/Cocos 可用的透明 PNG 序列、GIF 与 Sprite Sheet（注册送 30 免费积分，内置免费切图与 2D Tilemap 工具） - [国际站](https://www.framesprite.com/)
+
+#### hehehai - [Github](https://github.com/hehehai)
+* :white_check_mark: [JLPT Read](https://jlptread.com/zh)：日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅
+
+#### ryan - [Github](https://github.com/Nanshanelectrician)
+* :white_check_mark: [MarkTruth](https://marktruth.com/)：在浏览器里清除自己图片的 SynthID 隐形水印，七阶段 GPU 重绘，约一分钟一张，保留九成以上画质，可用 Google 官方工具自行验证
+
+#### Chris - [Github](https://github.com/zqfgyshj1992-web)
+* :white_check_mark: [EarDub](https://www.eardub.com/zh)：YouTube 配音插件，把外语视频实时配成中文等 75+ 种语言，300+ 种自然 AI 声音跟着原说话人同步；也支持 Udemy、Coursera、B 站等大多数视频网站，Chrome / Edge / Firefox 可用，安卓可通过 Firefox 或 Edge 使用，有免费版
+
+#### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
+* :white_check_mark: [StepCast](https://stepcast.meloza.app)：交互式操作教程与问题复现步骤录制工具，点击操作 15 秒自动生成带 2 倍局部放大镜的交互指南、1280px 步骤长图与矢量 PDF，支持敏感信息本机打码，数据不上传云端；提供 macOS、Windows 客户端及 Chrome / Firefox 扩展，基础版免费免注册，Pro 版 $9/月或 $69/年 - [开源仓库](https://github.com/zhanghucheng/stepcast)
+
+#### Zane - [Github](https://github.com/madebyzan)
+* :white_check_mark: [Knovum](https://github.com/madebyzan/knovum)：以本地数据为核心的 AI 知识工作空间桌面 App，把笔记、网页、文档、视频和录音收进一个视觉空间，AI 回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，免费开源无需注册，支持 macOS 和 Windows，暂不支持 Linux
+
+#### Aster110 - [GitHub](https://github.com/Aster110)
+* :white_check_mark: [Personalized Songs](https://personalizedsongs.app/)：写下对方名字和你们的故事，生成一首原创定制歌曲当礼物；歌词免费可改、不填邮箱，90 秒试听通常免费，满意再一次性 $5.99 下载两版完整歌曲
+* :white_check_mark: [Santa Call](https://santacall.app/)：给孩子做一段会叫出名字的圣诞老人语音祝福，免注册约 20 秒出免费试听，满意再一次性 $5.99 起下载 WAV；不打电话、不装 App，支持英语和西班牙语
+* :white_check_mark: [ChatExhibit](https://chatexhibit.app/)：把 WhatsApp、iMessage、Telegram、Instagram、Messenger 导出的聊天记录转成带编号的 PDF，语音消息原位转写，附附件索引和原文件 SHA-256，方便交给律师、房东或 HR；预览和前 3 条语音免费，完整导出每个聊天 $4.99
+* :white_check_mark: [GPT Watermark Remover](https://gptwatermarkremover.app/)：在浏览器里找出并删除 AI 文本里的隐形 Unicode 字符（零宽空格、窄不换行空格等），逐个列出删了什么、标出原位置，不改写正文；单次 3,000 字符内免费
+
 ### 2026 年 12 月 3 号添加
 
 #### yasuperstar8 - [GitHub](https://github.com/yasuperstar8)
@@ -4480,48 +4509,6 @@
 
 #### 袁慠棱 - [Github](https://github.com/alengYuan)
 * :white_check_mark: [Rhythm (聆声)](https://aleng-yuan.itch.io/slothindie-rhythm)：适合在 Windows 上进行后台播放的简易本地音乐播放器
-
-### 2026 年 3 月 2 号添加
-#### 我是欧阳 - [Github](https://github.com/iamouyang21)
-* :white_check_mark: [Nano Banana 2](https://nanobanana-2.xyz)：AI 生图工具，Nano Banana 2 是面向设计师、运营和内容创作者的在线 AI 生图工具，支持「预设工坊 + 自由创作」双模式，内置多种风格模板与 50+ 涂鸦字体，输入文字即可快速生成高质量图片；同时支持多语言文字渲染、参数可调、浏览器即开即用。最新上线的批量生图功能可一次生成多张或多版本图片，适合海报、电商素材和社媒内容的规模化生产，显著提升出图效率
-
-### 2026 年 3 月 1 号添加
-#### hanshs474 - [Github](https://github.com/hanshs474)
-* :white_check_mark: [nano banana2](https://www.ainanobanana2.pro)：AI 图片生成工具，支持 Nano Banana 系列模型
-
-#### mundane - [Github](https://github.com/mundane799699)
-* :white_check_mark: [aihugvideo.app](https://aihugvideo.app)：AI Hug 是最好的 AI 拥抱视频生成网站🤗，可以在几分钟内轻松构建您的 AI 拥抱视频
-
-#### sonicker(上海) - [GitHub](https://github.com/cursorzephyr002-lgtm)
-* :white_check_mark: [Sonicker](https://www.sonicker.com)：AI 语音克隆平台，3 秒克隆任何声音，保留情感和口音。支持中英日韩等 10 种语言的语音合成，提供 50+ 预设声音库和 AI 声音设计功能
-
-#### kristoff
-* :white_check_mark: [Nano Banana AI](https://nano-banana.love/)：AI 生图工具
-
-#### ZhuccIvan - [Github](https://github.com/ZhuccIvan)
-* :white_check_mark: [ShopAI](https://vipvan.cc/shop-ai)：生成电商详情图，简化商家操作复杂度
-
-### 2026 年 2 月 28 号添加
-
-#### azt1112 - [Github](https://github.com/azt1112)
-* :white_check_mark: [Seedance 2 Pro](https://seedance2pro.pro/)：多模态 AI 视频生成平台。支持文本+多张图片+视频+音频参考同时输入，实现角色一致性、多镜头叙事、音频同步动作、精准镜头控制。几分钟生成商业级短视频，适合营销、电商、社交媒体、品牌故事、预可视化等高频内容创作需求。比传统文生视频更可控、更接近导演级表达
-
-#### yuhoayu-arch - [Github](https://github.com/yuhoayu-arch)
-* :white_check_mark: [Speakoala](https://speakoala.com/zh)：集“全格式兼容、超自然人声、沉浸式听感”于一体的智能语音助手，能将网页、邮件及 PDF/Word 等本地文档一键转化为媲美真人的多国语言朗读，配合词级高亮同步、背景白噪音及最高 4 倍速调节，解放用户双眼，让深度阅读在通勤、家务或健身的碎片化场景中焕发新生
-
-#### Cyan (北京) - [Github](https://github.com/ShaodongDev)
-* :white_check_mark: [DingTou APP](https://dingtouapp.org/)：美股/ A 股基金定投计算器，个人投资理财工具，给大家资金出海提供一条路径。主要功能是回测美股和 A 股基金的投资，以及可视化收益，用于对比和复盘决策 - [更多介绍](https://dingtouapp.org/about)
-
-### 2026 年 2 月 27 号添加
-
-#### emptykid(北京) - [GitHub](https://github.com/emptykid)
-* :white_check_mark: [打字鸭](https://www.daziya.com)：免费中文打字练习在线平台，提供3000+的盲打课程，科学的打字课程设计，拼音输入法、汉语拼音、诗词歌赋、经典名著、背英文单词、知识百科，练习打字同时收获更多，结合趣味化教学体验。
-
-#### AlvyVV - [GitHub](https://github.com/AlvyVV)
-* :white_check_mark: [MemoTune](https://memotune.com)：AI 音乐生成工具，支持文字转歌曲、歌词转歌曲，并提供 AI 人声生成、声音模型训练、AI Cover 等功能。 用 AI 把你的文字或歌词变成完整的歌曲，免费开始，无需信用卡。支持 10+ 音乐风格（流行、说唱、R&B、民谣、摇滚、电子等）。支持中文、英文、日语、韩语等 10+ 语言。可训练专属 AI 声音模型。
-
-#### sonicker(上海) - [GitHub](https://github.com/cursorzephyr002-lgtm)
-* :white_check_mark: [Sonicker](https://www.sonicker.com)：AI 语音克隆平台，3 秒克隆任何声音，完美保留情感和口音。支持中英日韩等 10 种语言的语音合成，提供 50+ 预设声音库和 AI 声音设计功能，免费开始使用。
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

@@ -16,6 +16,19 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 4 号添加
+
+#### GHSaiMo - [GitHub](https://github.com/GHSaiMo)
+* :white_check_mark: [Multigravity](https://multigravity.app/zh.html)：Google Antigravity 开源原生移动伴侣，电脑端运行单文件 Go 网关 `mgy` 经本地 ConnectRPC 直连与零知识端到端加密中继，手机端支持 iOS 灵动岛一键审批、APNs 推送、Swarm 蜂群拓扑与 5h/每周配额看板，内置免配对离线演示模式（iOS 仅海外区 App Store，另有 TestFlight 与 Android Releases APK） - [GitHub](https://github.com/GHSaiMo/antigravity-mobile)
+
+#### Horace Maxwell - [GitHub](https://github.com/Horace-Maxwell)
+* :white_check_mark: [FactPack](https://github.com/Horace-Maxwell/factpack)：自托管的每日新闻简报 Agent，每晚读约 400 个信息来源，由大模型筛选并写成一份短简报，发送前用 Python 代码逐条核对数字和引语、删掉没有依据的内容；可推送到飞书、企业微信、钉钉、Telegram、Discord，也能用 GitHub Actions 免服务器每天运行，Apache-2.0 开源 - [在线演示](https://horace-maxwell.github.io/factpack/)
+
+#### Tsonglew(杭州) - [GitHub](https://github.com/tsonglew)
+* :white_check_mark: [dutis](https://github.com/tsonglew/dutis)：macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务 - [官网](https://tsonglew.github.io/dutis/zh-cn/)
+* :white_check_mark: [adhd-md](https://github.com/tsonglew/adhd-md)：Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用 - [官网](https://tsonglew.github.io/adhd-md/)
+* :white_check_mark: [git-repo-chronicle](https://github.com/tsonglew/git-repo-chronicle)：把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书
+
 ### 2026 年 12 月 3 号添加
 
 #### lixiaoyao8088 - [GitHub](https://github.com/lixiaoyao8088)

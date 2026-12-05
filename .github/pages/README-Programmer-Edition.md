@@ -16,6 +16,27 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 5 号添加
+
+#### challmy - [GitHub](https://github.com/challmy)
+* :white_check_mark: [Sharkode 沙扣](https://shark.imutoj.cn)：在 Mac 或 Windows 安装桌面端，用 iPhone 扫码绑定；离开书桌后仍能看终端输出、按住说话给电脑上的 AI 发指令，也能用触摸板和键盘改字 - [美区 App Store](https://apps.apple.com/us/app/id6842548275)
+
+#### 蓝色 - [GitHub](https://github.com/blue-idea)
+* :white_check_mark: [LiorUI](https://github.com/blue-idea/liorui/releases)：本地优先的 AI 界面生成桌面工具，一句话或一张截图生成可运行的 React / Next.js / Expo 项目；改样式时点预览里的元素直接定位到源码行号，每次迭代自动打本地 Git 快照可回滚，模型用自己的 Key（OpenAI / DeepSeek / Ollama），项目文件全在本机，免费 - [更多介绍](https://github.com/blue-idea/liorui)
+
+#### Hirasawa_Yui - [GitHub](https://github.com/CyberYui)
+* :white_check_mark: [Ulanzi-YuiWeather](https://github.com/CyberYui/Ulanzi-YuiWeather)：Ulanzi Deck 键面天气插件 —— 键面两行显示「天气 · 城市」和温度，设置页给完整预报；用 Open-Meteo，不需要 API key，内置 352 城市离线表（支持中文/拼音/首字母搜索），断网也能定位
+* :white_check_mark: [dsh-workspace-isolate](https://github.com/CyberYui/dsh-workspace-isolate)：给 DeepSeek Harness 的插件开关加上「工作区」这一级 —— 侧边栏面板列出每个工作区实际在用的插件与技能，勾掉就只在这个工作区关掉，实时生效、不写配置、不用重启
+
+#### XingLingQAQ - [Github](https://github.com/XingLingQAQ)
+* :white_check_mark: [Uptime Polaris](https://github.com/XingLingQAQ/UptimePolaris)：开源的多合一监控面板与状态页，把网站/服务监控（15+ 协议、多节点共识）、主机探针（CPU/GPU/Docker/月度流量账单）、AI 接口流式测速和公开状态页订阅整合在一个面板里，可 Docker 或 Go 单文件自建，也能部署到 Cloudflare Workers + D1 免费托管，MIT 开源 - [在线演示](https://xinglingqaq.github.io/UptimePolaris/)
+
+#### 李冠翰（台湾） - [Github](https://github.com/guanhanli37-del)
+* :white_check_mark: [云起 Claude Code 远程开发电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_1c7)：浏览器打开即用的 Linux 云桌面，预装 Claude Code、VS Code、Chrome 和拼音输入法，Claude 账号需自备，每人独立账号、文件和 ~/.claude 记忆不丢，出口为台湾家庭宽带 IP；电脑、手机、平板浏览器接着用同一个桌面，免费试用 3 小时，¥20/月起
+
+#### alisen39 - [Github](https://github.com/alisen39)
+* :white_check_mark: [WhatsHot](https://github.com/alisen39/whatshot)：开源热榜聚合服务（Python），把 400 多个网站的热搜、快讯和金价整理成同一种格式，可用命令行、JSON 接口和 RSS 读取，也能接入 AI 助手（MCP），可自行部署
+
 ### 2026 年 12 月 4 号添加
 
 #### GHSaiMo - [GitHub](https://github.com/GHSaiMo)
@@ -275,7 +296,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [gh-pull](https://github.com/shiqicao/gh-pull)：免费、MIT 开源的 GitHub CLI 扩展，在本地浏览器中集中查看多个仓库的 PR，保存搜索与分组，查看堆叠 PR 依赖、CI 状态和已解决／总评审线程数 - [演示视频](https://youtu.be/4LBga5H5Wwk)
 
 #### YKLovePython - [GitHub](https://github.com/YKLovePython)
-* :white_check_mark: [halfsize](https://github.com/YKLovePython/halfsize)：开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 20 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用 - [更多介绍](https://github.com/YKLovePython/halfsize#readme)
+* :white_check_mark: [halfsize](https://github.com/YKLovePython/halfsize)：开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 18 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用 - [更多介绍](https://github.com/YKLovePython/halfsize#readme)
 
 #### 王乐
 * :white_check_mark: [小羊Plus](https://xiaoyangplus.com/)：国内 ChatGPT 代充平台，支持使用 Account ID 充值，无需账号密码，无需验证码，可开正规公司发票，充值失败全额退款
@@ -664,7 +685,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 9 月 6 号添加
 
 #### Tony Chen - [Github](https://github.com/zhiqingchen)
-* :white_check_mark: [RunWhale](https://github.com/zhiqingchen/RunWhale)：基于 DeepSeek Harness 的开源手机 AI 编程工具，描述需求后生成或修改 Web / Expo 项目，并在同一部手机上预览；支持导入 Git 仓库 - [iOS 下载](https://apps.apple.com/app/id6807644595)
+* :white_check_mark: [RunWhale](https://github.com/zhiqingchen/RunWhale)：基于 DeepSeek Harness 的开源手机 AI 编程工具，描述需求后生成或修改 Web / Expo 项目，并在同一部手机上预览；支持导入 Git 仓库
 
 ### 2026 年 9 月 3 号添加
 

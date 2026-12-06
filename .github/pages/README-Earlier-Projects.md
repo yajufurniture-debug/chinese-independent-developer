@@ -6,6 +6,79 @@
 
 ---
 
+### 2026 年 3 月 30 号添加
+
+#### jeffreys-cat - [Github](https://github.com/jeffreys-cat)
+* :white_check_mark: [Dory](https://github.com/dorylab/dory)：现代化、AI 原生的数据工作台，支持 MySQL、Postgres、SQLite、Clickhouse 等，Dbeaver / Navicat 替换
+
+#### Locke
+* :white_check_mark: [TesLyr](https://teslyr.com)：基于网页的实时同步歌词显示，适用于特斯拉触摸屏，可在驾驶时使用，支持几乎所有音乐源，包括原生 Spotify、Apple Music、Tidal、USB 驱动器和蓝牙音频。
+
+#### businesszh - [Github](https://github.com/businesszh)
+* :white_check_mark: [UNI-1](https://uni-1.org/)：Luma AI 的统一推理与视觉想象模型，从一个逻辑大脑中生长出“心灵之眼”
+
+#### Windyan(深圳）-[Github](https://github.com/windyan233)
+* :white_check_mark: [ThumbnailMaker](https://thumbnail-maker.com)：帮助视频创作者生成高点击率的封面图
+
+#### 小鹿(旅居中)
+* :white_check_mark: [IdeaFit](https://smallbusinessideas.co)：帮你找到真正符合你的预算、时间和技能的小企业创业点子
+
+#### Gingiris - [Github](https://github.com/Gingiris)
+* :white_check_mark: [Gingiris Growth Tools](https://github.com/Gingiris/growth-tools)：出海增长工具集合，涵盖KOL管理、SEO工具、Reddit增长、UGC管理、社媒触达等
+
+#### imsg - [Github](https://github.com/imsg)
+* :white_check_mark: [Tooluck.org](https://www.tooluck.org)：AI 工具导航站，AI自动填写功能，免费收录，帮助新AI网站提升SEO权重
+
+#### xixihhhh - [Github](https://github.com/xixihhhh)
+* :white_check_mark: [OpeniLink Hub](https://github.com/openilink/openilink-hub)：基于微信 iLink 协议的开源消息管理平台，支持接入大模型实现自动回复、应用市场安装功能、消息桥接多平台、远程操控及多语言 SDK。
+
+#### yanglian(珠海) - [Github](https://github.com/lian-yang)
+* :white_check_mark: [LTools](https://github.com/lian-yang/ltools)：基于 Wails v3 的插件化跨平台桌面工具箱，集成计算器、剪贴板管理、截图、JSON 编辑、音乐播放器、图片处理等实用工具
+
+### 2026 年 3 月 27 号添加
+
+#### Yaou(上海) - [Github](https://github.com/nogeek-net)
+* :white_check_mark: [工具导航站](https://tooldisk.com/)：展示各种各样的工具
+
+#### bytevirts - [Github](https://github.com/bytevirts)
+* :white_check_mark: [Qwen Image Edit](https://qwen-image-edit.com)：AI 图像编辑工具，支持文本指令编辑、照片修复、去水印、专业头像生成和多图像处理
+
+#### 刀刀- [Github](https://github.com/sfss5362)
+* :white_check_mark: [iSnapture](https://apps.apple.com/app/isnapture/id6760424418)：macOS 截图与标注工具，支持长截图、录屏、马赛克等标注（仅美区/台区上架）
+
+#### jsxyzb - [Github](https://github.com/jsxyzb)
+* :white_check_mark: [VideoFlux](https://videoflux.video): AI 视频生成平台，支持文本生成视频、图片生成视频及多种创作模式，适用于营销视频、社媒内容、产品演示和创意短片制作，帮助用户快速产出高质量视频内容
+
+#### Xavier Zhou - [Github](https://github.com/AsaZhou923)
+* :white_check_mark: [PicSpeak](https://www.picspeak.art)：基于 AI 的摄影点评 Web 应用，上传一张照片，几秒钟内即可获得对构图、光线与色彩的专业分析，同时可以向社区展示你的优秀作品。
+
+### 2026 年 3 月 25 号添加
+
+#### DieselNiu - [Github](https://github.com/DieselNiu)
+* :white_check_mark: [Movart.ai](https://movart.ai/)：AI 驱动的视频生成与动态艺术创作平台。支持将静态图片、文本提示转化为高质量动态视频。内置多种艺术风格模板，提供运动控制和帧级调整功能。在浏览器内完成视觉叙事，适用于社交媒体营销、动画制作及个人艺术创作
+
+#### iaminyu - [Github](https://github.com/iaminyu)
+* :white_check_mark: [LiveTalk Translate](https://livetalktranslate.com/)：针对面对面交流场景的语音翻译工具，提供比 Google Translate 更准确、交互更方便的语音翻译体验，支持深度交流
+* :white_check_mark: [MatchMyType](https://matchmytype.org/)：基于 MBTI 理论，提供不同人格类型的人在恋爱、职场、交友中相处的分析和建议，并提供免费的MBTI分析报表
+
+#### yvonuk - [推特](https://x.com/mcwangcn)
+* :white_check_mark: [ChatBYOK.com](https://chatbyok.com)：提供原生 ChatGPT 体验的 Telegram 机器人，支持多模态输入（文字/图片/文件）、实时搜索、生图/修图、PDF 输出
+
+#### Moresl - [Github](https://github.com/Moresl)
+* :white_check_mark: [CCHub](https://github.com/Moresl/cchub)：Claude Code 生态管理平台，支持 MCP 服务器管理、Skill 技能管理、多配置切换、自定义 Slash Command 等功能，基于 Tauri v2 构建的桌面应用
+
+#### 超能刚哥 - [Github](https://github.com/margox)
+* :white_check_mark: [订阅宝](https://apps.apple.com/cn/app/id6759794831)：iOS纯原生风格且功能完备的一站式订阅服务管理应用，提供数据分析、到期/续期提醒、桌面小组件等实用功能。
+* :white_check_mark: [重要日子](https://apps.apple.com/cn/app/id6759002825)：极简舒适风格的倒数日管理App，仅包含管理重要日期的核心功能，没有其他乱七八糟的功能。
+
+#### coderstartup - [Github](https://github.com/coderstartup)
+* :white_check_mark: [ReelsMakerAI](https://reelsmakerai.com/)：AI驱动的短视频自动生成工具，支持创建TikTok、Instagram Reels和YouTube Shorts的无人出镜视频，提供多语言AI语音、自动编辑和高清无水印导出
+
+### 2026 年 3 月 24 号添加
+
+#### simple-Jian-tw - [Github](https://github.com/simple-Jian-tw)
+* :white_check_mark: [AnimeGen](https://animegen.ai/)：AI 照片转动漫工具，可将肖像、自拍、宠物或旅行照片转换为多种动漫风格，快速生成可下载结果，适用于头像、社交媒体帖子和创意项目。
+
 ### 2026 年 3 月 23 号添加
 
 #### Miracle(杭州) - [Github](https://github.com/zhoulianbo)

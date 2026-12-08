@@ -2,6 +2,25 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 8 号添加
+
+#### clxfff - [GitHub](https://github.com/clxfff)
+* :white_check_mark: [Quiz Lantern 七宗罪测试](https://quizlantern.com/zh)：回答 21 道日常习惯题即可查看七项得分，下载结果卡，还可以和朋友并排比较两人的结果，手机浏览器打开就能玩
+
+#### Henry Zhang - [GitHub](https://github.com/hongcsd)
+* :white_check_mark: [Cat Sudoku 在线撸猫](https://catsudoku.org/)：浏览器里摸麻薯、听呼噜、梳毛和喂小鱼。免费免登录，解开彩色格子的猫咪数独还能领养另外 14 只猫
+
+#### 王二火大 - [GitHub](https://github.com/huangkaoya)
+* :white_check_mark: [网页版尤里的复仇](https://youlidefuchou.com/)：浏览器即时战略游戏项目，支持单机遭遇战、多人联机和导入已有游戏资源 - [网页版玩法指南](https://youlidefuchou.com/web-play-guide)
+
+### 2026 年 12 月 7 号添加
+
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [FlankTactics](https://flanktactics.com/)：免费免安装网页版 Stratego 暗棋对战与单人 Signal Run 战术小游戏（含双人好友房、规则与开局布阵指南）
+
+#### shancha - [GitHub](https://github.com/JeffShanCha)
+* :white_check_mark: [Catplay · 摸摸自家猫](https://catplay.games/)：网页摸猫小游戏，选一张自家猫的照片，标出它最喜欢被挠的位置，用手指或鼠标轻抚就会冒出爱心，还可以打开呼噜声。照片只留在当前标签页
+
 ### 2026 年 12 月 5 号添加
 
 #### blowxian - [Github](https://github.com/blowxian)

@@ -26,6 +26,21 @@
 
 ### 2026 年 12 月 8 号添加
 
+#### pwu2775-dev - [GitHub](https://github.com/pwu2775-dev)
+* :white_check_mark: [GGIP](https://ggip.dpdns.org/)：全球地理情报地图，把航班、船舶、地震、气象、电网和新闻放到同一张二维地图和三维地球上，还能拉远看太阳系；网页演示免安装，Windows 版可在[微软商店](https://apps.microsoft.com/detail/9N6HH77N1RQT)免费下载，GPLv3 开源 - [开源仓库](https://github.com/pwu2775-dev/Global-Geospatial-Intelligence-Platform)
+
+#### suka233 - [GitHub](https://github.com/suka233)
+* :white_check_mark: [积木远程 KubeDesk](https://desk.usekube.com/)：开源的远程桌面，端到端加密，打开就能用，也可以自己搭服务器；控制 Mac 时，对方屏幕会跟着你的窗口变成同样大小，两边不留黑边 - [开源仓库](https://github.com/suka233/kubedesk)
+
+#### 穆超 - [Github](https://github.com/Markmu)
+* :white_check_mark: [7 Sins & Virtues](https://7sinsandvirtues.com/)：英文七宗罪人格测验站，28 题同时测七宗罪与七美德并给出 14 项独立分数和雷达图，另有 21 题七美德测验；免费无需注册，答题在浏览器本地计分不上传
+
+#### WUY165 - [GitHub](https://github.com/WUY165)
+* :white_check_mark: [Monlight Studio](https://wuy165.github.io/monlight/)：Windows 全局鼠标光学星沙特效与桌面萌宠工具，内置 192 款纯代码手绘光效与合成音效，便携压缩包仅约 1.6 MB，默认开启办公专注护盾与全屏游戏自动暂停，打开网页即可免安装试玩全部特效，MIT 开源 - [GitHub 仓库](https://github.com/WUY165/monlight)
+
+#### jinxi12ss-cmyk - [GitHub](https://github.com/jinxi12ss-cmyk)
+* :white_check_mark: [MakeMemeVideo](https://makememevideo.com/)：在线 AI 梗视频制作网站，挑选现成热门梗模板并加入 1–3 张照片，就能生成适配 TikTok、Instagram Reels 和 YouTube Shorts 的竖版梗视频，也能把照片变成 AI 视频内容
+
 #### 晴梢项目方
 * :clock8: [晴梢](https://solo.xin/product/1961)：面向吃喝玩乐的 AI 应用，目前从餐饮做起，可以用店名或关键词找餐馆、筛选候选并查看店铺详情；产品形态为微信小程序，链接是微信扫码访问引导页
 
@@ -53,7 +68,6 @@
 
 #### g-dxw - [GitHub](https://github.com/g-dxw)
 * :white_check_mark: [TraceBloom · 最美轨迹](https://trace-bloom.cqaiclub.online/)：轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)
-
 
 ### 2026 年 12 月 7 号添加
 
@@ -702,7 +716,7 @@
 * :white_check_mark: [MFXGJ 免费小工具](https://ducheng980-coder.github.io/)：免费在线工具集合，35 个工具：个税（五险一金）、贷款、复利计算，字数统计、JSON 格式化、图片压缩、二维码生成等，免注册、手机可用，所有处理都在浏览器本地完成不上传
 
 #### SN0VV - [GitHub](https://github.com/SN0VV0511)
-* :white_check_mark: [SN0VV CITY](https://www.sn0vv.top/)：可以在浏览器里漫游的 3D 滨海城市，点击建筑探索里面的项目，还能坐 08 号楼「技术手稿馆」的电梯，翻看架构笔记和 LoRA 指南
+* :white_check_mark: [SN0VV CITY](https://www.sn0vv.top/)：可以在浏览器里漫游的 3D 滨海城市，点击建筑探索里面的项目，还能坐 08 号楼「技术手稿馆」的电梯，翻看架构笔记和 LoRA 指南 - [源码](https://github.com/SN0VV0511/web-luodi)
 
 #### shil630 - [GitHub](https://github.com/shil630)
 * :white_check_mark: [Thesisee 持见](https://thesisee.com/)：用新财报对照原有投资假设、标注原文依据并留存判断的研究工具 - [产品介绍](https://thesisee.com/product/)
@@ -1056,7 +1070,8 @@
 * :white_check_mark: [FinchGram](https://www.finchgram.com)：开源的 macOS Telegram 第三方客户端，Rust + Slint 编写，支持多账号与 MCP（AI 工具接入） - [开源代码](https://github.com/FinchGram/FinchGram)
 
 #### 欧八同学 - [GitHub](https://github.com/ouxxyy)
-* :white_check_mark: [欧八面试陪练](https://interview.redboook.cn/)：中文语音与文字 AI 面试陪练网站，结合目标岗位 JD 与个人真实经历，先练 1–2 分钟自我介绍，再用三道经历题进行连环追问、原话引用五维点评与初答重答对比；内置 AI 产品、后端研发、数据分析等岗位练习库，在线版无需 API Key 即可免费练习（每位访客每天最多新建 3 场，受共享额度限制），也可使用自己的百炼 API Key，项目采用 MIT 协议开源 - [开源代码](https://github.com/ouxxyy/ai-interviewer)
+* :white_check_mark: [欧八面试陪练](https://interview.redboook.cn/)：中英文语音与文字 AI 面试陪练网站，结合目标岗位 JD 与个人真实经历，先练 1–2 分钟自我介绍，再用三道经历题进行连环追问、原话引用五维点评与初答重答对比；内置 15 类高频岗位深挖题库，在线版无需 API Key 即可免费练习（每位访客每天最多新建 8 场，受共享额度限制），支持无麦克风纯文字降级与自备百炼 Key，MIT 协议开源 - [开源代码](https://github.com/ouxxyy/ai-interviewer)
+* :white_check_mark: [职势雷达 · 欧八求职工具站](https://oubacareer.com/radar/)：实时追踪真实雇主官网与国家 24365、国聘网、腾讯、美团等 18 个公开招聘源（500+ 雇主、1,000+ 在招岗、800+ 明薪样本）与国家重点政策传导的免费求职情报工具站，同时提供浏览器本地简历水分自检、15 家大厂入职前查公司清单、12 仓开源求职工具横评及开放 RSS / JSON API，无需注册免费使用 - [更多介绍](https://oubacareer.com/)
 
 #### Vision(广州) - [Github](https://github.com/binbin7418-dotcom)
 * :white_check_mark: [PitchReel](https://pitchreel.newkwlab.com)：把文字简历变成竖版口播视频简历，带讲解和字幕，投递前还能先做一次 AI 就绪度评分
@@ -4287,54 +4302,6 @@
 
 #### largepuma - [Github](https://github.com/largepuma)
 * :white_check_mark: [思畅 AI](https://sichang.xyz/)：私密、无审查、本地优先的中文AI对话
-
-### 2026 年 4 月 14 号添加
-
-#### 王一舠(南京) - [Github](https://github.com/stardust1900), [博客](https://wangxuan.me)
-* :white_check_mark: [草灰笔记](https://github.com/stardust1900/ashes_note)：笔记应用，专注于笔记管理功能。同时还是一款epub阅读器，可以将读书笔记以markdown格式直接导出到笔记管理中 (基于Flutter开发, 跨平台)
-
-#### 河池 - [Github](https://github.com/superbogy), [博客](https://docs.egosapp.com/blog)
-* :white_check_mark: [egos](https://egosapp.com)：零配置 mini-NAS，个人设备文件传输和分享
-
-#### anyfly8 - [Github](https://github.com/anyfly8)
-* :white_check_mark: [热点智读](https://ainsight.aiext.co)：不止看热点，更是懂逻辑；2分钟，看趋势，见未来
-
-#### zhaomario1 - [Github](https://github.com/zhaomario1)
-* :white_check_mark: [Qwen Image](https://imagebyqwen.com/)：AI 图像生成
-
-### 2026 年 4 月 13 号添加
-
-#### dong2019 - [Github](https://github.com/dong2019)
-* :white_check_mark: [thesis_paper](https://github.com/dong2019/thesis_paper)：学位论文审查工具，调用大模型审查语言、参考文献、图表等问题
-
-### 2026 年 4 月 12 号添加
-
-#### jankarong - [Github](https://github.com/jankarong)
-* :white_check_mark: [Before After Photo Maker](https://beforeafterphotomaker.site/)：前后对比图、视频、GIF动图制作，支持多种对比布局（并排展示、交互式滑块对比、分割视图、垂直堆叠）
-
-#### garfi99 - [Github](https://github.com/garfi99)
-* :white_check_mark: [有名](https://nomai.data-ext.com)：用 AI 取好名字的网站，找到独特、易于品牌化的名称
-
-#### kerryhank - [Github](https://github.com/kerryhank)
-* :white_check_mark: [KK Investing](https://kkinvesting.io)：多语言加密货币教育平台，提供交易所注册教程、加密卡评测、DeFi 借贷指南
-
-#### bytevirts - [Github](https://github.com/bytevirts)
-* :white_check_mark: [toolsclaw.com](https://toolsclaw.com)：AI 工具目录，精选 AI 图像生成、视频创作、效率应用和 SaaS 解决方案
-
-#### vorojar - [Github](https://github.com/vorojar)
-* :white_check_mark: [MD Preview](https://github.com/vorojar/md-preview)：Rust 写的超轻量 Markdown 预览工具，替代 Electron 方案
-
-### 2026 年 4 月 11 号添加
-
-#### simple-Jian-tw - [Github](https://github.com/simple-Jian-tw)
-* :white_check_mark: [AnimeGen](https://animegen.ai)：将照片转换为动漫艺术、头像和风格化插图的 AI 工具
-
-#### lisa - [Github](https://github.com/shisan12323)
-* :white_check_mark: [HappyHorse](https://www.happyhorse20.com/)：AI 视频生成，支持文生视频、图生视频
-* :white_check_mark: [Flow AI Video](https://flowaivideo.org)：在线 AI 视频生成工具，支持文字、图片和参考图生成视频，可选择画面比例、分辨率与视频时长
-* :white_check_mark: [Upscayl](https://upscayl.app)：在线 AI 图片放大与增强工具，支持图片去模糊、老照片修复和背景移除，无需安装桌面软件
-* :white_check_mark: [Video Watermark Remover](https://videowatermarkremover.org/)：在线视频水印清理工具，支持上传 MP4、AVI、MOV 等格式，并提供视频文字、标识和物体移除工具
-* :white_check_mark: [Seed Imagine](https://seedimagine.com/)：AI 图片与视频创作工作台，支持文生图、图像编辑、文生视频和图生视频，可在同一网页选择模型和调整输出参数
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

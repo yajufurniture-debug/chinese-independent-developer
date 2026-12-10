@@ -2,6 +2,16 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 10 号添加
+
+#### Web Games Daily - [GitHub](https://github.com/cdg18703860154-lang)
+* :white_check_mark: [Batter Hurry!](https://webgamesdaily.com/batter-hurry)：英语每日网页问答小游戏，用键盘回答五道常识题，答得越快救下的煎饼越多，答错可以接着试、卡住能要提示或跳过；题目按纽约时间午夜换成新的一套，答完可复制成绩，也能不计分重玩同一套题（免费、免注册）
+
+### 2026 年 12 月 9 号添加
+
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Bet On My Year](https://betonmyyear.com/)：2027 跨年预言宾果（Prophecy Bingo）免登录互动游戏站，支持创建 5×5 年度预言卡、刮刮乐开奖、好友押注与 9:16 分享海报导出
+
 ### 2026 年 12 月 8 号添加
 
 #### leonzheng88 - [Github](https://github.com/leonzheng88)

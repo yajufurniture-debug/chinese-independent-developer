@@ -24,7 +24,51 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 12 号添加
+
+#### i-mufeng - [GitHub](https://github.com/i-mufeng)
+* :white_check_mark: [Muffin Aurora](https://aimg.imufeng.cn/)：中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版
+
+#### andywang201212-design - [GitHub](https://github.com/andywang201212-design)
+* :white_check_mark: [Flux 3](https://flux3-ai.com/)：在线 AI 图片与视频生成网站，图片模式支持文生图和参考图改图，可选 1K/2K/4K 画质、画幅比例、一次最多 4 张；视频模式支持文生视频、图生视频、视频续写和关键帧控制
+* :white_check_mark: [AI Image Editor - Aggiii](https://aggiii.com/)：浏览器里的 AI 修图网站，上传图片后用一句话描述修改即可，支持换背景、去物体和水印、换装、模糊照片变清晰、照片转卡通或油画、生成式填充和扩图
+
+#### gourdinthramer406-cyber - [GitHub](https://github.com/gourdinthramer406-cyber)
+* :white_check_mark: [H3Img](https://h3img.com/)：基于浏览器的 MiniMax H3 图像生成与编辑工作区，用提示词出图、最多 16 张参考图改图，可选五种画幅比例与 2K/4K 输出
+* :white_check_mark: [Ghost Mannequin Tool](https://www.ghostmannequintool.com/)：面向服装卖家的 AI 商品图工具，把衣架、平铺或人台穿着的服装照片转成隐形人台图或平铺商品图，支持服装换色与预设时尚模特；新账号首张免费，之后一次性图片包 10 张 $2.99 起
+* :white_check_mark: [GifSlim](https://gifslim.com/)：浏览器里的 GIF 压缩与视频转 GIF 工具，可设目标体积压缩并预览对比前后效果，媒体文件不会上传
+* :white_check_mark: [GIFBloom](https://gifbloom.com/)：在线 GIF、APNG 与静态图片工具，可压缩、编辑帧、制作动画和转换格式，文件在浏览器本地处理、无需注册（免费）
+
+#### Jiguang - [Github](https://github.com/indielucas)
+* :white_check_mark: [CheckPassportPhoto](https://checkpassportphoto.com/)：美国护照与签证照片在线自查工具，按纸质护照、网上换发或签证抽签上传选对应规则，在本地量头围、眼睛位置、倾斜、背景和清晰度，拿不准的项标注待人工确认；免费预览与证件照裁剪，可选付费包拿无水印高清 JPEG 与打印排版
+
+#### CatKing - [GitHub](https://github.com/CatKingAC)
+* :white_check_mark: [IndiePerks](https://indieperks.dev/zh/)：独立开发者的创业额度清单，收录 AWS、Cloudflare、Vercel、Supabase 等云服务的免费额度与创业优惠，每条标注最后核验日期、超额后是停服还是扣费、能不能自己申请，每天自动比对官方定价页更新，中英双语、开源免费 - [源码](https://github.com/CatKingAC/indieperks)
+
+#### yanhua1010 - [GitHub](https://github.com/yanhua1010)
+* :white_check_mark: [to3dmodel](https://to3dmodel.com/)：AI 图片转 3D 模型网站，上传一张照片或手绘图生成带贴图的 3D 模型，也支持一句话文字生成 3D，可下载 STL、GLB、OBJ、USDZ；第一个模型免注册，注册再送 5 次免费草稿，允许商用 - [中文版](https://to3dmodel.com/zh/)
+* :white_check_mark: [STL Splitter](https://stlsplitter.com/)：3D 打印模型切块工具，把超出打印机尺寸的 STL、3MF、OBJ 按打印床大小切成小块并自动加定位销，内置拓竹、Prusa、创想三维、Elegoo 等机型预设；免注册，模型在浏览器本地处理不上传 - [中文版](https://stlsplitter.com/zh/)
+
+#### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
+* :white_check_mark: [Voice for You](https://v4u.io/)：浏览器里的 AI 音乐与音频创作工作室，输入提示词或歌词生成歌曲，也支持翻唱、音乐视频、文字转语音、音频编辑、人声移除和分轨 - [更多介绍](https://v4u.io/zh/about-us)
+
 ### 2026 年 12 月 11 号添加
+
+#### 陈陈
+* :white_check_mark: [订单表合并器](https://mbd.pub/o/bread/YZaXk55vag==)：Windows 11 x64 离线工具，批量合并 Excel 订单表，按订单号和 SKU 去重并单独列出金额冲突，保留原文件，一次性购买 ¥9.90
+
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [证件照换底色小工具](https://ka-ggg.github.io/id-photo-bg/)：把纯色背景证件照换成白底/蓝底/红底（可自定义颜色），可裁一寸/二寸/小二寸下载；纯浏览器本地处理、照片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/id-photo-bg)
+
+#### GPT Image 2 团队 - [Github](https://github.com/andywang201212-design)
+* :white_check_mark: [GPT Image 2](https://gpt-image2.net)：AI 图片生成与编辑网站，文字渲染准确率 95% 以上，适合海报、商品标签、信息图和界面草图；支持文生图和用一句话改图（换背景、去物体），最高 4K 输出，可导出透明背景 PNG
+
+#### 丁俊凯(杭州) - [GitHub](https://github.com/JackieJLZW)
+* :white_check_mark: [兰桥远控](https://lanbridge.com.cn/)：跨平台远程桌面与挂机看守工具，被控 Win10+（x64）或 Apple 芯片 Mac（macOS 14+）安装客户端在线后，另一台电脑、平板或手机打开浏览器即可 WebRTC 直控，支持 1 GiB 文件传输与需本人点击批准才执行的小兰 AI 排障；免费版无弹窗广告、不误判商用踢线（公网 1080p/30FPS + 1 条进程退出告警），VIP 首发 ¥12.90/月（含公网 2K、2×2 四机监控墙、本地只读 OCR 邮件告警与 Windows 无显示器虚拟桌面） - [更多介绍](https://lanbridge.com.cn/web-remote.html) · [国际站](https://lanbridge.cc/)
+
+#### Yueve-Wu - [Github](https://github.com/Yueve-Wu)
+* :white_check_mark: [ChatVault](https://yueve-tools.pages.dev)：AI 对话整理与导出工具，纯本地解析 ChatGPT/Claude/DeepSeek 导出记录并转成 Obsidian Markdown 或知识卡片长图，免注册不上传 - [开源仓库](https://github.com/Yueve-Wu/chatvault)
+* :white_check_mark: [MarkCard 墨卡](https://yueve-tools.pages.dev/markcard/)：Markdown 公众号排版与小红书 3:4 多页卡片生成器，写一遍文章同时产出富文本排版与多页滑动配图，纯本地渲染免注册 - [开源仓库](https://github.com/Yueve-Wu/markcard)
 
 #### Wujie Li - [Github](https://github.com/wujieli0207)
 * :white_check_mark: [DepthMapAI](https://depthmapai.com)：AI 深度图生成器，把任意照片转成 16 位无损深度图或 3D 法线贴图，用白话描述就能压平背景，适合激光雕刻、CNC 浮雕和 3D 建模；一次性积分包，无订阅
@@ -4163,43 +4207,6 @@
 ### 2026 年 5 月 6 号添加
 #### TNT-Likely - [Github](https://github.com/TNT-Likely)
 * :white_check_mark: [BeeCount 蜜蜂记账](https://beecount-website.pages.dev)：开源跨平台记账 App（Android/iOS/Web），主打数据自主与隐私优先 —— 支持自建 BeeCount Cloud / iCloud / Supabase / WebDAV / S3 多端同步，离线可用，可选 AI 识别账单图片自动记账，无广告无订阅 - [Github](https://github.com/TNT-Likely/BeeCount)
-
-
-### 2026 年 5 月 4 号添加
-
-#### retryu - [Github](https://github.com/retryu)
-* :white_check_mark: [RecentFollowed](https://recentfollowed.net)：匿名查看任何 Instagram 账号最近关注的人，按性别分类（Women / Men / Others），无需登录
-
-#### peacefullmind - [Github](https://github.com/peacefullmind)
-* :white_check_mark: [imagesv2.ai](https://imagesv2.ai/)：AI 视觉工具箱，提供透明 PNG 生成、SVG 图标制作、海报转 PSD、文章配图、微信聊天截图、推文截图、抖音/TikTok 直播间模拟、LinkedIn 商务头像、个人风格卡、360° 全景图等任务型工具。
-
-#### sitecheck - [Github](https://github.com/mymickey/sitecheck)
-* :white_check_mark: [SiteCheck](https://sitecheck.top)：SiteCheck 是一个灵感来源于 https://ipcheck.ing 的 MacOS 桌面端软件 官网是 sitecheck.top，我一直是 ipcheck.ing 的忠实用户，平时只要切换代理、排查线路或者看 DNS 出口，第一反应就是先打开它看一眼。也正因为用得足够久，我才慢慢有了自己做一个同类小工具的想法。SiteCheck 就是在这个基础上做出来的，一个更轻一点、专门常驻 macOS menubar 的本地 app，把我最常用的几件事单独拎出来：看连通性、看 DNS 测试、顺手看一下当前公网 IP。不是想替代 ipcheck.ing，而是想把我自己每天真会反复点开的那部分体验，做成一个更直接的小工具。另外需要致敬阿禅给我们带来这么好用的工具
-
-
-### 2026 年 5 月 3 号添加
-
-#### nanobanana-co - [Github](https://github.com/nanobanana-co)
-* :white_check_mark: [GPT Image 2](https://gptimg2.io/zh)：由 OpenAI 最先进图像模型支持的一站式图像生成与编辑工具
-
-#### ScanRead Team
-* :white_check_mark: [ScanRead.ai](https://scanread.ai)：OCR 文字提取工具，支持 100+ 语言，可从图片、PDF、截图和手写文档中提取文字
-
-#### my19940202(上海) - [Github](https://github.com/my19940202)
-* :white_check_mark: [aihaibao-AI海报](https://aihaibao.org/)：小店铺的海报也能高大上！店铺主图、详情长图不用再一张张抠：上传实拍 + 卖点，一键出多套上架图；还想对齐竞品？粘贴链接复刻风格，几分钟批量出同款调性素材
-
-### 2026 年 4 月 30 号添加
-
-#### weird94 - [Github](https://github.com/weird94)
-* :white_check_mark: [Scrapilot](https://scrapilot.cc)：AI 爬虫插件，零代码采集任意网页数据，运行在真实浏览器中，天然抗反爬，支持定时自动化工作流
-
-#### zhugezifang - [Github](https://github.com/zhugezifang)
-* :white_check_mark: [小红书图片、视频、Live图下载 - 去水印免费下载](https://rednote-downloader.online/zh)：小红书视频下载工具，支持下载视频和图片，保持原画质，无水印，无需安装
-* :white_check_mark: [小红书去水印视频 下载器](https://www.xhs-download.org/zh)：小红书去水印视频下载器，可保存小红书视频，高质量无水印，无需注册，适用于所有设备
-* :white_check_mark: [小红书去水印工具 - 免费下载无水印小红书视频和图片](https://rednotevideodownload.org/zh)：小红书去水印下载器，一键去除水印下载视频和图片，保持高清画质，无需注册
-
-#### yvonuk - [推特](https://x.com/mcwangcn)
-* :white_check_mark: [Moono AI 帮你写歌](https://music.stockai.trade)：AI 音乐生成器
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

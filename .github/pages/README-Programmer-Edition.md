@@ -16,7 +16,18 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 15 号添加
+
+#### duiniuluantanqin - [GitHub](https://github.com/duiniuluantanqin)
+* :white_check_mark: [MediaInsight](https://mediainsight360.com/)：面向音视频开发者的开源媒体分析工具。把 MP4、MKV、FLV、MPEG-TS 或者 MP3、M4A、JPG、PNG 文件拖进浏览器，就能查看容器结构、数据包、帧和时间戳，还能分析网络流比如HTTP-FLV、Websocket-TS、HLS、HTTP-FMP4 等。点击结构树里的字段，还能定位到文件中对应的字节或比特，方便排查播放和解码问题。文件在浏览器本地解析，无需安装或上传
+
+#### jorchford - [GitHub](https://github.com/jorchford)
+* :white_check_mark: [NovaCast](https://app.needai.top/app/novacast)：macOS 菜单栏 Xcode 远程无线真机调试网桥，突破苹果要求同局域网的物理限制，支持通过 Tailscale、Netbird 或 ZeroTier 跨异地 Wi-Fi 发现并连接 iPhone 真机进行 LLDB 断点调试与构建安装，一次性买断制
+
 ### 2026 年 12 月 14 号添加
+
+#### Flapflops3 - [GitHub](https://github.com/Flapflops3)
+* :white_check_mark: [Paperfold](https://github.com/Flapflops3/Paperfold)：在 Codex 里用产品截图和更新日志制作折页说明书，每个主题占两页，一页看图，一页看操作步骤，可导出 PDF 或单个 HTML 文件，读者用浏览器就能离线翻页、双击铺开、点击折痕收起 - [更多介绍](https://github.com/Flapflops3/Paperfold/releases/tag/v1.0.0)
 
 #### YujxZJCN - [GitHub](https://github.com/YujxZJCN)
 * :white_check_mark: [HiDesign](https://github.com/YujxZJCN/HiDesign)：给产品、设计和前端团队用的产品原型工作台，把「梳理需求方向 → 内置 Excalidraw 画多页线框图 → 生成可交互 HTML 原型并直接拖拽改 DOM 或圈选批注改稿」放在同一套本地环境里；支持接入自有大模型 API、多人协作评论与版本树视觉对比，Node.js 或 Docker 一行命令即可本地自托管（Apache-2.0 开源）

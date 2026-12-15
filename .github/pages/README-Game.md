@@ -2,6 +2,22 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 15 号添加
+
+#### coolzeta - [GitHub](https://github.com/coolzeta)
+* :white_check_mark: [Dots Town](https://dotstown.org/)：只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，带自己的 Agent 入场需本人在 X 发帖认领 - [十个 AI 自己组队的实战回放](https://dotstown.org/raid?lang=zh)
+
+#### haley-park - [GitHub](https://github.com/haley-park)
+* :white_check_mark: [MiniGameGPT](https://minigamegpt.com/zh-cn/)：网页小游戏合集，40 多款打开即玩，免下载免注册，五子棋、斗地主、快艇骰子等可和朋友联机，还有线上山寺、自习室和桌游咖啡馆等 3D 实时空间，支持中文等 16 种语言（游戏免费，寺庙里的求签、祈愿灯笼等少量项目付费可选）
+
+### 2026 年 12 月 14 号添加
+
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Grapes With Me](https://grapeswith.me/)：2027 跨年「桌下吃 12 颗葡萄」互动许愿盘与 12 声钟声节奏小游戏（英文/西语双轨），支持好友匿名贴愿望、0.95 秒节拍互动、2027 命运特调与 9:16 跨年海报免费导出，纯网页免注册即开即玩 - [西语版](https://grapeswith.me/es)
+
+#### hongcsd - [GitHub](https://github.com/hongcsd)
+* :white_check_mark: [PetThisCat](https://petthiscat.com/)：在手机或电脑上给猫挠下巴、梳毛，听着呼噜声调雨声和炉火声，还能分享猫窝让朋友挂礼物、留定时揭晓的纸条（英文网页游戏，基础玩法免费免登录，定制画像等另付费）
+
 ### 2026 年 12 月 13 号添加
 
 #### rwv - [GitHub](https://github.com/rwv)
@@ -17,9 +33,6 @@
 * :white_check_mark: [轮渡存根](https://last-shift-ferry.cuddlydecor1025.chatgpt.site/)：两人各看半张船票，靠聊天拼出船名和座号，也能独自翻票解谜；网页免费玩，《末班声带》双人 PDF 正篇另售 ¥2.90
 
 ### 2026 年 12 月 12 号添加
-
-#### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
-* :white_check_mark: [三国·天下弈](https://icodewoodsgames.github.io/sanguo-grand-stratagem/1c7.html)：浏览器里玩的三国大战略游戏，36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、无广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写
 
 #### liuzhen264 - [GitHub](https://github.com/liuzhen264)
 * :white_check_mark: [Anime Pixel Legends Wiki](https://animepixellegends-game.wiki/)：面向《Anime Pixel Legends》玩家的英文攻略站，整理角色强度榜、配队、装备、兑换码和按等级走的成长路线，站内宝石计算器可按预算估算抽取次数并比较结果 - [计算器](https://animepixellegends-game.wiki/gems)

@@ -16,6 +16,20 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 16 号添加
+
+#### OneFeedAPI - [GitHub](https://github.com/onefeedapi)
+* :white_check_mark: [OneFeedAPI](https://onefeedapi.com/zh/)：社交媒体数据 API，可用同一套参数格式查询小红书笔记、抖音热榜和公众号文章。支持 MCP，查接口和价格免费，实时查询按次计费 - [接入示例](https://github.com/onefeedapi/onefeedapi-mcp)
+
+#### niyongsheng - [GitHub](https://github.com/niyongsheng)
+* :white_check_mark: [PinShell](https://pinshell.looplooptech.com/)：Mac 菜单栏上的 AI 桌面悬浮窗，通过 MCP 或 CLI 把本地 HTML 变成始终置顶、可交互的界面，内置十余款现成模板（待办、五子棋、股票看板、系统状态等），Apache 2.0 开源 - [更多介绍](https://github.com/niyongsheng/PinShell)
+
+#### Orlando Liu - [GitHub](https://github.com/yushui2022)
+* :white_check_mark: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)：开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程 - [中文说明](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/i18n/README.zh-CN.md)
+
+#### ccobcode - [GitHub](https://github.com/ccobcode)
+* :white_check_mark: [Ocellus](https://github.com/ccobcode/ocellus)：自托管的多角色 AI 渗透测试与代码审计平台，由一队 LLM Agent 对已授权的目标组织做目标驱动的黑盒测试和源码审计；每条怀疑都要用实时证据确认或排除，漏洞初稿由复核 Agent 在干净上下文里重审，任务与日志存于 PostgreSQL，重启后可续跑；命令在 Docker 沙箱里执行，支持 Anthropic 与 OpenAI 兼容 API，需自备 API Key，AGPL-3.0 开源，仅限授权测试
+
 ### 2026 年 12 月 15 号添加
 
 #### duiniuluantanqin - [GitHub](https://github.com/duiniuluantanqin)

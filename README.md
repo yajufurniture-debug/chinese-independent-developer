@@ -1,7 +1,11 @@
 ## 中国独立开发者项目列表
 聚合所有中国独立开发者的项目
 
+<details>
+<summary>子版面与项目说明（点击展开 / 收起）</summary>
+
 ### 子版面
+
 - [程序员版面](./.github/pages/README-Programmer-Edition.md)：使用需要命令行或写代码
 - [游戏版面](./.github/pages/README-Game.md)：都是游戏
 - [2018 ~ 2026 年收录的项目](./.github/pages/README-Earlier-Projects.md)：项目太多，从主列表单独分出一册
@@ -22,7 +26,53 @@
 |--------|--------|--------|
 | :clock8: | :white_check_mark: | :x: |
 
-## 3. 项目列表
+</details>
+
+## 项目列表
+
+### 2026 年 12 月 16 号添加
+
+#### Weekend 项目 - [GitHub](https://github.com/zhangwen9229)
+* :white_check_mark: [Weekend 周末](https://weekend.my-ai.club/)：不用登录就能按区、日期、年龄和费用找北京亲子活动，查看场馆公告和官方预约入口；站内也可以切换到展览
+
+#### Hannes Wan - [GitHub](https://github.com/hannes-wan)
+* :white_check_mark: [Story Loom](https://hannes-software.com/story-loom/)：离线剧本写作和围读工具，可给角色分配 12 种英美英语声音，听对白时逐行跟读，修改后再试听
+
+#### Yating Zhao - [GitHub](https://github.com/yatingzhaoo)
+* :white_check_mark: [Mardo](https://mardoapp.com/)：在 iPhone 或 iPad 上打开聊天里收到的 .md 文件，按标题跳转、查看排版后的表格，保存在本地的文档无需登录就能离线阅读（仅美区 App Store 上架） - [App Store（美区）](https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150)
+
+#### 龚锐恺 Steven Gong - [GitHub](https://github.com/stevengongqwe-code)
+* :white_check_mark: [NOVIP 大学生免费工具箱](https://novip.site)：期末成绩反推、证件照压缩、PDF 合并等约 100 个校园工具，免登录无水印，文件在浏览器本地处理不用上传 - [开源仓库](https://github.com/stevengongqwe-code/novip-open)
+
+#### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
+* :white_check_mark: [TERRA · 境壁](https://meloza.app)：全球自然奇观 3D GIS 手机壁纸站，在基于 MapLibre GL v5 真实地形高程的三维卫星地球上探索 23 个国家 112 处自然奇观与 624 张 9:19.5 竖屏 4K 壁纸，支持实时手机锁屏/主屏预览与多分辨率导出，中英双语免注册浏览，单景点全套 4K 解锁 $2.99 - [开源仓库](https://github.com/zhanghucheng/terrawall)
+
+#### Lessmedium - [Github](https://github.com/Lessmedium)
+* :white_check_mark: [KeyboardTest.dev](https://keyboardtest.dev/zh-cn/)：逐键验收新键盘，用时间轴排查连击，导出报告对比换轴前后的结果，无需安装或注册
+
+#### 羊毛堆团队
+* :white_check_mark: [羊毛堆](https://yangmaodui.com/)：购物查券 App，粘贴商品链接可看券后价和预估返利，网页版还能免登录比较外卖凑单前后的实付差额 - [外卖凑单计算器](https://yangmaodui.com/guide/waimai-hongbao#coupon-tool)
+
+#### Corrie Nova - [GitHub](https://github.com/corrie0871-commits)
+* :white_check_mark: [她形 FORMA](https://formacoach.top/?utm_source=indie_cn)：面向成年女性的运动计划网站，按自己的空闲时间安排下一次训练，练完记下感受，下次调整计划时再翻回来看 - [项目源码与自托管说明](https://github.com/corrie0871-commits/forma)
+
+#### ChengTang1205 - [Github](https://github.com/ChengTang1205)
+* :white_check_mark: [信号早报](https://signal-brief-e8i.pages.dev/?utm_source=indie_cn)：把不同媒体对同一事件的中英文报道放在一起，免登录就能对照标题、读原文，也可以按主题订阅 RSS - [更多介绍](https://github.com/ChengTang1205/signal-brief#readme)
+
+#### dapetpet - [Github](https://github.com/dapetpet)
+* :white_check_mark: [Seller Cost Lab](https://dapetpet.itch.io/seller-cost-lab)：给用 Excel 管理进货的跨境卖家，在浏览器本地比较按体积或重量分摊头程后的单件利润，算退货、报损和保本价，可免费下载离线 HTML 版
+
+#### jordanxjason08-ironman - [GitHub](https://github.com/jordanxjason08-ironman)
+* :white_check_mark: [Grok 大学中文学习站](https://grok.51winwin.com/?lang=zh)：免费学习 AI 基础、Grok Bot 和 Grok Build，听普通话讲解时可以对照英文字幕，免登录即可看课 - [更多介绍](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/README.zh-CN.md)
+
+#### Jeriel（台湾） - [官网](https://www.tucope.com/zh)
+* :white_check_mark: [Tucope](https://www.tucope.com/zh)：和朋友家人一起管钱的记账 App，打一句话就能记账、分账、记下谁欠谁，不用绑定银行，也能在 Claude 和 ChatGPT 里使用，iOS 和 Android 免费下载（没有中国区）
+
+#### 云佳压图团队
+* :white_check_mark: [云佳压图](https://tools.xyunjia.com/sku/)：浏览器本地批量处理商品图，按 Excel 中的原文件名匹配货号，统一尺寸、补白并压缩成 JPG。先免费处理前 3 张，4.99 元一次买断后每批最多 200 张
+
+#### Anagnoraxis - [Github](https://github.com/Anagnoraxis)
+* :white_check_mark: [Anagnoraxis 网络检测](https://net.anagnoraxis.com/)：浏览器网络排查工具，切换 Wi-Fi 和手机热点后，可对照四个站点看到的出口与五次 HTTPS 响应采样，按需检查 DNS 和 IPv4、IPv6 连通性 - [排查指南](https://anagnoraxis.com/builds/network-check/guides/)
 
 ### 2026 年 12 月 15 号添加
 
@@ -247,6 +297,7 @@
 
 #### i-mufeng - [GitHub](https://github.com/i-mufeng)
 * :white_check_mark: [Muffin Aurora](https://aimg.imufeng.cn/)：中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版
+* :white_check_mark: [Swoop](https://swoop.muffin.xin/)：开源桌面下载器，可以把大文件排到夜间下载，暂停后继续，更新同名文件时先保留旧版，支持 Windows x64 和 Apple 芯片 Mac（免费） - [更多介绍](https://github.com/i-mufeng/muffin-swoop/blob/main/README.zh-CN.md)
 
 #### andywang201212-design - [GitHub](https://github.com/andywang201212-design)
 * :white_check_mark: [Flux 3](https://flux3-ai.com/)：在线 AI 图片与视频生成网站，图片模式支持文生图和参考图改图，可选 1K/2K/4K 画质、画幅比例、一次最多 4 张；视频模式支持文生视频、图生视频、视频续写和关键帧控制
@@ -3950,58 +4001,6 @@
 
 #### junwei000 - [Github](https://github.com/junwei000)
 * :white_check_mark: [aniv](https://aniv.ai)：AI 创作工具站，浏览器打开即用：AI 文生图、AI 文生视频、视频画质增强、字幕合成
-
-### 2026 年 6 月 24 号添加
-
-#### 刀刀 - [Github](https://github.com/sfss5362)
-* :white_check_mark: [Markclip](https://chromewebstore.google.com/detail/markclip-copy-any-part-of/hibnhmfncpddjendfainhipkbnblpdee)：一键复制 Claude 回复的任意片段为干净 Markdown，表格/代码/公式/mermaid 全保留
-
-#### Levine - [Github](https://github.com/Enivel)
-* :white_check_mark: [Kepo](https://kepo.ai)：AI Mac 桌面组件工具，把网页、RSS 和社交媒体更新变成可一键唤起的桌面组件
-
-#### biboom(广州) - [Github](https://github.com/li150)
-* :white_check_mark: [X 评论护盾](https://www.cloxapps.com/x-comment-shield)：本地采集 X 帖子评论及识别风险评论并支持单条批量屏蔽、举报等
-
-#### jankarong - [Github](https://github.com/jankarong)
-* :white_check_mark: [Before After Photo Maker](https://beforeafterphotomaker.com/)：免费在线制作前后对比照片，支持并排、滑块、分割等多种布局，适合健身、装修、美妆等场景
-
-### 2026 年 6 月 23 号添加
-
-#### Corey Chiu(深圳) - [Github](https://github.com/iAmCorey)
-* :white_check_mark: [Show Me the Codes](https://showmethe.codes/)：给独立开发者、Builder、一人公司做的 link-in-bio 产品，展示你的产品
-
-#### Austin - [Github](https://github.com/haywang)
-* :white_check_mark: [SaaSHunt](https://saashunt.net/)：精选 SaaS 工具导航网站，发现和探索各类优质的免费与付费 SaaS 产品
-
-### 2026 年 6 月 22 号添加
-
-#### pandaupup - [Github](https://github.com/pandaupup)
-* :white_check_mark: [Audio Compressor](https://audio-compressor.org/)：音频压缩工具，支持 MP3、WAV、M4A、AAC、OGG 等格式在浏览器本地压缩，减小文件大小
-* :white_check_mark: [YouTube Playlist Length](https://ytplaylistlengthpro.org/)：YouTube 播放列表时长计算器，可计算总播放时长、倍速观看时间和学习计划
-* :white_check_mark: [Overtime Calculator](https://overtimecalculatorpro.org/)：加班工资计算器，支持 overtime pay、time and a half、double time、time card 等工时估算
-* :white_check_mark: [Schulte Table](https://schulte-table.org/)：舒尔特方格训练，视觉注意力训练工具，支持不同尺寸表格和计时练习
-
-#### jankarong - [Github](https://github.com/jankarong)
-* :white_check_mark: [DigiCakey](https://digicakey.com/)：免费制作个性化数字蛋糕，自定义糖霜、水果、蜡烛和卡片，通过一个链接将礼物送给朋友
-
-#### HaydenBi - [博客](https://haydenbi.com/)
-* :white_check_mark: [Toolaunch](https://toolaunch.app/)：AI、SaaS 和工具项目导航站，助力独立开发者和创业者展示自己的产品获得曝光
-
-### 2026 年 6 月 21 号添加
-
-#### JaxonZhou - [Github](https://github.com/yuzhou6)
-* :white_check_mark: [CreateYourMusic AI](https://createyourmusic.ai)：AI 音乐生成器，把文字描述、歌词或诗句变成带人声、旋律和编曲的完整歌曲，支持多风格生成和 MP3/WAV 下载
-
-#### batecn(北京) - [Github](https://github.com/batecn)
-* :white_check_mark: [MacroAI](https://sowe.com/)：Windows 桌面宏自动化工具，支持图像识别、OCR、界面变化检测、Lua 脚本和可视化节点编排，无广告 - [更多介绍](https://github.com/batecn/MacroAI)
-
-### 2026 年 6 月 20 号添加
-
-#### asdf17128 - [Github](https://github.com/asdf17128)
-* :white_check_mark: [BiliTV](https://github.com/asdf17128/bili-webos)：LG webOS 电视的开源哔哩哔哩客户端，遥控器操作，支持弹幕、番剧和直播，纯本地运行免代理
-
-#### Leo(上海) 
-* :white_check_mark: [Speakora](https://speakora.io/)：AI voice generator for creators
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

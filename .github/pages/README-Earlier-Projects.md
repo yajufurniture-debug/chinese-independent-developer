@@ -6,6 +6,84 @@
 
 ---
 
+### 2026 年 7 月 3 号添加
+
+#### zxcHolmes - [Github](https://github.com/zxcHolmes)
+* :white_check_mark: [AppRank](https://apprank.aibit.im)：查看 App Store 各国 App 排行榜，汲取爆款 App 思路，支持搜索任意国家 App
+
+### 2026 年 7 月 2 号添加
+
+#### AntHome(洛阳)
+* :white_check_mark: [AiSiteLink](https://www.aisitelink.com/)：传统网址导航与 AI 网址导航结合，注册后可自定义个人导航网站
+
+#### qqxufo
+* :white_check_mark: [ImgToSTL](https://imgtostl.com/)：面向 3D 打印的 AI 图片转 STL 转换器
+
+#### pi(杭州)
+* :white_check_mark: [email signature generator](https://email-signature-generator.online/)：专业邮件签名生成器（免费）
+
+#### Jimmy (北京) - [Github](https://github.com/)
+* :white_check_mark: [ToolGarden](https://toolgarden.xyz)：全能工具箱，免费在线，包含 JSON、PDF、图片、二维码、信息编解码、字幕制作等常用工具，完全本地浏览器处理，隐私安全
+
+### 2026 年 7 月 1 号添加
+
+#### woshiliyana - [Github](https://github.com/woshiliyana)
+* :white_check_mark: [AudienceCue](https://audiencecue.com/zh/tools/youtube-comment-downloader)：YouTube 公开视频评论下载和受众分析工具，粘贴视频或 Shorts 链接即可导出 CSV，并把评论整理成带证据的受众报告
+
+### 2026 年 6 月 30 号添加
+
+#### yeshimin(温州) - [Github](https://github.com/yeshimin)
+* :white_check_mark: [叉叉笔记](https://blog.yeshimin.com/2026/05/12/product-todo5/)：本地工作台，集成笔记、待办、日程、工具和密码管理，macOS App Store 桌面端可搜索安装
+
+#### JDK9762 - [Github](https://github.com/JDK9762)
+* :white_check_mark: [VideoMonkey](https://videomonkey.cc)：直接在浏览器中运行的本地视频工具箱，支持压缩、格式转换、提取音频，无需安装软件，本地运行
+
+#### hwlvipone - [Github](https://github.com/hwlvipone)
+* :white_check_mark: [Attachment Style Test](https://attachmentstyletest.app/)：深度情感依恋关系测验网站
+
+#### yoga666996 - [Github](https://github.com/yoga666996)
+* :white_check_mark: [Seed Audio](https://seed-audio.org)：AI 语音生成与在线音乐创作工具
+* :white_check_mark: [Wan3Pro](https://wan3pro.video)：AI 在线视频生成工具
+
+### 2026 年 6 月 28 号添加
+
+#### jetyu - [Github](https://github.com/jetyu)
+* :white_check_mark: [Snaptium](https://snaptium.com)：面向深度写作与知识管理的 Markdown 智能工作空间，本地优先架构，融合 AI 辅助写作、知识库智能体与端到端加密同步，支持 Windows/macOS/Linux
+
+#### woshiliyana - [Github](https://github.com/woshiliyana)
+* :white_check_mark: [TimedSubs](https://timedsubs.com/en/tools/subtitle-checker)：免费字幕检查工具，上传 SRT/VTT 后在浏览器本地检查时间轴、重叠、行长和阅读速度，并安全修复长行换行，无需注册、不上传文件
+
+### 2026 年 6 月 27 号添加
+
+#### Lessur(广州) - [Github](https://github.com/lessurlx)
+* :white_check_mark: [Fableclip](https://fableclip.com)：AI 视频自动化工具，输入创意即可自动写脚本、生成配音与配图，并按排期自动发布到 YouTube、TikTok 等平台
+
+### 2026 年 6 月 26 号添加
+
+#### ethanjamescolez - [Github](https://github.com/ethanjamescolez)
+* :white_check_mark: [Detector de IA](https://detector-de-ia.net/)：西班牙语优先的 AI 文本复核网站，可检查粘贴文本和文档，查看概率信号、句子高亮和可导出报告
+
+#### azt1112
+* :white_check_mark: [seedance 2.5](https://seedance25ai.run/)：AI 视频生成平台，支持文生视频和图生视频，依托 Seedance 2.5 模型生成流畅自然的 AI 视频
+
+#### tain082888
+* :white_check_mark: [计算器3000](https://jsq3000.com)：面向国内用户的免费在线计算器工具站，覆盖房贷、个税、工资到手、车贷落地价、复利、BMI 等场景，页面包含公式说明、来源依据和更新时间
+
+### 2026 年 6 月 25 号添加
+
+#### camaker(内蒙) - [Github](https://github.com/camaker)
+* :white_check_mark: [VisioArt](https://visioart.ai)：AI 图片和视频创作平台
+* :white_check_mark: [Lang Study](https://getlangstudy.com)：中文汉字描红练习平台，支持描红、复习和练习题
+* :white_check_mark: [ClassGamifyy](https://classgamify.com)：把课堂内容变成互动学习游戏的教学平台
+* :white_check_mark: [xtimer](https://xtimer.app)：用于演讲、工作坊、课堂和现场活动的远程计时器
+* :white_check_mark: [Mobyform](https://mobyform.com)：表单构建工具，支持问卷调查、工作流和回复收集
+
+#### aivideolab12 - [Github](https://github.com/aivideolab12)
+* :white_check_mark: [Seedance 2.5](https://aiseedance25.ai)：Seedance 2.5 视频生成模型在线体验，输入文字或图片即可生成高质量 AI 视频
+
+#### junwei000 - [Github](https://github.com/junwei000)
+* :white_check_mark: [aniv](https://aniv.ai)：AI 创作工具站，浏览器打开即用：AI 文生图、AI 文生视频、视频画质增强、字幕合成
+
 ### 2026 年 6 月 24 号添加
 
 #### 刀刀 - [Github](https://github.com/sfss5362)

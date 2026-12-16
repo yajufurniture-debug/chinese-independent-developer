@@ -30,7 +30,60 @@
 
 ## 项目列表
 
+### 2026 年 12 月 17 号添加
+
+#### TranslatorMax - [GitHub](https://github.com/mymark21)
+* :white_check_mark: [Translator Max](https://translatormax.com)：AI 文档翻译工具，支持 PDF、Markdown 与 TXT 文件翻译，覆盖 65+ 语言与 500+ 专业译者，保留原始排版，免费版可直接使用
+
+#### mirad - [GitHub](https://github.com/mirad-tech)
+* :white_check_mark: [Vellora](https://mirad-tech.github.io/vellora/)：开源原生 Markdown 编辑器，打开就是排版好的文档、直接在上面改，F6 一键切源码；默认不联网、无账号无统计，Windows/Linux/macOS 都能用，Windows 安装包约 17MB - [开源仓库](https://github.com/mirad-tech/vellora)
+
+#### liuzhen264 - [GitHub](https://github.com/liuzhen264)
+* :white_check_mark: [Skydive Guide](https://skydiveopenai.com/zh)：Mac 用户可以查 ChatGPT Skydive 的开通条件、跟着步骤设置语音操控，再按 Excel、Finder 等应用复制示例指令。中英文独立指南，免费阅读，与 OpenAI 无隶属关系
+
+#### jinbinyang - [GitHub](https://github.com/jinbinyang)
+* :white_check_mark: [年会抽签台](https://zhuankuai.com/o/bread/u6qxsczhf)：离线大屏抽奖工具，名单在本机处理。有人缺席只补一个名额，能用独立页面复算每轮结果。AI 辅助开发，20 人免费试用，正式版 29.90 元
+
+#### EntryKite - [GitHub](https://github.com/marynicholk)
+* :white_check_mark: [EntryKite](https://entrykite.com/zh/)：签证查询网站，在 3D 地球上选护照和目的地，就能看到要不要签证、能待多久、要花多少钱；30 个主要目的地附来源和核对日期，另有申根 90/180 天计算器和多国行程检查，免费、免注册
+
+#### zhuangyuan8585-spec - [Github](https://github.com/zhuangyuan8585-spec)
+* :white_check_mark: [运费侦探](https://yunfei-zhentan.deed.page/reader.html)：跨境物流对账工具，在浏览器本地合并多期 Excel 或 CSV，按运单核对重复扣费、补扣和跨月退款，可追溯到原表行号
+
+#### jordanxjason08-ironman - [GitHub](https://github.com/jordanxjason08-ironman)
+* :white_check_mark: [GitSteam](https://gitsteam.51winwin.com/)：像逛 Steam 一样逛 GitHub，先看桌宠、音乐工具等项目的演示，再读中英双语指南，找到作者的官方下载 - [项目仓库](https://github.com/jordanxjason08-ironman/GitSteam)
+
+#### Horace - [Github](https://github.com/horace68)
+* :white_check_mark: [AI Image to Image](https://aiimagetoimage.dev/zh)：在线 AI 图生图与分层画布工作台，上传参考图即可换背景、画笔局部重绘、拆分图层并输出原生透明 PNG 和最高 8K 成品，不设月付订阅，一次性积分包 $3.90 起，画布分层示例免登录直接体验
+
+#### 0xkaka - [GitHub](https://github.com/0xkaka), [博客](https://vpsding.com/blog)
+* :white_check_mark: [VPS叮](https://vpsding.com/)：免登录海外 VPS 实时补货监控与网络自查工具，覆盖 24 家主机商 1,000+ 套餐库存和 25 家官方优惠码，内置 32 源 IP 纯净度与双源 DNS/WebRTC 泄露检测 - [DNS 防漏直测](https://vpsding.com/dns/)
+
 ### 2026 年 12 月 16 号添加
+
+#### zzgtylor - [Github](https://github.com/zzgtylor)
+* :white_check_mark: [WordCut 字剪](https://zzgtylor.github.io/WordCut/)：浏览器音视频剪辑器，像改 Word 文档一样删掉说错的那句话，画面、声音和字幕一起剪，支持本地转写 - [开源仓库](https://github.com/zzgtylor/WordCut)
+
+#### 好AI导演团队 - [GitHub](https://github.com/haoc2986-cpu)
+* :white_check_mark: [好AI导演](https://haoaicenter.com/)：Windows 短视频制作工具，导入朗读音频后按节奏拆分镜头，先看各镜头首帧和制作报价，再决定是否生成。标准版 39 元/月
+
+#### mark-timeless - [GitHub](https://github.com/mark-timeless)
+* :white_check_mark: [PredictScope](https://predictscope.app/)：在地球上点选城市，免登录查看 AI 榜单、央行决议等事件的预测概率和相关新闻，注册后可设置概率变动提醒
+
+#### iiwish - [GitHub](https://github.com/iiwish)
+* :white_check_mark: [SoloConvert](https://soloconvert.com/zh)：把 iPhone 的 HEIC 转成 JPG、从视频里提取 MP3、把图片压到 100 KB 以内，打开网页就能做，文件在自己电脑上处理、不上传，免注册，每天免费 5 次
+
+#### First Sale Arena - [GitHub](https://github.com/metaeye51-cmd)
+* :white_check_mark: [接单成本计算器](https://d349gmtlk3a606.cloudfront.net/calculator.html?lang=zh&src=indielist)：为接到一单免费试做了好几次？输入试做次数、工时和工具费，算出保本报价和再改两小时能剩多少钱 - [离线版和算例](https://github.com/metaeye51-cmd/first-sale-arena)
+
+#### Canoe - [GitHub](https://github.com/hiETsang)
+* :white_check_mark: [SoundStickerHub](https://soundstickerhub.com/)：免费在线声音贴纸编辑器，可以给贴纸、GIF 或短视频配音效，在浏览器本地预览并导出视频，无需注册
+
+#### 制伴科技
+* :white_check_mark: [慢识](https://meta.appinn.net/t/topic/98529)：微信小程序，答 30 道生活题看自己的六维雷达图，双方同意后还能把两个人的相处习惯画在同一张图上对照，文末有小程序码
+
+#### pkuhanchao-lgtm - [Github](https://github.com/pkuhanchao-lgtm)
+* :white_check_mark: [碳基生存指南](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/)：免费双语交互指南，47 条分级策略教你牵稳绳子驾驭 AI、留住肉身爽感，含免登录页内自查与不插电抽卡 - [更多介绍](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide)
 
 #### Weekend 项目 - [GitHub](https://github.com/zhangwen9229)
 * :white_check_mark: [Weekend 周末](https://weekend.my-ai.club/)：不用登录就能按区、日期、年龄和费用找北京亲子活动，查看场馆公告和官方预约入口；站内也可以切换到展览
@@ -95,6 +148,7 @@
 
 #### Kai Jiang - [Github](https://github.com/jiangqizheng)
 * :white_check_mark: [MeetNewAI](https://meetnewai.com/zh)：AI 工具与模型选型网站，按写作、绘图等任务找工具，勾选最多 3 个模型并排看跑分和价格，免登录可查免费额度与申请条件
+* :white_check_mark: [Dotslug](https://dotslug.com)：域名与品牌用户名查重网站，输入一个名字，并发核验 30 精选后缀与 30 平台句柄，诚实三态结果，7 家注册商零联盟中立年续费与 3 年总价，免登录即可试用
 
 #### wanghao-SunSky - [GitHub](https://github.com/wanghao-SunSky)
 * :white_check_mark: [鲸续聊](https://jingxuliao.com/)：DeepSeek 旧对话迁移工具，免登录在浏览器本地查看 ZIP 或 JSON、统计字数、导出 Markdown，也可登录后导入原始 ZIP 接着聊 - [四种文件实测](https://jingxuliao.com/guides/deepseek-zip-import-error/)
@@ -178,6 +232,7 @@
 
 #### Feng Zeng - [GitHub](https://github.com/xiaofengzii)
 * :white_check_mark: [Screen Issues](https://www.screenissues.com/)：在线屏幕检测工具，用全屏纯色帮助普通用户检查手机、笔记本和显示器的坏点、亮点及漏光，无需安装或注册（免费）
+* :white_check_mark: [Left and Right Sound Test](https://leftrightsoundtest.com/)：在浏览器里分别播放左声道、右声道或双声道，快速排查耳机、耳塞和音箱的左右接反或单侧无声。免注册，也可下载立体声 WAV 在其他播放器里复查
 
 #### my19940202 - [GitHub](https://github.com/my19940202)
 * :white_check_mark: [VoiceCard](https://voicecard.app/zh?utm=github-1c7)：音频转卡片笔记工具，把录音整理成带摘要、步骤和时间线的可分享卡片，阅读友好
@@ -3922,85 +3977,6 @@
 
 #### Felix - [Github](https://github.com/greek-zzf)
 * :white_check_mark: [Loomet](https://loomet.app/)：网页端串珠图案制作工具，支持图片导入、精准珠子用量统计、真实珠子预览、手机端 Build Mode 和 PDF 导出
-
-
-### 2026 年 7 月 3 号添加
-
-#### zxcHolmes - [Github](https://github.com/zxcHolmes)
-* :white_check_mark: [AppRank](https://apprank.aibit.im)：查看 App Store 各国 App 排行榜，汲取爆款 App 思路，支持搜索任意国家 App
-
-### 2026 年 7 月 2 号添加
-
-#### AntHome(洛阳)
-* :white_check_mark: [AiSiteLink](https://www.aisitelink.com/)：传统网址导航与 AI 网址导航结合，注册后可自定义个人导航网站
-
-#### qqxufo
-* :white_check_mark: [ImgToSTL](https://imgtostl.com/)：面向 3D 打印的 AI 图片转 STL 转换器
-
-#### pi(杭州)
-* :white_check_mark: [email signature generator](https://email-signature-generator.online/)：专业邮件签名生成器（免费）
-
-#### Jimmy (北京) - [Github](https://github.com/)
-* :white_check_mark: [ToolGarden](https://toolgarden.xyz)：全能工具箱，免费在线，包含 JSON、PDF、图片、二维码、信息编解码、字幕制作等常用工具，完全本地浏览器处理，隐私安全
-
-### 2026 年 7 月 1 号添加
-
-#### woshiliyana - [Github](https://github.com/woshiliyana)
-* :white_check_mark: [AudienceCue](https://audiencecue.com/zh/tools/youtube-comment-downloader)：YouTube 公开视频评论下载和受众分析工具，粘贴视频或 Shorts 链接即可导出 CSV，并把评论整理成带证据的受众报告
-
-### 2026 年 6 月 30 号添加
-
-#### yeshimin(温州) - [Github](https://github.com/yeshimin)
-* :white_check_mark: [叉叉笔记](https://blog.yeshimin.com/2026/05/12/product-todo5/)：本地工作台，集成笔记、待办、日程、工具和密码管理，macOS App Store 桌面端可搜索安装
-
-#### JDK9762 - [Github](https://github.com/JDK9762)
-* :white_check_mark: [VideoMonkey](https://videomonkey.cc)：直接在浏览器中运行的本地视频工具箱，支持压缩、格式转换、提取音频，无需安装软件，本地运行
-
-#### hwlvipone - [Github](https://github.com/hwlvipone)
-* :white_check_mark: [Attachment Style Test](https://attachmentstyletest.app/)：深度情感依恋关系测验网站
-
-#### yoga666996 - [Github](https://github.com/yoga666996)
-* :white_check_mark: [Seed Audio](https://seed-audio.org)：AI 语音生成与在线音乐创作工具
-* :white_check_mark: [Wan3Pro](https://wan3pro.video)：AI 在线视频生成工具
-
-### 2026 年 6 月 28 号添加
-
-#### jetyu - [Github](https://github.com/jetyu)
-* :white_check_mark: [Snaptium](https://snaptium.com)：面向深度写作与知识管理的 Markdown 智能工作空间，本地优先架构，融合 AI 辅助写作、知识库智能体与端到端加密同步，支持 Windows/macOS/Linux
-
-#### woshiliyana - [Github](https://github.com/woshiliyana)
-* :white_check_mark: [TimedSubs](https://timedsubs.com/en/tools/subtitle-checker)：免费字幕检查工具，上传 SRT/VTT 后在浏览器本地检查时间轴、重叠、行长和阅读速度，并安全修复长行换行，无需注册、不上传文件
-
-### 2026 年 6 月 27 号添加
-
-#### Lessur(广州) - [Github](https://github.com/lessurlx)
-* :white_check_mark: [Fableclip](https://fableclip.com)：AI 视频自动化工具，输入创意即可自动写脚本、生成配音与配图，并按排期自动发布到 YouTube、TikTok 等平台
-
-### 2026 年 6 月 26 号添加
-
-#### ethanjamescolez - [Github](https://github.com/ethanjamescolez)
-* :white_check_mark: [Detector de IA](https://detector-de-ia.net/)：西班牙语优先的 AI 文本复核网站，可检查粘贴文本和文档，查看概率信号、句子高亮和可导出报告
-
-#### azt1112
-* :white_check_mark: [seedance 2.5](https://seedance25ai.run/)：AI 视频生成平台，支持文生视频和图生视频，依托 Seedance 2.5 模型生成流畅自然的 AI 视频
-
-#### tain082888
-* :white_check_mark: [计算器3000](https://jsq3000.com)：面向国内用户的免费在线计算器工具站，覆盖房贷、个税、工资到手、车贷落地价、复利、BMI 等场景，页面包含公式说明、来源依据和更新时间
-
-### 2026 年 6 月 25 号添加
-
-#### camaker(内蒙) - [Github](https://github.com/camaker)
-* :white_check_mark: [VisioArt](https://visioart.ai)：AI 图片和视频创作平台
-* :white_check_mark: [Lang Study](https://getlangstudy.com)：中文汉字描红练习平台，支持描红、复习和练习题
-* :white_check_mark: [ClassGamifyy](https://classgamify.com)：把课堂内容变成互动学习游戏的教学平台
-* :white_check_mark: [xtimer](https://xtimer.app)：用于演讲、工作坊、课堂和现场活动的远程计时器
-* :white_check_mark: [Mobyform](https://mobyform.com)：表单构建工具，支持问卷调查、工作流和回复收集
-
-#### aivideolab12 - [Github](https://github.com/aivideolab12)
-* :white_check_mark: [Seedance 2.5](https://aiseedance25.ai)：Seedance 2.5 视频生成模型在线体验，输入文字或图片即可生成高质量 AI 视频
-
-#### junwei000 - [Github](https://github.com/junwei000)
-* :white_check_mark: [aniv](https://aniv.ai)：AI 创作工具站，浏览器打开即用：AI 文生图、AI 文生视频、视频画质增强、字幕合成
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

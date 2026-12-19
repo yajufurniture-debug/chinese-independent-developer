@@ -16,7 +16,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 19 号添加
+
+#### Adonis0123 - [GitHub](https://github.com/Adonis0123)
+* :white_check_mark: [sideby](https://github.com/Adonis0123/sideby)：AI 编程 CLI 多账号并行管理器，同时运行工作号、个人号和 API 账号（支持 Claude Code、Codex、Grok Build、pi、Antigravity），软链接共享 skills 与 hooks，内置本地 5h/7d 额度面板和 macOS 状态栏，纯本地不读凭据（MIT 开源） - [npm](https://www.npmjs.com/package/sideby)
+
 ### 2026 年 12 月 18 号添加
+
+#### leongaooo(北京) - [GitHub](https://github.com/leongaooo)
+* :white_check_mark: [码探 CodeDigger](https://codedigger.leongao.me/appraise/?src=github&via=1c7)：接手陌生仓库前先算一笔账——输入任意 GitHub 仓库，10 秒得到新人要读几小时、先看哪几个文件；附 78 个前端库实测读数可横向对比，免费免注册，浏览器直连 GitHub - [数据与方法](https://codedigger.leongao.me/dataset/)
 
 #### fly20160817 - [GitHub](https://github.com/fly20160817)
 * :white_check_mark: [译回 · Xcode 占位符检查](https://stringreturn-check.chalkyjuniper128.chatgpt.site/)：iOS 本地化检查工具，粘贴原文和译文，按参数编号核对类型、命名标记和换行，单条检查免费，在浏览器本地处理

@@ -2,13 +2,33 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 20 号添加
+
+#### JiYe(上海) - [Github](https://github.com/chenminjie24)
+* :white_check_mark: [Smartest Contry](http://smartest-country.com/)：全球在线答题竞技小测试
+
+#### 向上研究所 - [网站](https://www.amazingindex.com/)
+* :white_check_mark: [西湖飞车 · 多人联机](https://www.amazingindex.com/race/multiplayer)：浏览器 3D 卡通多人联机赛车游戏，按杭州西湖实景浓缩 4.2 公里环湖赛道（龙翔桥起步，过断桥、白堤、杨公堤六连跳、三台山发卡弯与雷峰塔），支持 2～4 人游客免登录实时联机漂移集气喷氮气，也可单人对抗 AI 冲击排行榜；基于 Three.js + Colyseus + WebAudio 程序化配乐，手机和桌面浏览器免费直玩 - [单人赛与排行榜](https://www.amazingindex.com/race)
+
+#### qcwang - [GitHub](https://github.com/qcwang)
+* :white_check_mark: [数字归零挑战](https://bee-reg-ab.imagency.cn/mr/202611/12/6af5c091f2e4a.jpg)：微信单机解谜游戏，移动相邻数字取差、同数相消，100 关均可挑战最少步数，另有每日挑战（免费，无广告，点击查看微信游戏码）
+
+#### 知悦游戏
+* :white_check_mark: [深圳模拟器 Online](https://shenzhen.seanyxie.com/)：3D 多人城市网页游戏，从深圳湾出发，沿深南大道开车接单，和朋友去蛇口海上世界看夜间喷泉 - [新手指南](https://shenzhen.seanyxie.com/guide)
+
+#### littlePig - [GitHub](https://github.com/littlePig-zzf)
+* :white_check_mark: [Color Matching Game](https://colormatchinggame.app/?utm_source=github)：网页调色谜题，用调色刀混合颜料，按与目标色的相似度得分，支持每日同题、五色挑战和自定义色卡，可把题目发给好友比拼，手机和桌面浏览器直接玩（免费）
+
+#### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
+* :white_check_mark: [三国·天下弈](https://zh.y8.com/games/three_kingdoms_grand_stratagem)：浏览器里玩的三国大战略游戏，在 Y8 上玩，国内可以打开；36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、含广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写
+
 ### 2026 年 12 月 19 号添加
 
 #### Yuzhang - [Github](https://github.com/yuzhang-zhong)
 * :white_check_mark: [薯条建筑师 FriesCraft](https://yuzhang-zhong.github.io/mcd-fries-architect/)：浏览器 3D 物理堆叠小游戏，用薯条搭塔并在风里稳住 5 秒，Three.js + cannon-es，免安装免构建，开源 MIT - [源码](https://github.com/yuzhang-zhong/mcd-fries-architect)
 
 #### 卷死得了工作室 - [GitHub](https://github.com/Ryeblablabla)
-* :clock8: [口袋精灵·Click](https://koudaiclick.com/)：像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发
+* :clock8: [精灵奇想物语](https://koudaiclick.com/)：像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发
 
 #### Anoxia Liu (Shanghai) - [GitHub](https://github.com/bobkingdom)
 * :white_check_mark: [NBA Krillion](https://nbakrillion.org/)：每日七道 NBA 球员竞猜题，为每条线索猜一名球员，答案越冷门得分越高，七次机会内争取拿到 12 分；浏览器内免费游玩，支持英文与简体中文，无需注册

@@ -2,6 +2,20 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 21 号添加
+
+#### cpan42 - [GitHub](https://github.com/cpan42)
+* :white_check_mark: [末日之战：水滴](https://droplet2000.com/)：免费，打开浏览器就能玩，无需注册或安装。《三体Ⅱ：黑暗森林》同人即时策略游戏，可操控水滴追击，或指挥 2,000 艘战舰突围。原著里只有两艘逃了出去，你能救下第三艘吗？ - [源码与玩法](https://github.com/cpan42/droplet2000/blob/main/README.zh-CN.md)
+
+#### goo-yyh - [GitHub](https://github.com/goo-yyh)
+* :white_check_mark: [水果盒子 · Fruit Box](https://www.lvyouyou.dev/games/fruit-box)：限时凑十小游戏，用鼠标或手指框选数字之和为 10 的苹果就能消除，手机和电脑免登录游玩
+
+#### borrrrring - [Github](https://github.com/borrrrring)
+* :white_check_mark: [迷你数独](https://appgallery.huawei.com/app/detail?id=com.j.minisudoku)：极简数独，打开就能玩、自动存档续玩，离线无广告不注册 - [更多介绍](https://japps.loc.cc/#minisudoku)
+
+#### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
+* :white_check_mark: [命运军团 Fate Legion](https://playgama.ai/play/bekt2bnfo3rbgc?ref=1c7)：浏览器里玩的单人肉鸽自走棋，在 Playgama 上玩，国内可以打开；不用匹配和注册，一局十几分钟；酒馆招募英雄、阵营羁绊、站位光环、Boss 战和无尽模式，像素奇幻画风，手机电脑都能玩；免费、含广告，游戏内中英等 5 种语言（Playgama 页面为英文）；像素画由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
+
 ### 2026 年 12 月 20 号添加
 
 #### JiYe(上海) - [Github](https://github.com/chenminjie24)

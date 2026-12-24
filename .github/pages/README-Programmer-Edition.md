@@ -16,6 +16,49 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 25 号添加
+
+#### ZEVIN17 - [GitHub](https://github.com/ZEVIN17)
+* :white_check_mark: [洞见 · Insight](https://github.com/ZEVIN17/Insight-skill)：Codex / Claude Code 的开源只读项目复盘 Skill，结合设计记录、日志、数据和反馈，寻找被沿用的旧前提、被忽略的证据及值得深挖的新问题；提供 CI 排队和 SQL 学习两套可复算模拟示例，MIT 开源 - [使用说明](https://github.com/ZEVIN17/Insight-skill/blob/main/README.md)
+
+#### ayoporridge - [GitHub](https://github.com/ayoporridge)
+* :white_check_mark: [单号校对台](https://skillpay.alipay.com/shelf/product?productId=P0806000219805404&merchantCode=sheet-check)：本地核对两版发货表的 Skill，按明细 ID 找出运单号变化（如 000082 变成 82），导出带原行号的 Excel 复核单。需 Python 3.9+，AI 开发，9.90 元买断
+
+### 2026 年 12 月 24 号添加
+
+#### nativeidea-dev - [GitHub](https://github.com/nativeidea-dev)
+* :white_check_mark: [NativeIDEA](https://nativeidea-dev.github.io/zh/)：基于纯 Go 与 NSGo 构建的跨平台原生桌面 IDE（无 Electron、无 WebView、无 JVM，Apache-2.0），macOS ARM64 DMG 仅 51.6 MiB、Apple M3 Pro 实测冷启动 383.7 ms，支持 60+ 文件类型 Tree-sitter 高亮、多语言 LSP/DAP、Git 三方合并、SSH 远程开发及 Ed25519 签名原生插件，覆盖 macOS / Windows / Linux 六端 - [开源仓库](https://github.com/nativeidea-dev/nativeidea)
+
+#### 川行站长 - [GitHub](https://github.com/Bitcoinnewbee)
+* :white_check_mark: [川行 PicklePort](https://pickleportapi.com/)：面向成年人学习和工作的模型 API 中转站，可在编程助手和自建应用中按系列接入 GPT、Claude、Gemini，支付宝 5 元起充，按量计费，可逐笔核对用量和扣费 - [公开价目](https://pickleportapi.com/pricing)
+
+#### zhangglnuo-art(香港) - [Github](https://github.com/zhangglnuo-art)
+* :white_check_mark: [RDVCC 跨境支付虚拟卡](https://rdvcc.com/)：面向个人海外消费、AI 工具订阅、独立站与广告投放的 Visa/Mastercard 虚拟信用卡平台，支持 US BIN 一卡一用与 3DS 验证
+
+#### yinvoke - [GitHub](https://github.com/yinvoke)
+* :white_check_mark: [Foxlet Translate](https://github.com/yinvoke/foxlet-translate)：面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源。
+
+#### XFeedAPI - [GitHub](https://github.com/xfeedapi)
+* :white_check_mark: [XFeedAPI](https://xfeedapi.com/zh)：面向开发者与 AI Agent 的公开 X（Twitter）只读数据 API 与托管 MCP 服务，1 行修改 base_url 兼容 37 条 `/twitter/*` 路由，永不过期按量积分（标准推文 `$0.12/千条`、缓存 5 折、失败与公平空结果 `$0`），支持 REST、Streamable HTTP MCP、n8n/Dify 插件与免注册 x402 Base USDC 结算 - [更多介绍](https://xfeedapi.com/zh/docs/twitterapi-io-migration)
+
+#### Vooqi API Team - [GitHub](https://github.com/feng2026-3)
+* :white_check_mark: [Vooqi（伍六七API）](https://vooqi.xyz/)：面向开发者的多模型 API 服务，兼容 OpenAI 接口格式，提供 GPT、Claude、Gemini、Grok 等文本与图像模型访问；预付按量计费，最低充值 1 元
+
+#### yuzhang-zhong - [GitHub](https://github.com/yuzhang-zhong)
+* :white_check_mark: [Roblox Style Video Skill](https://github.com/yuzhang-zhong/roblox-style-video)：给 Claude Code、Codex、Cursor 用的 Skill，写一段剧本，它排角色、镜头和表演，在本地导出带声音和字幕的 9:16 MP4，不花钱；内置天空跑酷、恐怖走廊、咖啡店经营等 12 套题材，也能把可灵、Seedance 生成的片段剪成成片，开源 MIT - [45 秒成片](https://yuzhang-zhong.github.io/roblox-style-video/)
+
+#### Yindfeng - [GitHub](https://github.com/Yindfeng)
+* :white_check_mark: [Codex Cockpit](https://github.com/Yindfeng/codex-cockpit/releases/latest)：Windows 版 Codex 用量状态条，收起侧栏也能在输入框上方看到当前会话的上下文占用和账户已用额度，点开可查重置时间。需要 .NET 10 桌面运行时 - [源码与演示](https://github.com/Yindfeng/codex-cockpit)
+
+#### tony-sha - [GitHub](https://github.com/tony-sha)
+* :white_check_mark: [riglint](https://github.com/tony-sha/riglint)：零依赖、本地只读的 AI 编程 Agent 配置与运行时轨迹审计工具，18 条静态规则 + 6 条运行时规则，支持 CLI / MCP / Agent Skill，MIT 开源 - [在线 Playground](https://tony-sha.github.io/riglint/)
+
+#### wxkingstar - [GitHub](https://github.com/wxkingstar)
+* :white_check_mark: [CoreMan](https://github.com/wxkingstar/CoreMan)：自托管的 AI 员工平台，把 Claude Code、Codex、OpenCode 接进飞书和企业微信，同事在群里 @ 一下就能让 AI 查数据、写文档、改代码开 PR；每次按提问人自己的权限办事，写操作先发卡片确认；扫码建机器人，不需要公网 IP，Docker Compose 部署，MIT 开源 - [更新记录](https://github.com/wxkingstar/CoreMan/releases)
+
+#### kuaifan - [GitHub](https://github.com/kuaifan)
+* :white_check_mark: [DooTask](https://www.dootask.com/)：开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)
+
 ### 2026 年 12 月 23 号添加
 
 #### tszones - [GitHub](https://github.com/tszones)

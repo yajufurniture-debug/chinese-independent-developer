@@ -2,7 +2,19 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 26 号添加
+
+#### EFANCY Studio - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [听牌对照室 Wait Shift](https://betterthanhtml.com/workshop/y4prnn2r)：日麻听牌练习，先猜两种打法哪边剩的和牌张数多，再看场上亮出的牌会不会让答案反转。内置四题，也能自填牌例、打印题目和答案。支持中英日三语，免费免注册
+
 ### 2026 年 12 月 25 号添加
+
+#### EFANCY Studio - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [同桌默契大考验 One or Two?](https://betterthanhtml.com/workshop/a6o19428)：3–10 人围着一部手机猜家人的偏好，主角默选、其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，有团圆饭和节日聚会两组题，免费免注册，游戏内另有可选的收费定制题卡（EFANCY Studio 制作，使用 Codex 开发和 Claude 辅助审阅）
+* :white_check_mark: [同桌默契大考验 One or Two? 婚宴打印版](https://betterthanhtml.com/workshop/x31ndln5)：婚宴同桌用的可打印题卡，一页纸三道题、3–10 位宾客围桌玩，一人默选其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，提供 A4 与美式信纸 PDF 下载，也可直接在浏览器按屏幕玩（免费打印，另有 US$29 的婚宴定制题卡）
+
+#### 本山德彪 - [X](https://x.com/benshandebiao)
+* :white_check_mark: [小游戏厅](https://littlegamehall.com/zh/)：免费网页小游戏站，益智、街机、棋类都有，点开就玩，不用下载、不用注册，手机电脑都能玩；有排行榜，支持中英日韩等 5 种语言；做网页游戏的人也可以免费投稿上架，游戏页会写明作者并放上作者的链接
 
 #### Avrinkong - [GitHub](https://github.com/Avrinkong)
 * :white_check_mark: [进化卡包 Card Evolution Game](https://cardevolutiongame.com/)：免费在线宇宙进化题材挂机撕卡包卡牌游戏（支持[简体中文](https://cardevolutiongame.com/zh)），共 122 种原创物种、94 条合成配方、488 项变体图鉴与 6→18 格生态羁绊，含服务端校验每日挑战与纯文字无图模式；无氪金卡包、无需下载，攻略免登录公开查阅，实际游玩需联网并登录免费账号

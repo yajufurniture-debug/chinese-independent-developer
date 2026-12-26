@@ -2,7 +2,34 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 27 号添加
+
+#### limengfanqq - [GitHub](https://github.com/limengfanqq)
+* :white_check_mark: [叙场 Inkstage](https://limengfanqq.github.io/inkstage-demo/)：三篇可以自己选路的中文短故事，共十二个结局，读到一半也能换配色、调字号或回到上一个选择 - [更多介绍](https://github.com/limengfanqq/inkstage-demo#readme)
+
 ### 2026 年 12 月 26 号添加
+
+#### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
+* :white_check_mark: [夜市换班](https://sen2450yang.github.io/night-market-memory/)：在十二个摊位里找出熄灯后换掉的货品、猜卷帘后的物件、按顺序记住亮牌路线。三道单人挑战免费，手机浏览器可直接玩，无需注册。另有独立的付费团队活动版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/night-market-memory)
+
+#### bartender - [Github](https://github.com/thedogb)
+* :white_check_mark: [PlayRetroHub](https://playretrohub.com/)：在浏览器里免费游玩 14,000+ 款经典复古游戏（NES、SNES、GBA、Mega Drive、Game Boy、N64 等），无需下载或注册，支持存档与双人游玩
+
+#### 犀利豆 - [Github](https://github.com/diaozxin007)
+* :white_check_mark: [Bookillion](https://bookillion.app/)：英文文学问答游戏，每天 7 道题，每题 25 秒，按提示填写书名或角色名，答案越少见，火箭飞得越远，支持无限练习（免费）
+
+#### Utopia - [GitHub](https://github.com/yiqin-CodeWizard)
+* :white_check_mark: [Fire Talk with Me](https://firetalk.utopia-ft.com/)：灵感来自 David Lynch《Twin Peaks》（《双峰》）中的 Red Room。用一部手机轮流录音、模仿倒放，再听还原音猜原句。支持中英文，也能发链接挑战好友
+
+#### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [万物工坊](https://shengtenghou4-star.github.io/matter-workshop/)：在像素世界里用 86 种材料做实验，挖开山坡让湖水改道，观察水、热和电如何传播 - [演示](https://shengtenghou4-star.github.io/stories/sandbox-zh.html)
+* :white_check_mark: [云岬飞行](https://shengtenghou4-cape-flight.static.hf.space/)：用键盘飞过海湾的五个光环并降落，也可以切换自动驾驶练习进场 - [源码和离线版](https://github.com/shengtenghou4-star/cape-flight)
+
+#### dustss - [GitHub](https://github.com/dustss)
+* :white_check_mark: [鹿途桌游](https://climbing.dusts.me/party/)：中文在线桌游平台，可以约好友开房联机，也可以一个人和电脑玩
+
+#### WordJump (Ryan) - [X](https://x.com/mon_YST)
+* :white_check_mark: [WordJump](https://wordjump.fun/)：免费每日词梯网页游戏，一次改一个字母、从起始词爬到目标词，尽量少步数，每道题有 par 可对比；每天两道新题，另有无限练习、词梯求解器和可打印题纸。英文界面，浏览器直接玩，免费免注册（在 AI 辅助下完成）
 
 #### EFANCY Studio - [GitHub](https://github.com/efancyllc)
 * :white_check_mark: [听牌对照室 Wait Shift](https://betterthanhtml.com/workshop/y4prnn2r)：日麻听牌练习，先猜两种打法哪边剩的和牌张数多，再看场上亮出的牌会不会让答案反转。内置四题，也能自填牌例、打印题目和答案。支持中英日三语，免费免注册
@@ -37,7 +64,7 @@
 ### 2026 年 12 月 23 号添加
 
 #### gpt63games - [GitHub](https://github.com/gpt63games)
-* :white_check_mark: [GPT-6.3 游戏合集](https://gpt63games.pages.dev/)：83 款 AI 浏览器游戏精选，全部站内直接玩、免费无需注册，手机电脑都能打开
+* :white_check_mark: [GPT-6.3 游戏合集](https://gpt63games.pages.dev/)：精选 90 款用 GPT-6.3 做的浏览器游戏，全部站内自托管点开直接玩、免费无需注册，手机刷流 27 款
 
 #### Feivora - [GitHub](https://github.com/feivora)
 * :white_check_mark: [刚落地](https://esim.feivora.com/play/?ref=1c7)：每日猜目的地小游戏，看插座、时差和 10GB 流量价格，六次机会猜手机落在哪；每天一题，免费免登录；由旅行 eSIM 店 Feivora 制作，AI 协助开发

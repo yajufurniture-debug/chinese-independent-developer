@@ -16,6 +16,43 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 28 号添加
+
+#### sunsiyuan - [GitHub](https://github.com/sunsiyuan)
+* :white_check_mark: [HaryAI](https://haryai.com/zh)：视频、图片和对话模型的 API，有 Seedance、可灵、Wan、DeepSeek、Claude 等，预充值、按用量扣费，能在 Claude Code、Codex、ComfyUI、n8n 里用 - [接口文档](https://haryai.com/zh/docs/api)
+* :white_check_mark: [comfyui-haryai](https://github.com/haryai-com/comfyui-haryai)：ComfyUI 节点包，在工作流里调用 HaryAI 的视频、图片和 DeepSeek 对话模型，附示例工作流，代码开源
+
+### 2026 年 12 月 27 号添加
+
+#### kkm6744 - [GitHub](https://github.com/kkm6744)
+* :white_check_mark: [Git by Rail](https://kkm6744.github.io/git-by-rail/?lang=zh&theme=aurora&strip=1)：把 GitHub 贡献图画成像素火车，每节车厢代表一周，七扇窗按每天的贡献亮灯，能导出 README 动画和单周截图 - [源码](https://github.com/kkm6744/git-by-rail)
+* :white_check_mark: [RowVista](https://github.com/kkm6744/rowvista)：给每天导出的 CSV 留本地版本，按主键追查某条记录哪天消失、哪次改动第一次超限 - [交互样表](https://kkm6744.github.io/rowvista/?lang=zh)
+
+#### DemoAtlas
+* :white_check_mark: [DemoAtlas](https://show.mashangjia.com/zh/)：开源项目演示图鉴，安装前先看 30 个实用项目的官方演示、GitHub 核实数据与真实 Release 下载形态，提供任务指南、组合专题与公开口径榜单，中英日韩西五语、免注册无广告 - [榜单](https://show.mashangjia.com/zh/charts/)
+
+
+#### MiraPhase - [GitHub](https://github.com/MiraPhase)
+* :white_check_mark: [ResumeLens](https://resumelens.xstephenmoody1982x.chatgpt.site/)：Codex 长会话用量自查工具，在浏览器本地读取一条 JSONL，按未缓存输入量找出续聊后命中率骤降的请求，免费版无需登录、可断网运行 - [单文件下载与统计口径](https://github.com/MiraPhase/ResumeLens)
+
+#### AthrunChen - [GitHub](https://github.com/AthrunChen)
+* :white_check_mark: [Ainestra Cloud](https://ainestracloud.com/zh-hans/)：AI 多协议与多模态统一网关，一个 API Key 原生透传 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议及生图、异步视频、音乐和 3D 接口，兼容 Claude Code、Codex CLI、DeepChat、ComfyUI 与 Dify，免登录可查实时公开价目表 - [价格与模型](https://ainestracloud.com/zh-hans/pricing/)
+* :white_check_mark: [Prompt Cache Radar](https://github.com/AthrunChen/prompt-cache-radar)：零依赖本地代理与 MCP 诊断工具，实时统计 Claude Code、Codex 与 Cursor 的 Prompt Cache 命中率并定位破坏前缀缓存的动态字段，已上架全球官方 MCP 注册表，MIT 开源免费 - [实测基准站](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/zh/)
+* :white_check_mark: [MCP Tool Token Budget](https://github.com/AthrunChen/mcp-tool-token-budget)：离线 MCP 工具定义 Token 预算审计 CLI 与 MCP 服务，统计多组 MCP Server 每轮静默注入的 JSON Schema Token 开销并支持 CI 阈值门禁，已上架全球官方 MCP 注册表，MIT 开源免费 - [MCP 基准页](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/zh/)
+* :white_check_mark: [Ainestra Multimodal MCP](https://github.com/AthrunChen/ainestra-multimodal-mcp)：面向 Claude Code、Cursor 与 Codex 的多模态 MCP 服务（v1.4.0，MIT 开源），内置生图、异步视频先估价再提交、音乐与 3D 资产等 10 个工具，提供多架构 Docker 镜像与 `.mcpb` 桌面扩展，已上架全球官方 MCP 注册表 - [多模态实战手册](https://athrunchen.github.io/multimodal-ai-workflow-playbook/zh/)
+
+#### ppppww - [GitHub](https://github.com/ppppww)
+* :white_check_mark: [绿光 Relay Check](https://github.com/ppppww/greenlight-relay-check)：零依赖 Node.js 命令行工具，从脱敏记录里找出 HTTP 200 却没有正文的请求，离线计算有效回复率、中位延迟和 P95，附 8 条可复算样例 - [在线成功率计算器](https://apijiance.com/topics/ai-api-availability-test.html#tool)
+
+#### Maffiay - [GitHub](https://github.com/Maffiay)
+* :white_check_mark: [AgentTraceLab](https://maffiay.github.io/agent-tracelab/)：零依赖 Node.js 24 AI Agent 可观测性基准与故障复现工具，复现死循环重复扣款、提示注入等 5 类静默生产故障，内置 Sentry `gen_ai.*` / OpenTelemetry OTLP 追踪导出与 5 套确定性运行时护栏，MIT 开源免费 - [开源仓库](https://github.com/Maffiay/agent-tracelab)
+* :white_check_mark: [MetricGuard](https://github.com/Maffiay/metricguard)：零依赖离线可观测性 FinOps 静态检查 CLI（v1.1.0），在 PR 合入前扫描 OpenTelemetry、Prometheus、Datadog、CloudWatch 与 Sentry 的 16 类高基数标签爆炸隐患并估算月度账单冲击，支持 SARIF 输出，MIT 开源
+* :white_check_mark: [BackupGrid](https://github.com/Maffiay/backupgrid)：零外部依赖、单容器自托管多厂商备份审计看板（Node 24 + 原生 SQLite），内置 SMTP 端口解析 Veeam、Proxmox、群晖、TrueNAS、Restic、Borg 与 `pg_dump` 备份邮件，专抓退出码为 0 却体积骤降的静默坏备份，MIT 开源
+* :white_check_mark: [ChronoLedger](https://github.com/Maffiay/chronoledger-vscode)：100% 本地离线、零后台守护进程的 VS Code / Cursor / Windsurf 编码工时与 Git 分支可计费工时单插件，按 MIT 开源免费提供 `.vsix` 安装包
+
+#### Evilpeach1 - [GitHub](https://github.com/Evilpeach1)
+* :white_check_mark: [Blind Fate](https://github.com/Evilpeach1/Blind-Fate)：给用 AI 写软件、自己看不懂代码的人做的 Python 内核。换个 AI 接手，可以把新功能单独写成插件，再拿以前跑过的例子，看看老功能还对不对 - [为什么做这个项目](https://github.com/Evilpeach1/Blind-Fate/blob/main/README.zh-CN.md)
+
 ### 2026 年 12 月 26 号添加
 
 #### wlgljh - [GitHub](https://github.com/wlgljh)
@@ -85,6 +122,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### stillcuriouscat - [GitHub](https://github.com/stillcuriouscat), [博客](https://stillcuriouscat.com)
 * :white_check_mark: [orchplay](https://github.com/stillcuriouscat/orchplay)：编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI - [更多介绍](https://stillcuriouscat.com/orchplay/)
+* :white_check_mark: [VoType](https://github.com/stillcuriouscat/votype)：Linux 离线语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，中英文可以混着说；开源免费，用命令行安装，支持 Ubuntu 22.04/24.04 的 Xorg 登录（不支持 Wayland）
 
 #### Fruit(长沙) - [Github](https://github.com/cscxigua)
 * :white_check_mark: [水果 AI 中转站](https://www.cscxigua.com/pricing.html)：大模型 API 中转站，OpenAI 兼容，一个 Key 调 Claude、GPT、Gemini、DeepSeek；预付按量计费、余额不过期，充值 ¥6.8 / ¥34 / ¥68 / ¥136 / ¥340 五档（¥6.8 = $1），新注册不赠送额度

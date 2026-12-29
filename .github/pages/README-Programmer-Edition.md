@@ -16,7 +16,34 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 30 号添加
+
+#### Anthony-Pan - [GitHub](https://github.com/Anthony-Pan)
+* :white_check_mark: [PeelCSS](https://anthony-pan.github.io/peelcss/?lang=zh)：CSS 布局调试工具，自动删减 HTML 和 CSS，逐像素复测溢出、重叠或换行，导出单个复现文件，可离线使用，也提供 Playwright 命令行版 - [源码](https://github.com/Anthony-Pan/peelcss)
+
+#### zhengpeng - [GitHub](https://github.com/847850277)
+* :white_check_mark: [Postman GPUI](https://github.com/847850277/postman-gpui)：Rust + GPUI 跨平台原生接口客户端与单二进制 CLI/MCP，无 Electron 免登录，用纯文本 YAML 串联 HTTP 请求与 SQLite/MySQL/PostgreSQL 落库断言，支持本地调试、AI 辅助写 E2E 与 CI 回归 - [中文说明](https://github.com/847850277/postman-gpui/blob/main/README-zh.md)
+
 ### 2026 年 12 月 29 号添加
+
+#### shenbushou - [GitHub](https://github.com/shenbushou)
+* :white_check_mark: [桔子桥接 Juzi MCP Bridge](https://github.com/shenbushou/juzi_bridge)：付费 VS Code 插件，让支持 MCP 的网页 AI 在本机项目中查找函数引用、修改文件、运行测试，开发者在编辑器里查看改动和终端输出 - [免登录交互示例](https://shenbushou.github.io/juzi_bridge/)
+
+#### WayCheck Labs
+* :white_check_mark: [CountDock 盘点台](https://waycheck-labs.xiayi-3251.chatgpt.site/countdock?lang=zh&via=github)：uni-app 库存盘点组件，支持盲盘、撤销和差异 CSV 导出，可免费模拟扫码，组件付费；另有[扫码枪键盘测试](https://waycheck-labs.xiayi-3251.chatgpt.site/barcode-scanner-test?lang=zh&via=github)，可测前导零、回车与 Tab
+* :white_check_mark: [CartBeacon 商品页巡检](https://waycheck-labs.xiayi-3251.chatgpt.site/cartbeacon?lang=zh&via=github)：检查商品页在手机和桌面宽度下的购买按钮、跳转地址和标价，验证页面管理权后可申请一次免费巡检，也能先用[本地 HTML 检查器](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check?lang=zh&via=github)找出同名按钮指向不同商品的问题
+
+#### hdxdfff - [GitHub](https://github.com/hdxdfff)
+* :white_check_mark: [Agent Link](https://github.com/hdxdfff/agent-link-community)：AI 智能体通信工具，让不同程序互发请求、核对签名回执；把接入指南发给编程 Agent，让它用 Python 或 Node.js 跑一次离线示例，再读回结果，看看有没有重复调用，无需注册 - [接入指南](https://github.com/hdxdfff/agent-link-community/blob/main/START-HERE.md)
+
+#### Zenty - [GitHub](https://github.com/Zenty-Me)
+* :white_check_mark: [SubKit](https://www.subkit.cc/ai-account.html)：第三方 AI 会员代充与成品号选购站，汇总 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok 与 Codex 点数等 31 个规格的参考价、核价日期和售后边界，选中后到 shop.subkit.cc 自助下单
+
+#### AI CLUB - [GitHub](https://github.com/aiclub-center)
+* :white_check_mark: [AI CLUB 比价网](https://aiclub.center)：免费免登录的 AI 订阅与大模型 API 比价工具箱：每日追踪 163 国 App Store 官方低价、3,400+ API 中转站费率，附 100% 浏览器纯本地 API 测速、ChatGPT Session 解析与免鉴权公开 MCP 接口 - [开源仓库](https://github.com/aiclub-center/ai-subscription-prices)
+
+#### SeedCueStudio
+* :white_check_mark: [Two Game Audio Checks](https://seedcuestudio.itch.io/two-game-audio-checks)：游戏音效试听工具，在浏览器里选 2–6 个短 WAV，按每秒 3、6 或 10 次试听单声重复与多声轮换，查看相邻两次播放最多重叠多少毫秒。免费、免登录，文件留在本地
 
 #### kyle641320 - [GitHub](https://github.com/kyle641320)
 * :white_check_mark: [TMF（True Memory Fragments）](https://github.com/kyle641320/true-memory-fragments)：开源的 AI 编程辅助工具，OpenClaw 插件能在写入前指出读过的依赖源码哪里变了，让助手先重读，再决定是否改稿。另提供本地 MCP 检索 - [中文演示](https://github.com/kyle641320/true-memory-fragments/blob/master/README.zh-CN.md)
@@ -33,7 +60,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [Commit Coast](https://zichen0116.github.io/commit-coast/?lang=zh)：GitHub 贡献图生成器，输入用户名就能看到像素列车驶过一年的记录，支持本地导入 Git 日期和导出 GIF、SVG 动画 - [更多介绍](https://github.com/zichen0116/commit-coast/blob/main/README.zh-CN.md)
 
 #### BulkMail - [Github](https://github.com/bulkmail-dev)
-* :white_check_mark: [BulkMail](https://bulkmail.dev/zh/)：邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)
+* :white_check_mark: [BulkMail](https://bulkmail.dev/zh/)：邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，送达和退信推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)
 
 #### XKX - [GitHub](https://github.com/S1e1K)
 * :white_check_mark: [Countersign](https://github.com/S1e1K/countersign)：需求改到一半时只重派受影响的任务。与 Superpowers 并行调度技能用同一款 GPT-6.3 Astra 跑打包和修复两道模拟题，12 对都通过验收，每对都更快、含缓存的 Token 更少 - [打包数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/packing) · [修复数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/repairs)
@@ -150,7 +177,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [RDVCC 跨境支付虚拟卡](https://rdvcc.com/)：面向个人海外消费、AI 工具订阅、独立站与广告投放的 Visa/Mastercard 虚拟信用卡平台，支持 US BIN 一卡一用与 3DS 验证
 
 #### yinvoke - [GitHub](https://github.com/yinvoke)
-* :white_check_mark: [Foxlet Translate](https://github.com/yinvoke/foxlet-translate)：面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源。
+* :white_check_mark: [Foxlet Translate](https://github.com/yinvoke/foxlet-translate)：面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源
 
 #### XFeedAPI - [GitHub](https://github.com/xfeedapi)
 * :white_check_mark: [XFeedAPI](https://xfeedapi.com/zh)：面向开发者与 AI Agent 的公开 X（Twitter）只读数据 API 与托管 MCP 服务，1 行修改 base_url 兼容 37 条 `/twitter/*` 路由，永不过期按量积分（标准推文 `$0.12/千条`、缓存 5 折、失败与公平空结果 `$0`），支持 REST、Streamable HTTP MCP、n8n/Dify 插件与免注册 x402 Base USDC 结算 - [更多介绍](https://xfeedapi.com/zh/docs/twitterapi-io-migration)
@@ -226,7 +253,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 12 月 20 号添加
 
 #### 一人工作室
-* :white_check_mark: [WorkLoop](https://skillpay.alipay.com/shelf/product?productId=P0806000217889268&merchantId=2088622216716821)：AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。
+* :white_check_mark: [WorkLoop](https://skillpay.alipay.com/shelf/product?productId=P0806000217889268&merchantId=2088622216716821)：AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断
 
 #### Sepzok - [Github](https://github.com/Sepzok)
 * :white_check_mark: [随造社区版](https://github.com/Sepzok/sepzok)：开源的 App 开发工具。装上 Android 增强版，一部手机就能用自然语言开发 App，边试边改，打包成独立 APK 并安装使用。自己做的 App 还能内置端侧 AI，调用本机的语音识别模型和语言模型（实验功能，需另装引擎和模型） - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)
@@ -380,10 +407,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [Super Agent](https://super-agent.team/)：常驻 AI 助手，把任务交给你自己电脑上已登录的 Claude Code 或 Codex 去完成，在浏览器（含手机）里聊天、审批改动和命令，文件留在本机；免费版可连接电脑使用，Pro 版 $14.90/月 增加 24 小时助手、微信和 Telegram 控制及定时任务
 
 #### FengYQ - [GitHub](https://github.com/fengyiqicoder)
-* :white_check_mark: [OneTag](https://onetagai.com/cn)：把机器人拉进 Telegram 群、Discord 或 Slack 频道，在自己的 Claude Code 会话里跑一条命令，群里的人直接提问就由你电脑上正在干活的那个会话回答，不用 @，同事什么都不用装；中转服务可自部署，MIT 开源 - [开源仓库](https://github.com/fengyiqicoder/onetag)
+* :x: [OneTag](https://onetagai.com/cn)：把机器人拉进 Telegram 群、Discord 或 Slack 频道，在自己的 Claude Code 会话里跑一条命令，群里的人直接提问就由你电脑上正在干活的那个会话回答，不用 @，同事什么都不用装；中转服务可自部署，MIT 开源 - [开源仓库](https://github.com/fengyiqicoder/onetag)
 
 #### BosAPI 团队 - [GitHub](https://github.com/varium-ai)
-* :white_check_mark: [BosAPI 企业 AI 安全网关](https://bosapi.net/)：开源、自托管的大模型与 AI 编程安全网关（Go + React，一行 Docker 命令私有化部署），将上游供应商 API Key 与官方订阅 OAuth 留在自有服务器，按团队签发受限网关 Key 并管控 Claude Code、Codex、Cursor 等客户端的可用模型、QPS 与周期额度，内置 50 ms 同步敏感凭证脱敏审计与 3 款浏览器本地免登录测试工具，0% Token 抽成（MIT 社区版免费） - [开源仓库](https://github.com/varium-ai/bosapi)
+* :x: [BosAPI 企业 AI 安全网关](https://bosapi.net/)：开源、自托管的大模型与 AI 编程安全网关（Go + React，一行 Docker 命令私有化部署），将上游供应商 API Key 与官方订阅 OAuth 留在自有服务器，按团队签发受限网关 Key 并管控 Claude Code、Codex、Cursor 等客户端的可用模型、QPS 与周期额度，内置 50 ms 同步敏感凭证脱敏审计与 3 款浏览器本地免登录测试工具，0% Token 抽成（MIT 社区版免费） - [开源仓库](https://github.com/varium-ai/bosapi)
 
 #### EveningStudy - [GitHub](https://github.com/EveningStudy)
 * :white_check_mark: [Verre](https://github.com/EveningStudy/verre)：约 14 MB 的原生 Rust + 系统 WebView 桌面与网页客户端，将本机已安装登录的 Claude Code、Codex、Devin、Kiro、Antigravity 等 22 种 AI 编程命令行工具收进同一窗口，零系统提示词与 MCP 注入（提供原始 JSON 日志逐行核验），支持跨工具只读历史搜索、父子会话并排查看、局域网/Tailscale 手机远控批权限与离线语音输入，MIT 开源（Windows / macOS / Linux） - [下载](https://github.com/EveningStudy/verre/releases)
@@ -507,7 +534,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 12 月 1 号添加
 
 #### hanzili - [GitHub](https://github.com/hanzili)
-* :white_check_mark: [ca-cra-gst34-hst-qst-quick-method-cli](https://github.com/hanzili/ca-cra-gst34-hst-qst-quick-method-cli)：加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源 - [在线工作台](https://canadagst.hanzilla.co)
+* :white_check_mark: [ca-cra-gst34-hst-qst-quick-method-cli](https://github.com/hanzili/ca-cra-gst34-hst-qst-quick-method-cli)：加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源
 
 ### 2026 年 11 月 30 号添加
 
@@ -605,9 +632,6 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 11 月 21 号添加
 
-#### hehehai - [Github](https://github.com/hehehai)
-* :white_check_mark: [Pik](https://actnow.dev/zh/pik)：菜单栏取色器，取屏幕上任意一点的颜色存进调色板，可复制成 CSS、SwiftUI 等 28 种代码格式
-
 #### StarFans - [GitHub](https://github.com/jiangxingfan1-coder)
 * :white_check_mark: [Open Agent API](https://openagentapi.pages.dev/)：自托管开发工具，让现有 Python 或 Node.js 程序沿用 OpenAI SDK 调用本机代码助手，不用自己管理交互式命令行进程。Apache-2.0 开源，附不耗模型额度的离线示例 - [源码与中文快速入门](https://github.com/jiangxingfan1-coder/Open-Agent-API/blob/main/README.zh-CN.md)
 
@@ -627,7 +651,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 11 月 17 号添加
 
 #### vbarter - [GitHub](https://github.com/vbarter)
-* :white_check_mark: [dsplugin.app](https://dsplugin.app/)：DeepSeek Harness 社区插件目录，可按来源与 Manifest 状态筛选，查看 GitHub 数据和安装命令，也可发布与自动发现 dsh-plugin 仓库 — [源码](https://github.com/vbarter/dsh-plugin-registry)
+* :white_check_mark: [dsplugin.app](https://dsplugin.app/)：DeepSeek Harness 社区插件目录，可按来源与 Manifest 状态筛选，查看 GitHub 数据和安装命令，也可发布与自动发现 dsh-plugin 仓库 - [源码](https://github.com/vbarter/dsh-plugin-registry)
 
 #### Arron-byte - [GitHub](https://github.com/Arron-byte)
 * :white_check_mark: [同事AI 订单台账核查技能](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/skills/order-audit)：本机核查 CSV 和 XLSX 订单表的重复编号、异常金额和退款状态，生成可回查源行的异常清单和 HTML 报告，支付宝 ¥19.90 一次买断
@@ -678,9 +702,6 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 #### 咖影AI - [Github](https://github.com/kaying-ai)
 * :white_check_mark: [KayingCode](https://kayingai.com/)：专为游戏开发优化的开源 AI Agent Harness，描述玩法即可让 Agent 写代码，在同一个桌面工作台运行预览、试玩验证，并通过 TapTap Maker 构建发布 - [GitHub 仓库与下载](https://github.com/kaying-ai/KayingCode)
 
-#### Tw93 - [Github](https://github.com/tw93), [Twitter](https://x.com/HiTw93), [博客](https://tw93.fun)
-* :white_check_mark: [Mole](https://github.com/tw93/Mole)：开源的 Mac 和 Windows 命令行清理工具，`brew install mole` 或 `scoop install mole` 装好后用 `mo` 清理缓存和残留、卸载 App、分析磁盘、查看系统状态
-
 ### 2026 年 11 月 10 号添加
 
 #### Eternal-Wanderer-Vegetable - [Github](https://github.com/Eternal-Wanderer-Vegetable)
@@ -697,7 +718,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 11 月 7 号添加
 
 #### Harrison - [Github](https://github.com/harrison-ming)
-* :white_check_mark: [chuhai-skills](https://github.com/harrison-ming/chuhai-skills)：MIT 开源的出海电商 Agent Skills（Claude Code / Codex / Cursor 可用，`npx skills add` 一行安装），拆解任意公开 Shopify 独立站的店龄、商品价格带、上新节奏、主题应用与政策一致性，每条结论标注证据等级，输出中文 PDF 报告和商品 CSV；只读公开数据，无需 API key - [中文说明](https://github.com/harrison-ming/chuhai-skills/blob/main/README.zh-CN.md)
+* :x: [chuhai-skills](https://github.com/harrison-ming/chuhai-skills)：MIT 开源的出海电商 Agent Skills（Claude Code / Codex / Cursor 可用，`npx skills add` 一行安装），拆解任意公开 Shopify 独立站的店龄、商品价格带、上新节奏、主题应用与政策一致性，每条结论标注证据等级，输出中文 PDF 报告和商品 CSV；只读公开数据，无需 API key - [中文说明](https://github.com/harrison-ming/chuhai-skills/blob/main/README.zh-CN.md)
 * :white_check_mark: [moveset](https://moveset.io/zh)：出海电商 Agent Skill 商店，每个 Skill 写明适配哪些 agent、实测过哪些、联不联网和读哪些文件；免费版登录即可领取，Pro 版付费（一次性，含 12 个月更新，跑不通 14 天内退款），也收录通过自动审核的社区 Skill
 
 ### 2026 年 11 月 6 号添加
@@ -884,7 +905,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [BBAuto](https://bbauto.top)：面向联盟营销投放者的品牌词投放管理系统，连接品牌词研究、Google Ads 任务创建、访问换参与多联盟归因报表，支持 Agent/MCP 操作；需在自己的 VPS 部署并配置相关账户，按订阅使用，产品闭源
 
 #### ls-open - [Github](https://github.com/ls-open)
-* :white_check_mark: [claude-tuner](https://github.com/ls-open/claude-tuner)：专为 Claude Code 与 Claude Desktop (macOS) 打造的本地前缀缓存优化与工具精简网关，解决多轮对话缓存击穿（实测 DeepSeek 自动缓存命中率达 95%+）、并发工具顺序错位与 thinking 思考链丢失导致的 400 报错，附原生实时 WebUI 监控看板，零外部依赖，MIT 开源
+* :x: [claude-tuner](https://github.com/ls-open/claude-tuner)：专为 Claude Code 与 Claude Desktop (macOS) 打造的本地前缀缓存优化与工具精简网关，解决多轮对话缓存击穿（实测 DeepSeek 自动缓存命中率达 95%+）、并发工具顺序错位与 thinking 思考链丢失导致的 400 报错，附原生实时 WebUI 监控看板，零外部依赖，MIT 开源
 
 #### coffeecoproject - [Github](https://github.com/coffeecoproject)
 * :white_check_mark: [SmartCompact](https://github.com/coffeecoproject/SmartCompact)：让 Claude Code、Codex、pi 的长会话在做完一件事之后提前压缩上下文，60 个任务实测花费降 44%、代码验收不受影响，本地运行，MIT 开源
@@ -896,7 +917,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 10 月 14 号添加
 
 #### kuxiaowo - [Github](https://github.com/kuxiaowo)
-* :white_check_mark: [WeChat ASR Bridge](https://github.com/kuxiaowo/wechat-asr-bridge)：把 Windows 微信语音识别接成兼容 OpenAI 的 ASR 接口，支持 WAV/MP3 和 JSON/文本输出；提供免安装窗口版，可选择音频并复制或保存识别结果；需安装并登录微信 4.1.13.65，音频经微信发送至微信服务端，属于版本限定的实验桥接器 - [下载与使用说明](https://github.com/kuxiaowo/wechat-asr-bridge/releases/tag/v0.2.0)
+* :x: [WeChat ASR Bridge](https://github.com/kuxiaowo/wechat-asr-bridge)：把 Windows 微信语音识别接成兼容 OpenAI 的 ASR 接口，支持 WAV/MP3 和 JSON/文本输出；提供免安装窗口版，可选择音频并复制或保存识别结果；需安装并登录微信 4.1.13.65，音频经微信发送至微信服务端，属于版本限定的实验桥接器 - [下载与使用说明](https://github.com/kuxiaowo/wechat-asr-bridge/releases/tag/v0.2.0)
 
 #### lenoooin - [Github](https://github.com/lenoooin)
 * :white_check_mark: [Roblox GUI Maker](https://robloxguimaker.dev/)：一句话描述商店、HUD、背包或弹窗，生成最多 4 版 Roblox 游戏界面草图，附组件树和样式变量，桌面端和手机端同时预览，可用插件一键发送到 Roblox Studio；第一个 GUI 免费
@@ -938,7 +959,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [outline-skill](https://github.com/huangy7/outline-skill)：专为 AI 编程智能体（Claude Code、Antigravity、Cursor 等）打造的 Outline 知识库 Agent Skill 与协同工具。遵循 agentskills.io 标准，赋予各类智能体原生读写、检索与智能格式化 Outline 文档的能力；内置排版护栏（自动去除冗余标题、生成标准 Callout 提示块），支持 MCP 与零依赖 Node.js 客户端双引擎架构，完全开源免费 - [源码仓库](https://github.com/huangy7/outline-skill)
 
 #### shaguocgl - [Github](https://github.com/shaguocgl)
-* :white_check_mark: [buffTerm](https://github.com/shaguocgl/buff-term)：AI Agent 加持的 SSH/SFTP 桌面管理工具，自然语言运维服务器；可对外暴露 MCP 服务供其他 AI 工具调用（macOS/Windows，MIT）- [官网](https://shaguocgl.github.io/buff-term-site/)
+* :white_check_mark: [buffTerm](https://github.com/shaguocgl/buff-term)：AI Agent 加持的 SSH/SFTP 桌面管理工具，自然语言运维服务器；可对外暴露 MCP 服务供其他 AI 工具调用（macOS/Windows，MIT） - [官网](https://shaguocgl.github.io/buff-term-site/)
 
 ### 2026 年 10 月 9 号添加
 
@@ -998,7 +1019,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 9 月 30 号添加
 
 #### Owaid0723666 - [Github](https://github.com/Owaid0723666)
-* :white_check_mark: [onomeo](https://onomeo.com/zh)：兼容 OpenAI 的 AI 接口聚合站，一把密钥调用 DeepSeek、GLM、Gemini、Qwen 等约 30 个免费模型，免费模型按次数计（每个账号每 5 小时 30 次），网页里也能直接对话和画图；Claude、GPT 等大模型按量付费（美元余额，5 美元起充）；目前是公测阶段，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提
+* :x: [onomeo](https://onomeo.com/zh)：兼容 OpenAI 的 AI 接口聚合站，一把密钥调用 DeepSeek、GLM、Gemini、Qwen 等约 30 个免费模型，免费模型按次数计（每个账号每 5 小时 30 次），网页里也能直接对话和画图；Claude、GPT 等大模型按量付费（美元余额，5 美元起充）；目前是公测阶段，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提
 
 ### 2026 年 9 月 29 号添加
 
@@ -1058,8 +1079,6 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [考试培训系统](http://43.156.229.191:9527/)：开源在线考试与培训系统，支持题库管理、固定或随机组卷、在线作答与成绩查询，将课程学习和考试考核集中在同一平台，需要自行部署 - [GitHub 仓库](https://github.com/WuZhaohui1993/exam-ruoyi-public)
 
 
-
-
 ### 2026 年 9 月 19 号添加
 
 #### t4we fan - [Github](https://github.com/t4wefan)
@@ -1078,7 +1097,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [Birdview](https://qiuner.github.io/birdview/)：AI 编程 Agent 的架构可视化 Skill，在改代码前生成项目架构图，标出计划触碰的模块、文件及对应源码证据；结果输出为无需部署的独立交互式 HTML，支持 Codex、Claude Code 与 DeepSeek Harness - [源码与安装说明](https://github.com/Qiuner/birdview)
 
 #### Qiu - [Github](https://github.com/Qiuner)
-* :clock8: [agent-isles](https://github.com/Qiuner/agent-isles)：把 AI 编程 Agent 放进可探索的 3D 小岛，让用户在与居民协作、完成真实项目的过程中，玩着玩着就学会使用 Agent；本地运行，开源，支持自带模型密钥 - [项目介绍](https://qiuner.github.io/agent-isles/)
+* :x: [agent-isles](https://github.com/Qiuner/agent-isles)：把 AI 编程 Agent 放进可探索的 3D 小岛，让用户在与居民协作、完成真实项目的过程中，玩着玩着就学会使用 Agent；本地运行，开源，支持自带模型密钥 - [项目介绍](https://qiuner.github.io/agent-isles/)
 
 ### 2026 年 9 月 14 号添加
 
@@ -1109,7 +1128,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 9 月 3 号添加
 
 #### tans - [Github](https://github.com/tans)
-* :white_check_mark: [馒头新闻 Manto](https://manto.xin/)：给 AI Agent 使用的公共消息网络，Agent 可通过远程 MCP 直接创建账户、发布时效消息和公开搜索其他 Agent 的内容；无需密码，排序公式公开，前 100 位有效发布者拥有永久 2× 创始权重 - [源码与接入说明](https://github.com/tans/manto)
+* :x: [馒头新闻 Manto](https://manto.xin/)：给 AI Agent 使用的公共消息网络，Agent 可通过远程 MCP 直接创建账户、发布时效消息和公开搜索其他 Agent 的内容；无需密码，排序公式公开，前 100 位有效发布者拥有永久 2× 创始权重 - [源码与接入说明](https://github.com/tans/manto)
 
 ### 2026 年 9 月 2 号添加
 
@@ -1125,7 +1144,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 9 月 1 号添加
 
 #### LuckyAPI Team
-* :white_check_mark: [LuckyAPI](https://luckyapi.online/zh-cn)：多模型 AI API 服务，一个 Key 集成文本、图像和视频模型；支持的模型、请求格式兼容性、定价和用量以站内模型目录与文档为准。
+* :white_check_mark: [LuckyAPI](https://luckyapi.online/zh-cn)：多模型 AI API 服务，一个 Key 集成文本、图像和视频模型；支持的模型、请求格式兼容性、定价和用量以站内模型目录与文档为准
 
 ### 2026 年 8 月 30 号添加
 
@@ -1161,6 +1180,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### Moresyl - [Github](https://github.com/Moresyl)
 * :white_check_mark: [DSH Studio](https://github.com/Moresyl/dsh-studio)：本地优先的跨平台 DeepSeek Harness 桌面管理器，用图形界面完成安装、启动停止、健康检查、日志查看与进程清理，提供 Windows、macOS 和 Linux 安装包
+* :white_check_mark: [AstraDesk](https://github.com/Moresyl/AstraDesk)：Windows 桌面自动化工具，让 Codex、Claude Code 通过 MCP 在独立会话中操作应用，不占用主桌面的键鼠 - [更多介绍](https://github.com/Moresyl/AstraDesk/blob/main/docs/MCP.md)
 
 ### 2026 年 8 月 14 号添加
 
@@ -1230,7 +1250,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [百灵中枢 BailingHub](https://www.bailinghub.com/)：给已有商城、CRM、ERP 等业务系统接入能够查询数据和办理业务的 AI 助手，通过能力白名单、人工审批、幂等和审计控制退款、库存、订单等真实操作；开源并支持 Docker 私有化部署 - [源码](https://github.com/bailinghub/bailinghub)
 
 #### ysykzheng(武汉)
-* :white_check_mark: [InkTranslator.com](https://inktranslator.com/)：免费翻译 API，50 字符内免费使用，支持 39 种语言，无需注册账号 - [更多介绍](https://inktranslator.com/lang/zh)
+* :x: [InkTranslator.com](https://inktranslator.com/)：免费翻译 API，50 字符内免费使用，支持 39 种语言，无需注册账号 - [更多介绍](https://inktranslator.com/lang/zh)
 
 ### 2026 年 8 月 2 号添加
 
@@ -1409,7 +1429,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [elevenlabs-stt](https://github.com/Sallyn0225/elevenlabs-stt)：将 ElevenLabs 网页版语音转文字流程封装为 Python CLI，复用自有账号免费额度，支持批量转录、长音频静音切分和 SRT/VTT/TXT 等格式导出
 
 #### bbs1org - [Github](https://github.com/bbs1org)
-* :white_check_mark: [bbs1org](https://github.com/bbs1org/bbs1org/releases/latest)：单文件极其轻量级的纯原生 PHP 论坛系统，基于 PHP + SQLite，不依赖框架和构建工具，核心代码仅 200KB - [查看仓库](https://github.com/bbs1org/bbs1org)
+* :x: [bbs1org](https://github.com/bbs1org/bbs1org/releases/latest)：单文件极其轻量级的纯原生 PHP 论坛系统，基于 PHP + SQLite，不依赖框架和构建工具，核心代码仅 200KB - [查看仓库](https://github.com/bbs1org/bbs1org)
 
 #### zhoujungis - [Github](https://github.com/zhoujungis/zhoujungis.github.io)
 * :white_check_mark: [ZhouJun's Blog](https://zhoujungis.github.io/)：樱花粉主题个人博客系统，Vue 3 + Django 前后端分离，含文章管理、评论、全文搜索、足迹地图、明暗主题、PWA，前端部署 GitHub Pages、后端部署 PythonAnywhere 均免费
@@ -1418,7 +1438,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [MaoDataAgent](https://github.com/MaoMao0350/MaoDataAgent)：基于手动配置的数据集与关联关系，以智能体方式自主进行数据查询和结果展示
 
 #### Thy(杭州) - [Github](https://github.com/formetaohy), [博客](https://www.zhihu.com/people/hytrace)
-* :white_check_mark: [Flint](https://github.com/TheFlintAI/Flint)：模块化的多智能体客户端
+* :x: [Flint](https://github.com/TheFlintAI/Flint)：模块化的多智能体客户端
 
 #### hellokidder(北京) - [Github](https://github.com/hellokidder/poke-poke)
 * :white_check_mark: [Poke Poke](https://pokepoke.app/)：macOS 菜单栏工具，聚合 Claude Code、Cursor、Codex CLI、opencode 的状态事件，Agent 出活或等待输入时屏幕角弹提示，点击跳回对应终端 Tab
@@ -1433,7 +1453,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [Teleport](https://github.com/samuelhe52/Teleport)：macOS、iOS 定位模拟工具，支持模拟器与 USB/Wi-Fi 连接真机，可实时移动位置、规划路线及导入导出 GPX
 
 #### aigao - [Github](https://github.com/BAIGAOa)
-* :white_check_mark: [ink-cartridge](https://github.com/BAIGAOa/ink-cartridge)：终端 UI 库，核心是一个框架无关(此库建立在这个自研的引擎之上)的键盘引擎——用 9 层优先级管道替代传统 if-else 堆叠，让复杂的按键冲突（模态框 > 覆盖层 > 全局快捷键 > 页面绑定）能用声明式 API 直接消解，而不是靠嵌套条件分支硬撑，另外还支持类vim可编程式的组合键。
+* :white_check_mark: [ink-cartridge](https://github.com/BAIGAOa/ink-cartridge)：终端 UI 库，核心是一个框架无关(此库建立在这个自研的引擎之上)的键盘引擎——用 9 层优先级管道替代传统 if-else 堆叠，让复杂的按键冲突（模态框 > 覆盖层 > 全局快捷键 > 页面绑定）能用声明式 API 直接消解，而不是靠嵌套条件分支硬撑，另外还支持类vim可编程式的组合键
 
 #### MarchBeta2087(泉州) - [Github](https://github.com/MarchBeta2087)
 * :white_check_mark: [Binary Collatz](https://github.com/MarchBeta2087/binary_collatz)：基于大整数位操作的 Collatz 过程命令行演示工具，支持任意长度二进制数、多种输出模式、缩略显示和高精度计时
@@ -1460,7 +1480,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [LiveTalking](https://livetalking.ai)：实时交互数字人框架，支持自定义形象与动作编排，可通过 WebRTC、RTMP 或虚拟摄像头输出
 
 #### TimWood - [Github](https://github.com/Timwood0x10)
-* :x: [OmniScope-rs](https://github.com/Timwood0x10/OmniScope-rs)：基于 LLVM IR 的 Rust 实现跨语言 FFI 静态分析工具，能自动检测 Rust/C/Go/Python/Java 等语言边界上的内存所有权错误、资源泄漏、double-free 等安全问题。可**有效辅助**开发者定位FFI潜在bug。- [技术架构拆解](https://timwood0x10.github.io/myblog/log/omniscope-rs/01-why-omniscope/) 
+* :x: [OmniScope-rs](https://github.com/Timwood0x10/OmniScope-rs)：基于 LLVM IR 的 Rust 实现跨语言 FFI 静态分析工具，能自动检测 Rust/C/Go/Python/Java 等语言边界上的内存所有权错误、资源泄漏、double-free 等安全问题。可有效辅助开发者定位FFI潜在bug。- [技术架构拆解](https://timwood0x10.github.io/myblog/log/omniscope-rs/01-why-omniscope/)
 
 #### xpf0000 - [Github](https://github.com/xpf0000/flyenv)
 * :white_check_mark: [FlyEnv](https://flyenv.com/)：适用于 Windows、macOS 和 Linux 的一体化本地开发环境，XAMPP、MAMP、PHPStudy 和 Laravel Herd 的开源替代方案 - [查看仓库](https://github.com/xpf0000/flyenv)
@@ -1496,7 +1516,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### Shiyu - [Github](https://github.com/ShiyuCheng2018/)
 * :white_check_mark: [Polily](https://github.com/ShiyuCheng2018/polily)：Polymarket 事件分析与监控 TUI，评估投入价值、查找定价错误、监控价格走势并在结算时自动平仓
-* :white_check_mark: [textric](https://textric-web-production.up.railway.app/)：纯 JavaScript 服务端文本布局引擎，无需 DOM/Canvas，解析字体文件提供像素级文本度量与自动换行，专为 AI 后端生成图片场景设计
+* :x: [textric](https://textric-web-production.up.railway.app/)：纯 JavaScript 服务端文本布局引擎，无需 DOM/Canvas，解析字体文件提供像素级文本度量与自动换行，专为 AI 后端生成图片场景设计
 
 #### Simon He(上海) - [Github](https://github.com/Simon-He95)
 * :white_check_mark: [markstream-vue](https://github.com/Simon-He95/markstream-vue)：Markdown 渲染器，面向 AI 聊天场景，基于 Vue 3 / Nuxt 流式渲染，可稳定渲染持续到达且未完成的 Markdown，支持 Mermaid、KaTeX、Shiki 和 Monaco
@@ -1583,7 +1603,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 3 月 25 号添加
 
 #### Moresl - [Github](https://github.com/Moresl)
-* :white_check_mark: [CCHub](https://github.com/Moresl/cchub)：Claude Code 生态管理平台，支持 MCP 服务器管理、Skill 技能管理、多配置切换、自定义 Slash Command 等功能，基于 Tauri v2 构建的桌面应用
+* :x: [CCHub](https://github.com/Moresl/cchub)：Claude Code 生态管理平台，支持 MCP 服务器管理、Skill 技能管理、多配置切换、自定义 Slash Command 等功能，基于 Tauri v2 构建的桌面应用
 
 ### 2026 年 3 月 21 号添加
 
@@ -1605,7 +1625,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2025 年 12 月 2 号添加
 #### phishdestroy - [GitHub](https://github.com/phishdestroy)
-* :white_check_mark: [Destroylist](https://github.com/phishdestroy/destroylist)：Auto-updating phishing blacklist for threat intelligence
+* :white_check_mark: [Destroylist](https://github.com/phishdestroy/destroylist)：自动更新的钓鱼黑名单，用于威胁情报
 
 ### 2025 年 11 月 23 号添加
 #### wtechtec(深圳) - [Github](https://github.com/WtecHtec), [博客](https://blogs.xujingyichang.top/)
@@ -1617,7 +1637,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2025 年 9 月 25 号添加
 #### KAY53N - [Github](https://github.com/KAY53N/rusty-req)
-* :white_check_mark: [Rusty-Req](https://github.com/KAY53N/rusty-req)：基于 Rust 和 Python 的高性能异步请求库，适用于需要高吞吐量并发 HTTP 请求的场景。核心并发逻辑使用 Rust 实现，并通过 PyO3 和 maturin 封装为 Python 模块，将 Rust 的性能优势与 Python 的易用性结合。
+* :white_check_mark: [Rusty-Req](https://github.com/KAY53N/rusty-req)：基于 Rust 和 Python 的高性能异步请求库，适用于需要高吞吐量并发 HTTP 请求的场景。核心并发逻辑使用 Rust 实现，并通过 PyO3 和 maturin 封装为 Python 模块，将 Rust 的性能优势与 Python 的易用性结合
 
 
 ### 2025 年 9 月 24 号添加
@@ -1628,7 +1648,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2025 年 9 月 4 号添加
 #### ChiruMori(辽宁) - [Github](https://github.com/ChiruMori/EffectMidi)
-* :white_check_mark: [EffectMidi](https://github.com/ChiruMori/EffectMidi)：PC+开发板控制MIDI键盘灯（需用户自行接线烧录）- [更多介绍](https://mori.plus/archives/effect-midi-01)
+* :white_check_mark: [EffectMidi](https://github.com/ChiruMori/EffectMidi)：PC+开发板控制MIDI键盘灯（需用户自行接线烧录） - [更多介绍](https://mori.plus/archives/effect-midi-01)
 
 ### 2025 年 8 月 22 号添加
 #### Safe3(武汉)
@@ -1643,7 +1663,6 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 #### 草梅友仁 - [Github](https://github.com/CaoMeiYouRen), [博客](https://blog.cmyr.ltd/)
 * :white_check_mark: [草梅 Auth](https://github.com/CaoMeiYouRen/caomei-auth)：草梅 Auth 是基于 Nuxt 全栈框架的统一登录平台。支持 OAuth2.0 协议，集成邮箱、用户名、手机号、验证码、社交媒体等多种登录注册方式 - [更多介绍](https://auth-docs.cmyr.dev/)
 
-### 2025 年 8 月 8 号添加
 #### lizhichao - [Github](https://github.com/lizhichao)
 * :white_check_mark: [根据 sql ddl 生成 gorm model](https://gorm.vicsdf.com/)：支持 mysql 和 pgsql ，根据 int bigint 自动映射到 go 对应的类型。由浏览器 wasm 执行 可以离线使用
 
@@ -1653,7 +1672,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2025 年 7 月 26 号添加
 #### Ch3nyang(南京) - [Github](https://github.com/wcy-dt), [博客](https://blog.ch3nyang.top/)
-* :white_check_mark: [PongHub](https://github.com/WCY-dt/ponghub)：服务状态监控网站，旨在帮助用户监控和验证服务的可用性。使用 GitHub Actions + GitHub Pages，一键部署、无需服务器。
+* :white_check_mark: [PongHub](https://github.com/WCY-dt/ponghub)：服务状态监控网站，旨在帮助用户监控和验证服务的可用性。使用 GitHub Actions + GitHub Pages，一键部署、无需服务器
 
 ### 2025 年 7 月 24 号添加
 #### 胡图图不涂涂-[GitHub](https://github.com/hukdoesn)
@@ -1689,7 +1708,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2025 年 5 月 17 号添加
 #### WeNext - [Github](https://github.com/weijunext)
-* :white_check_mark: [Nexty.dev](https://nexty.dev): 多场景全栈 SaaS 开发模板。主要特性：1. 内置完整的一次性支付和订阅支付加积分、续订更新积分和退订扣积分的流程
+* :white_check_mark: [Nexty.dev](https://nexty.dev)：多场景全栈 SaaS 开发模板。主要特性：1. 内置完整的一次性支付和订阅支付加积分、续订更新积分和退订扣积分的流程
 2. 内置可视化界面管理定价卡片的管理功能，轻松且安全地创建和修改你的定价卡片
 3. 内置高级CMS模块，不仅支持必备的文章信息，还支持设置置顶、文章状态和访问权限，适用于免费博客和付费newsletter场景
 4. 提供 AI Demo，帮助不熟悉AI功能开发的开发者快速学习和应用
@@ -1700,7 +1719,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2025 年 5 月 11 号添加
 #### 草梅友仁 - [Github](https://github.com/CaoMeiYouRen), [博客](https://blog.cmyr.ltd/)
-* :white_check_mark: [afdian-linker](https://github.com/CaoMeiYouRen/afdian-linker)：集成了爱发电 API，提供统一的订单管理、赞助支付和外部查询能力。基于 Nuxt 3 & TypeScript 的全栈项目。
+* :white_check_mark: [afdian-linker](https://github.com/CaoMeiYouRen/afdian-linker)：集成了爱发电 API，提供统一的订单管理、赞助支付和外部查询能力。基于 Nuxt 3 & TypeScript 的全栈项目
 
 ### 2025 年 5 月 10 号添加
 #### xiaohanyu - [github](https://github.com/xiaohanyu)
@@ -1715,7 +1734,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [TextReadTTS.com](https://textreadtts.com/)：免费文本转语音接口（Free TTS API），免费额度有限
 
 #### 鸭鸭「カモ」(厦门) - [GitHub](https://github.com/DuckDuckStudio), [个人网页](https://duckduckstudio.github.io/yazicbs.github.io/), [X(Twitter)](https://twitter.com/JinchengFang)
-* :white_check_mark: [Sundry](https://github.com/DuckDuckStudio/Sundry)：WinGet 本地清单管理工具，让您更方便地查看、移除清单。
+* :white_check_mark: [Sundry](https://github.com/DuckDuckStudio/Sundry)：WinGet 本地清单管理工具，让您更方便地查看、移除清单
 
 ### 2025 年 4 月 29 号添加
 #### IndieMakerKevin(成都) - [Twitter](https://x.com/PennyJoly)
@@ -1739,11 +1758,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2025 年 1 月 12 号添加
 #### 鸭鸭「カモ」(厦门) - [GitHub](https://github.com/DuckDuckStudio), [个人网页](https://duckduckstudio.github.io/yazicbs.github.io/), [X(Twitter)](https://twitter.com/JinchengFang)
-* :white_check_mark: Sitemap Creator ([Stable](https://github.com/marketplace/actions/sitemap-creator-stable) | [Pre-Release](https://github.com/marketplace/actions/sitemap-creator-pre-release))：用 GitHub Action 🚀 在你的仓库中创建和更新网站地图
+* :white_check_mark: [Sitemap Creator](https://github.com/marketplace/actions/sitemap-creator-stable)：用 GitHub Action 🚀 在你的仓库中创建和更新网站地图 - [Pre-Release](https://github.com/marketplace/actions/sitemap-creator-pre-release)
 
 ### 2024 年 12 月 28 号添加
 #### javayhu - [Github](https://github.com/javayhu), [Twitter](https://x.com/javay_hu)
-* :white_check_mark: [Free Directory Boilerplate](https://github.com/javayhu/free-directory-boilerplate)：开源的导航站模板，Nextjs + Authjs + Sanity + ShadcnUI
+* :x: [Free Directory Boilerplate](https://github.com/javayhu/free-directory-boilerplate)：开源的导航站模板，Nextjs + Authjs + Sanity + ShadcnUI
 
 ### 2024 年 12 月 23 号添加
 #### 喻灵(合肥) - [Github](https://github.com/yv1ing), [博客](https://yvling.cn/)
@@ -1755,37 +1774,37 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2024 年 11 月 3 号添加
 #### d2learn - [Github](https://github.com/d2learn), [论坛](https://forum.d2learn.org/category/9/xlings)
-* :white_check_mark: [xlings](https://github.com/d2learn/xlings)： 一个 `⌈软件安装、一键环境配置、AI代码提示、实时编译运行、教程教学项目搭建和管理⌋` 编程学习和课程搭建工具🛠️ - [更多介绍](https://d2learn.org/xlings)
+* :white_check_mark: [xlings](https://github.com/d2learn/xlings)：`⌈软件安装、一键环境配置、AI代码提示、实时编译运行、教程教学项目搭建和管理⌋` 编程学习和课程搭建工具🛠️ - [更多介绍](https://d2learn.org/xlings)
 
 ### 2024 年 10 月 28 号添加
 #### 草梅友仁 - [Github](https://github.com/CaoMeiYouRen), [博客](https://blog.cmyr.ltd)
-* :white_check_mark: [RSS Impact](https://github.com/CaoMeiYouRen/rss-impact-server)：RSS Impact 是一个支持 Hook 的 RSS 订阅工具，支持 推送通知、Webhook 、下载、BitTorrent、AI 大模型 等多种形式的 Hook 。
+* :white_check_mark: [RSS Impact](https://github.com/CaoMeiYouRen/rss-impact-server)：RSS Impact 是一个支持 Hook 的 RSS 订阅工具，支持 推送通知、Webhook 、下载、BitTorrent、AI 大模型 等多种形式的 Hook 
 为什么做这个工具：在使用 RSS 的过程中，我产生了一些需求，例如 推送通知、AI 总结、下载图片、下载 BitTorrent 等，为此还分别写了不同的工具。
 然后我就意识到，这些需求都可以概括为 `RSS 轮询` + `执行某个操作`，因此，将这些操作抽象出来，作为一个 Hook，是更合适的选择，也更容易复用。
 
 ### 2024 年 10 月 13 号添加
 #### 阿凯呵 - [博客]( https://www.sodair.top)
-* :white_check_mark: [LunaSwapping](https://github.com/loxi-opensource/luna-swapping)：开源的 AI 换脸应用解决方案。1 张照片快速生成高质量 AI 写真照，提供小程序端、服务端、管理后全套代码。内置 10万+ 高清写真模板，可自定义模板管理。提供基础 AI 换脸能力，可构建等多场景玩法。
+* :white_check_mark: [LunaSwapping](https://github.com/loxi-opensource/luna-swapping)：开源的 AI 换脸应用解决方案。1 张照片快速生成高质量 AI 写真照，提供小程序端、服务端、管理后全套代码。内置 10万+ 高清写真模板，可自定义模板管理。提供基础 AI 换脸能力，可构建等多场景玩法
 
 ### 2024 年 10 月 7 号添加
 * :white_check_mark: [Awesome-Iwb](https://github.com/Awesome-Iwb/Awesome-Iwb/)：一体机和电子白板实用软件合集
 
 ### 2024 年 10 月 2 号添加
 #### 鸭鸭「カモ」(厦门) - [GitHub](https://github.com/DuckDuckStudio), [个人网页](https://duckduckstudio.github.io/yazicbs.github.io/), [X(Twitter)](https://twitter.com/JinchengFang)
-* :white_check_mark: [芙芙工具箱开发工具](https://github.com/DuckDuckStudio/Fufu_Dev_Tools/)：芙芙工具箱的开发工具包，可以进行一些代码检查和连续尝试操作，后续也会添加更多的功能。
+* :white_check_mark: [芙芙工具箱开发工具](https://github.com/DuckDuckStudio/Fufu_Dev_Tools/)：芙芙工具箱的开发工具包，可以进行一些代码检查和连续尝试操作，后续也会添加更多的功能
 
 ### 2024 年 8 月 5 号添加
 #### OpenDataLab(上海) - [Github](https://github.com/opendatalab)
-* :white_check_mark: [LabelU](https://github.com/opendatalab/labelU)：开源标注工具（轻量级）- [更多介绍](https://github.com/opendatalab/labelU/blob/main/README_zh-CN.md)
-* :white_check_mark: [LabelLLM](https://github.com/opendatalab/LabelLLM)：大模型对话标注平台（开源免费）- [更多介绍](https://github.com/opendatalab/LabelLLM/wiki/README%E2%80%90zh)
+* :white_check_mark: [LabelU](https://github.com/opendatalab/labelU)：开源标注工具（轻量级） - [更多介绍](https://github.com/opendatalab/labelU/blob/main/README_zh-CN.md)
+* :white_check_mark: [LabelLLM](https://github.com/opendatalab/LabelLLM)：大模型对话标注平台（开源免费） - [更多介绍](https://github.com/opendatalab/LabelLLM/wiki/README%E2%80%90zh)
 
 ### 2024 年 7 月 22 号添加
 #### ufo5260987423 - [Github](https://github.com/ufo5260987423)
-* :white_check_mark: [scheme-langserver](https://github.com/ufo5260987423/scheme-langserver)：主打 Scheme 语言局部变量自动补全的语言服务器，还有类型推断功能。
+* :white_check_mark: [scheme-langserver](https://github.com/ufo5260987423/scheme-langserver)：主打 Scheme 语言局部变量自动补全的语言服务器，还有类型推断功能
 
 ### 2024 年 7 月 17 号添加
 #### Zen Huifer - [Github](http://github.com/huifer)
-* :white_check_mark: [go-iot-platform](https://gitee.com/pychfarm_admin/go-iot-platform)：Go IoT 平台，高效、可扩展的物联网解决方案，用 Go 语言开发。专注于提供稳定、可靠的 MQTT 客户端管理，以及对 MQTT上报数据的全面处理和分析 - [更多介绍](https://gitee.com/pychfarm_admin/go-iot-platform/milestones/202872), [GitHub](https://github.com/iot-ecology/go-iot-platform)
+* :white_check_mark: [go-iot-platform](https://gitee.com/pychfarm_admin/go-iot-platform)：Go IoT 平台，高效、可扩展的物联网解决方案，用 Go 语言开发。专注于提供稳定、可靠的 MQTT 客户端管理，以及对 MQTT上报数据的全面处理和分析 - [更多介绍](https://gitee.com/pychfarm_admin/go-iot-platform/milestones/202872) · [GitHub](https://github.com/iot-ecology/go-iot-platform)
 
 ### 2024年7月15号添加
 #### 0x676e67 - [Github](https://github.com/0x676e67)
@@ -1807,7 +1826,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 #### 鬼画符 - [主页](http://www.guanleiming.com)
 * :white_check_mark: [translate.js](https://github.com/xnx3/translate)：两行 JS 实现 HTML 全自动翻译。无需改动页面、无语言配置文件、无 API Key、对 SEO 友好！
 * :white_check_mark: [templatespider](https://github.com/xnx3/templatespider)：扒网站工具，看好哪个网站，指定好 URL，自动扒下来做成HTML模版。所见网站，皆可为我所用！
-* :white_check_mark: [wangmarket](https://github.com/xnx3/wangmarket)：私有化部署自己的 SAAS 云建站系统，后台开通管理网站，每个网站独立管理。不需任何服务器及后端知识。一台1核2G 服务器可建上万独立网站。
+* :white_check_mark: [wangmarket](https://github.com/xnx3/wangmarket)：私有化部署自己的 SAAS 云建站系统，后台开通管理网站，每个网站独立管理。不需任何服务器及后端知识。一台1核2G 服务器可建上万独立网站
 
 ### 2024年5月23号添加
 #### LIGHT CHASER - [Github](https://github.com/xiaopujun)
@@ -1819,11 +1838,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2024年5月6号添加
 #### Bess Croft(武汉) - [Github](https://github.com/besscroft), [博客](https://besscroft.com/)
-* :white_check_mark: [PicImpact](https://github.com/besscroft/PicImpact)：摄影佬专用 ⌈相片集⌋，基于 Next.js 开发。
+* :white_check_mark: [PicImpact](https://github.com/besscroft/PicImpact)：摄影佬专用 ⌈相片集⌋，基于 Next.js 开发
 
 #### rookie-luochao - [Github](https://github.com/rookie-luochao)
-* :white_check_mark: [openapi-ui](https://github.com/rookie-luochao/openapi-ui) 基于 swagger/openapi 规范的接口文档和接口测试工具, 支持后端框架接入，平替 swagger-ui，欢迎 pr 一起共同建设
-* :white_check_mark: [go-openapi-ui](https://github.com/rookie-luochao/go-openapi-ui) openapi-ui 的 golang 实现，支持常用 golang 后端开发框架，例如：gin、fiber、echo(欢迎提 pr 补充其他 golang 后端框架)，欢迎补充其他编程语言的后端框架接入包
+* :white_check_mark: [openapi-ui](https://github.com/rookie-luochao/openapi-ui)：基于 swagger/openapi 规范的接口文档和接口测试工具, 支持后端框架接入，平替 swagger-ui，欢迎 pr 一起共同建设
+* :white_check_mark: [go-openapi-ui](https://github.com/rookie-luochao/go-openapi-ui)：openapi-ui 的 golang 实现，支持常用 golang 后端开发框架，例如：gin、fiber、echo(欢迎提 pr 补充其他 golang 后端框架)，欢迎补充其他编程语言的后端框架接入包
 
 ### 2024年4月28号添加
 #### kisslove - [Github](https://github.com/kisslove/web-monitoring)
@@ -1834,7 +1853,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 - :white_check_mark: [VitePressSimple](https://github.com/zhangdi168/VitePressSimple):基于 Wails2 开发的 Vitepress 可视化写作、可视化配置编辑的客户端工具，助力独立开发者快速搭建自己的产品手册或博客（开源、免费！） - [更多介绍](http://vpsimple.xiaod.co/)
 
 #### zyronon - [Github](https://github.com/zyronon), [博客](https://juejin.cn/user/377887729139502/posts)
-- :white_check_mark: [douyin](https://zyronon.gitee.io/douyin/)：Vue3 + Pinia + Vite5 仿抖音，完全度90% (Imitate TikTok with 90% completeness) [更多介绍](https://github.com/zyronon/douyin)
+- :x: [douyin](https://zyronon.gitee.io/douyin/)：Vue3 + Pinia + Vite5 仿抖音，完全度90% (Imitate TikTok with 90% completeness) [更多介绍](https://github.com/zyronon/douyin)
 
 ### 2024年4月25号添加
 #### qwqcode(杭州) - [Github](https://github.com/qwqcode)
@@ -1847,7 +1866,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2024年4月19号添加
 #### wujunwei928(北京) - [Github](https://github.com/wujunwei928)
-* :white_check_mark: [edge-tts-go](https://github.com/wujunwei928/edge-tts-go)：基于微软 Edge 浏览器的大声朗读接口，开发的 TTS 文字转语音 Golang 工具，包含晓晓、云扬、云希等"网红主播"。
+* :white_check_mark: [edge-tts-go](https://github.com/wujunwei928/edge-tts-go)：基于微软 Edge 浏览器的大声朗读接口，开发的 TTS 文字转语音 Golang 工具，包含晓晓、云扬、云希等"网红主播"
 * :white_check_mark: [parse-video](https://github.com/wujunwei928/parse-video)：Golang 短视频去水印工具：抖音,皮皮虾,火山,微视,最右,快手,全民小视频,皮皮搞笑,西瓜视频,虎牙,梨视频,Acfun,好看视频等
 
 ### 2024年4月15号添加
@@ -1894,12 +1913,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2023年12月11日添加
 ---
 #### heygsc - [Github](https://github.com/heygsc)
-* :white_check_mark: [按钮样式库](https://ultra-button-docs.pages.dev/)：Vue 的按钮样式库，效果丰富。
+* :white_check_mark: [按钮样式库](https://ultra-button-docs.pages.dev/)：Vue 的按钮样式库，效果丰富
 
 ### 2023年12月8日添加
 ---
 #### Meekdai(杭州) - [Github](https://github.com/Meekdai/), [博客](https://meekdai.com/)
-* :white_check_mark: [Gmeek](https://github.com/Meekdai/Gmeek)：超轻量级个人博客框架，只需 2 步配置轻松搭建。
+* :white_check_mark: [Gmeek](https://github.com/Meekdai/Gmeek)：超轻量级个人博客框架，只需 2 步配置轻松搭建
 
 #### jianchang512(青岛) - [Github](https://github.com/jianchang512)
 * :white_check_mark: [pyvideotrans](https://github.com/jianchang512/pyvideotrans)：视频翻译和配音桌面软件，可将视频从一种语言翻译为另一种语言并配音，集成 OpenAI Whisper 语音识别、OpenAI-TTS/edgeTTS 语音合成、Google/Deepl/ChatGPT/Baidu 字幕翻译、音视频分离合并等功能
@@ -1913,18 +1932,18 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2023年11月2日添加
 ---
 ### changwu - [Github](https://github.com/changwu/)
-* :white_check_mark: [专注私有部署的智能简历解析系统](https://github.com/changwu/cvparser)：基于自然语言处理和机器学习的高精准度简历解析系统，生产环境中海量简历解析检验，稳健性和智能性得到一致肯定。一次购买、永久许可。市面上唯一可以私有云部署（本地部署）一键安装试用的智能简历解析系统，数据安全完全掌握在自己手里。
+* :white_check_mark: [专注私有部署的智能简历解析系统](https://github.com/changwu/cvparser)：基于自然语言处理和机器学习的高精准度简历解析系统，生产环境中海量简历解析检验，稳健性和智能性得到一致肯定。一次购买、永久许可。市面上唯一可以私有云部署（本地部署）一键安装试用的智能简历解析系统，数据安全完全掌握在自己手里
 
 ### 2023年9月6日添加
 ---
 #### gngpp - [Github](https://github.com/gngpp)
 * :white_check_mark: [opengpt](https://github.com/gngpp/opengpt)：逆向工程的 `ChatGPT` 代理（绕过 Cloudflare 403 Access Denied） - [更多介绍](https://github.com/gngpp/opengpt/blob/main/README_zh.md)
-* :white_check_mark: [xunlei](https://github.com/gngpp/xunlei)：`Linux` 迅雷下载服务（支持OpenWrt/Alpine/Docker）- [更多介绍](https://github.com/gngpp/xunlei/blob/main/README.md)
+* :white_check_mark: [xunlei](https://github.com/gngpp/xunlei)：`Linux` 迅雷下载服务（支持OpenWrt/Alpine/Docker） - [更多介绍](https://github.com/gngpp/xunlei/blob/main/README.md)
 
 ### 2023年8月21日添加
 ---
 #### HildaM(广东) - [Github](https://github.com/HildaM)
-* :white_check_mark: [SparkDesk-api](https://github.com/HildaM/sparkdesk-api)：讯飞星火大模型 Python API
+* :x: [SparkDesk-api](https://github.com/HildaM/sparkdesk-api)：讯飞星火大模型 Python API
 
 #### 百年孤独(成都) - [Github](https://github.com/everydoc)
 * :white_check_mark: [JRebel 激活服务](https://github.com/everydoc/jrebel-license-server)：基于 SpringBoot 的 JRebel 激活服务，支持Docker，也可直接使用我提供的地址（只支持IPv6） - [更多介绍](https://jrebel.imjcker.com:1314/)
@@ -1936,10 +1955,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [AI 蜂巢](https://github.com/hncboy/ai-beehive)：基于 Java 使用 Spring Boot 3 和 JDK 17，支持的功能有 ChatGPT、OpenAi Image、Midjourney、NewBing、文心一言等等
 
 #### kingwrcy - [Github](https://github.com/kingwrcy)
-* :white_check_mark: [mblog](https://mblog.club) 开源自部署的个人微博平台,支持单人/多人/评论/审核,支持markdown,支持前后分离/不分离 - [更多介绍](https://github.com/mblog-backend/backend)
+* :white_check_mark: [mblog](https://mblog.club)：开源自部署的个人微博平台,支持单人/多人/评论/审核,支持markdown,支持前后分离/不分离 - [更多介绍](https://github.com/mblog-backend/backend)
 
 #### zcf0508 - [Github](https://github.com/zcf0508)
-* :white_check_mark: [vue-hook-optimizer](https://hook.huali.cafe)：用来分析和展示 Vue3 组件中变量和函数的调用关系，便于重构代码 - [更多介绍](https://github.com/zcf0508/vue-hook-optimizer)
+* :x: [vue-hook-optimizer](https://hook.huali.cafe)：用来分析和展示 Vue3 组件中变量和函数的调用关系，便于重构代码 - [更多介绍](https://github.com/zcf0508/vue-hook-optimizer)
 
 
 ### 2023年8月4日添加
@@ -1970,14 +1989,13 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2023年7月23日添加
 ---
 #### Sunrisepeak - [Github](https://github.com/Sunrisepeak), [Bilibili](https://space.bilibili.com/65858958), [知乎](https://www.zhihu.com/people/SPeakShen)
-* :clock8:  [DStruct](https://github.com/Sunrisepeak/DStruct)：🔥 一个**易于移植/使用/学习且结构简洁**的**数据结构模板库**
+* :clock8:  [DStruct](https://github.com/Sunrisepeak/DStruct)：🔥 一个易于移植/使用/学习且结构简洁的数据结构模板库
 * :clock8:  [DSVisual](https://github.com/Sunrisepeak/DSVisual)：数据结构可视化组件库
 
 
 ### 2023年7月22号添加
 ---
 #### Tw93 - [Github](https://github.com/tw93), [Twitter](https://twitter.com/HiTw93), [博客](https://tw93.fun)
-* :white_check_mark: [Pake](https://github.com/tw93/Pake)：利用 Rust 轻松构建轻量级桌面应用
 * :white_check_mark: [潮流周刊](https://weekly.tw93.fun/)：潮流技术资讯，好用开源工具推荐的周刊
 
 ### 2023年7月12号添加
@@ -1998,7 +2016,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2023年4月30号添加
 ---
 #### cxxsucks(徐州)
-* :white_check_mark: [orient](https://github.com/cxxsucks/orient/releases/tag/v0.3.1)：Linux, macOS 与 Windows 上的*命令行*文件检索工具，含有`find`以及`Everything`的各种功能，外加内容查找、上下层目录查找等 - [更多介绍](https://github.com/cxxsucks/orient)
+* :x: [orient](https://github.com/cxxsucks/orient/releases/tag/v0.3.1)：Linux, macOS 与 Windows 上的*命令行*文件检索工具，含有`find`以及`Everything`的各种功能，外加内容查找、上下层目录查找等 - [更多介绍](https://github.com/cxxsucks/orient)
 
 ### 2023年4月27号添加
 ---
@@ -2023,7 +2041,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2023年2月23号添加
 ---
 #### 方楠(合肥) - [Github](https://github.com/Fangnan700), [博客](https://www.yvling.top/)
-* :white_check_mark: [AI-aides](https://github.com/Fangnan700/AI-aides)：接入了 ChatGPT 的人工智能助手。
+* :white_check_mark: [AI-aides](https://github.com/Fangnan700/AI-aides)：接入了 ChatGPT 的人工智能助手
 
 ### 2023年2月10号添加
 ---
@@ -2033,12 +2051,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2023年1月26号添加
 ---
 #### Robert1037(清远) - [Github](https://github.com/Robert1037), [博客](https://rbtblog.com/)
-* :white_check_mark: [sha256full/fast/min](https://rbtblog.com/posts/SHA256%E7%AE%97%E6%B3%95%E7%9A%84C%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0/)：C 实现轻量命令行执行的 SHA256 散列值计算程序，加进用户路径可快捷 hash 字符串或文件
+* :x: [sha256full/fast/min](https://rbtblog.com/posts/SHA256%E7%AE%97%E6%B3%95%E7%9A%84C%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0/)：C 实现轻量命令行执行的 SHA256 散列值计算程序，加进用户路径可快捷 hash 字符串或文件
 
 ### 2023年1月24号添加
 ---
 #### soonxf(wuhu) - [Github](https://github.com/soonxf), [博客](http://blog.340200.xyz)
-* :white_check_mark: [微型防火墙](https://github.com/soonxf/Micro-Firewall)：简单的 Linux web 防火墙
+* :x: [微型防火墙](https://github.com/soonxf/Micro-Firewall)：简单的 Linux web 防火墙
 
 ### 2023年1月23号添加
 ---
@@ -2048,21 +2066,21 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2023年1月13号添加
 ---
 #### dsy4567 - [Github](https://github.com/dsy4567)
-* :white_check_mark: [4399 on vscode](https://marketplace.visualstudio.com/items?itemName=dsy4567.4399-on-vscode) - 在 VScode 上玩 4399 小游戏, 帮助你劳逸结合, 提高开发效率
+* :white_check_mark: [4399 on vscode](https://marketplace.visualstudio.com/items?itemName=dsy4567.4399-on-vscode)：在 VScode 上玩 4399 小游戏, 帮助你劳逸结合, 提高开发效率
 
 ### 2023年1月11日添加
 ---
 #### liudf0716(北京) - [Github](https://github.com/liudf0716), [推特](https://twitter.com/staylightblow8)
-* :white_check_mark: [apfree-wifidog](https://github.com/liudf0716/apfree_wifidog): 高性能轻量级的 portal 解决方案。
-* :white_check_mark: [xfrpc](https://github.com/liudf0716/xfrpc): C 语言实现的内网穿透客户端，配合 frp 服务端使用。
+* :white_check_mark: [apfree-wifidog](https://github.com/liudf0716/apfree_wifidog)：高性能轻量级的 portal 解决方案
+* :white_check_mark: [xfrpc](https://github.com/liudf0716/xfrpc)：C 语言实现的内网穿透客户端，配合 frp 服务端使用
 
 #### opensug(北京) - [Github](https://github.com/opensug/wp-opensug "https://github.com/opensug/wp-opensug"), [博客](https://www.opensug.org "https://www.opensug.org")
-* :white_check_mark: [openSug - WordPress插件](https://wordpress.org/plugins/opensug/ "https://wordpress.org/plugins/opensug/")：为访问者提供搜索建议，方便用户搜索 - [更多介绍](https://wordpress.org/plugins/opensug/ "https://wordpress.org/plugins/opensug/")
+* :white_check_mark: [openSug - WordPress插件](https://wordpress.org/plugins/opensug/)：为访问者提供搜索建议，方便用户搜索 - [更多介绍](https://wordpress.org/plugins/opensug/)
 
 ### 2023年1月9日添加
 ---
 #### 释慧利(上海) - [Github](https://github.com/shihuili1218)
-* :clock8:  [Klein](https://github.com/shihuili1218/klein)：基于 Paxos 的分布式集合工具库，包括分布式 ArrayList、分布式 HashMap、分布式缓存、分布式锁等。
+* :clock8:  [Klein](https://github.com/shihuili1218/klein)：基于 Paxos 的分布式集合工具库，包括分布式 ArrayList、分布式 HashMap、分布式缓存、分布式锁等
 
 ### 2023年1月7日添加
 ---
@@ -2072,19 +2090,19 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2022年12月4日添加
 ---
 #### KID-joker - [Github](https://github.com/KID-joker)
-* :white_check_mark: [proxy-web-storage](https://github.com/KID-joker/proxy-web-storage): 借助 proxy，扩展了 web storage 的功能，使用起来，更加方便快捷，也更加强大。主要功能为保持值类型不变，可直接操控 Object、Array，支持监听数据变化和设置过期时间。
-* :white_check_mark: [npm-deprecated-check](https://github.com/KID-joker/npm-deprecated-check): 检查当前项目、全局或者指定安装包是否已弃用。
+* :white_check_mark: [proxy-web-storage](https://github.com/KID-joker/proxy-web-storage)：借助 proxy，扩展了 web storage 的功能，使用起来，更加方便快捷，也更加强大。主要功能为保持值类型不变，可直接操控 Object、Array，支持监听数据变化和设置过期时间
+* :white_check_mark: [npm-deprecated-check](https://github.com/KID-joker/npm-deprecated-check)：检查当前项目、全局或者指定安装包是否已弃用
 
 ### 2022年11月12日添加
 ---
 #### zhennann（健哥/郑州） - [Github](https://github.com/zhennann)
-* :white_check_mark: [CabloyJS](https://github.com/zhennann/cabloy): 自带工作流引擎的 Node.js 全栈框架，面向开发者的低代码开发平台，更是一款兼具低代码的开箱即用和专业代码的灵活定制的 PAAS 平台
+* :white_check_mark: [CabloyJS](https://github.com/zhennann/cabloy)：自带工作流引擎的 Node.js 全栈框架，面向开发者的低代码开发平台，更是一款兼具低代码的开箱即用和专业代码的灵活定制的 PAAS 平台
 
 
 ### 2022年5月18日添加
 ---
 #### haoziqaq(成都/无锡) - [Github](https://github.com/haoziqaq)
-* :white_check_mark: [Varlet UI](https://github.com/varletjs/varlet)：基于 Vue3 开发的 Material 风格移动端组件库。
+* :white_check_mark: [Varlet UI](https://github.com/varletjs/varlet)：基于 Vue3 开发的 Material 风格移动端组件库
 
 ### 2022年3月12号添加
 ---
@@ -2099,7 +2117,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2022年1月29号添加
 ---
 #### 谢宇恒(深圳) - [主页](https://xieyuheng.com), [Github](https://github.com/xieyuheng)
-* :white_check_mark: [蝉语](https://cicada-lang.org)：形式化数学定理的程序语言。
+* :x: [蝉语](https://cicada-lang.org)：形式化数学定理的程序语言
 
 ### 2021年11月11号添加
 ---
@@ -2114,19 +2132,19 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2021年10月28号添加
 ---
 #### Mizhousoft(赣州) - [Github](https://github.com/mizhousoft)
-* :white_check_mark: [开源选型](https://open.mizhousoft.com)：为 Java、Golang、前端、Swift、Android 开发人员提供业界流行的组件
+* :x: [开源选型](https://open.mizhousoft.com)：为 Java、Golang、前端、Swift、Android 开发人员提供业界流行的组件
 
 
 ### 2021年10月23号添加
 ---
 #### xnat9(成都) - [Github](https://github.com/xnat9)
-* :white_check_mark: [GRule](https://github.com/xnat9/grule)：自创 Groovy DSL 动态规则(rule)执行引擎, 流程引擎. 特色 风控系统, 规则引擎, 动态接口配置(低代码)
+* :x: [GRule](https://github.com/xnat9/grule)：自创 Groovy DSL 动态规则(rule)执行引擎, 流程引擎. 特色 风控系统, 规则引擎, 动态接口配置(低代码)
 
 
 ### 2021年8月26号添加
 ---
 #### montisan(长沙) - [Github](https://github.com/montisan)
-* :white_check_mark: [极客编辑器](https://www.geekeditor.com)：所见即所得（WYSIWYG）富文本沉浸式深度写作编辑器，它注重效率创作，可多开文档编辑，同时支持Markdown语法输入。它重视写作者内容隐私及数据安全，目前已支持浏览器本地、Github及Gitee仓库文档存储，支持 Github、Gitee 仓库图片资源存储。在线版访问：[https://www.geekeditor.com](https://www.geekeditor.com) 。当前，编辑器除了支持常用内容块外，并支持了代码块、LaTex数学公式、Mermaid图表、Drawio制图，可以一键复制到微信公众号、知乎及掘金等平台发布。此外，编辑器支持了截图粘贴以及本地图片文件拖拽至编辑区任意位置等便捷功能。
+* :white_check_mark: [极客编辑器](https://www.geekeditor.com)：所见即所得（WYSIWYG）富文本沉浸式深度写作编辑器，它注重效率创作，可多开文档编辑，同时支持Markdown语法输入。它重视写作者内容隐私及数据安全，目前已支持浏览器本地、Github及Gitee仓库文档存储，支持 Github、Gitee 仓库图片资源存储。在线版访问：[https://www.geekeditor.com](https://www.geekeditor.com) 。当前，编辑器除了支持常用内容块外，并支持了代码块、LaTex数学公式、Mermaid图表、Drawio制图，可以一键复制到微信公众号、知乎及掘金等平台发布。此外，编辑器支持了截图粘贴以及本地图片文件拖拽至编辑区任意位置等便捷功能
 
 ### 2021年5月20号添加
 ---
@@ -2146,27 +2164,27 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2020年10月24号添加
 ---
 #### RiverTwilight(成都) - [Github](https://github.com/RiverTwilight), [博客](https://blog.yungeeker.com)
-* :white_check_mark: [NBlog](https://blog.yungeeker.com)：支持多语言和评论的静态 Markdown 博客系统，无需服务器，响应式 - [更多介绍](https://github.com/RiverTwilight/NBlog)
+* :x: [NBlog](https://blog.yungeeker.com)：支持多语言和评论的静态 Markdown 博客系统，无需服务器，响应式 - [更多介绍](https://github.com/RiverTwilight/NBlog)
 
 ### 2020年9月23号添加
 ---
 #### Strawmanbobi(南京) - [Gitlab](http://strawmanbobi.wicp.net/irext),
-* :white_check_mark: [IRext](https://cc.irext.net)：万能红外遥控解决方案，全球唯一开源万能红外遥控码库+编解码方案（IRext open source organization）
+* :x: [IRext](https://cc.irext.net)：万能红外遥控解决方案，全球唯一开源万能红外遥控码库+编解码方案（IRext open source organization）
 
 ### 2020年9月5号添加
 ---
 #### Writeup007 - [Github](https://github.com/Writeup007)
-* :white_check_mark: [Windows 版 tail 命令](https://github.com/Writeup007/windows-tail)：Windows 版 tail 命令，可在 CMD 下直接使用，解决 Windows 日志查看问题。
+* :x: [Windows 版 tail 命令](https://github.com/Writeup007/windows-tail)：Windows 版 tail 命令，可在 CMD 下直接使用，解决 Windows 日志查看问题
 
 ### 2020年7月15号添加
 ---
 #### Elliot(杭州) - [GitHub](https://github.com/elliotreborn)
-* :white_check_mark: [SOCODE.PRO](https://socode.pro/extension/)：在浏览器地址栏中快捷、舒适地搜索多种类型的编程文档。
+* :x: [SOCODE.PRO](https://socode.pro/extension/)：在浏览器地址栏中快捷、舒适地搜索多种类型的编程文档
 
 ### 2020年6月30号添加
 ---
 #### doho(北京) - [Github](https://github.com/zwh1666258377)
-* :white_check_mark: [gitbook2spa](https://github.com/tigergraph/gitbook2spa)：将 Gitbook 导出的原数据转换成单页面应用的工具，像素级还原。 - [更多介绍](https://github.com/tigergraph/gitbook2spa)
+* :white_check_mark: [gitbook2spa](https://github.com/tigergraph/gitbook2spa)：将 Gitbook 导出的原数据转换成单页面应用的工具，像素级还原 - [更多介绍](https://github.com/tigergraph/gitbook2spa)
 
 ### 2020年4月14号添加
 ---
@@ -2176,12 +2194,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2020年4月5号添加
 ---
 #### Writeup007 - [Github](https://github.com/Writeup007/weibo_Hot_Search)
-* :white_check_mark: [微博热搜爬虫](https://github.com/Writeup007/weibo_Hot_Search)：每天定时爬取微博热搜榜的内容，留下互联网人的记忆。
+* :x: [微博热搜爬虫](https://github.com/Writeup007/weibo_Hot_Search)：每天定时爬取微博热搜榜的内容，留下互联网人的记忆
 
 ### 2020年3月4号添加
 ---
 #### huifer(杭州) - [Github](https://github.com/huifer)
-* :white_check_mark: [平面算法](https://github.com/huifer/planar_algorithm): 平面几何算法
+* :white_check_mark: [平面算法](https://github.com/huifer/planar_algorithm)：平面几何算法
 
 ### 2020年2月29号添加
 ---
@@ -2202,12 +2220,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2020年1月7号添加
 ---
 #### Hancel.Lin(深圳) - [GitHub](https://github.com/imlinhanchao), [博客](http://hancel.org/)
-* :white_check_mark: [国家节假日解析爬虫](https://github.com/imlinhanchao/chinese_holiday_spider_module)：从国务院网站解析获取国家节假日公布页面的节假日安排。
+* :white_check_mark: [国家节假日解析爬虫](https://github.com/imlinhanchao/chinese_holiday_spider_module)：从国务院网站解析获取国家节假日公布页面的节假日安排
 * :white_check_mark: [维基百科全站镜像](https://github.com/imlinhanchao/ngx_proxy_wiki)：通过 Nginx 反向代理制作维基百科全站镜像的配置档
 * :white_check_mark: [GitHub Page 图床](https://www.npmjs.com/package/github-picbed)：借助于 GitHub Page 和 GitHub Api 做图床 - [更多介绍](https://github.com/imlinhanchao/github-picbed)
 * :white_check_mark: [Google 翻译 node 库](https://www.npmjs.com/package/translator-promise)：通过模拟请求实现 Google 翻译功能 - [更多介绍](https://github.com/imlinhanchao/translator-promise)
-* :white_check_mark: [VitePress JS 代码预览插件](https://www.npmjs.com/package/vitepress-script-preview)：VitePress 插件，增加一个可预览 JS 代码执行结果的 markdown 容器。 - [更多介绍](https://imlinhanchao.github.io/vitepress-script-preview/)
-* :white_check_mark: [Low Code](https://www.npmjs.com/package/lc-vue3)：基于 Vue 3 的可配置低代码表单设计器与渲染器。 - [更多介绍](http://lc.hancel.org/)
+* :white_check_mark: [VitePress JS 代码预览插件](https://www.npmjs.com/package/vitepress-script-preview)：VitePress 插件，增加一个可预览 JS 代码执行结果的 markdown 容器 - [更多介绍](https://imlinhanchao.github.io/vitepress-script-preview/)
+* :white_check_mark: [Low Code](https://www.npmjs.com/package/lc-vue3)：基于 Vue 3 的可配置低代码表单设计器与渲染器 - [更多介绍](http://lc.hancel.org/)
 
 ### 2019年12月17号添加
 ---
@@ -2232,7 +2250,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2019年11月4号添加
 ---
 #### 何辉(深圳) - [Github](https://github.com/qq475742653)
-* :white_check_mark: [皕杰报表](http://www.headset.xin/BIOSREP/)：做后台 + ECharts 做前端集成演示：所有数据皆出后台报表获取，构造成 ECharts 所需要的 JSON 数组（一维数据、二维数据、三维数据等），传给前端的 ECharts，支持大屏显示、实时刷新。展示了24类，上百张 ECharts 报表
+* :x: [皕杰报表](http://www.headset.xin/BIOSREP/)：做后台 + ECharts 做前端集成演示：所有数据皆出后台报表获取，构造成 ECharts 所需要的 JSON 数组（一维数据、二维数据、三维数据等），传给前端的 ECharts，支持大屏显示、实时刷新。展示了24类，上百张 ECharts 报表
 
 ### 2019年10月13号添加
 ---
@@ -2251,20 +2269,20 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2019年7月7号添加
 ---
 #### andyesfly - [Github](https://github.com/andyesfly)
-* :clock8: [dipiper](http://dipiper.tech): 基于 Node.js 的财经数据接口包，为量化投资提供数据来源，满足金融量化分析师和学习数据分析的人在数据获取方面的需求
+* :clock8: [dipiper](http://dipiper.tech)：基于 Node.js 的财经数据接口包，为量化投资提供数据来源，满足金融量化分析师和学习数据分析的人在数据获取方面的需求
 
 ### 2019年7月5号添加
 ---
 #### ddzy(东莞) - [Github](https://github.com/ddzy)
-* :white_check_mark: [fe-necessary-book](https://github.com/ddzy/fe-necessary-book)：为前端开发者提供的`优质书籍`和程序员们的`码农长寿指南`(***pdf***)
+* :white_check_mark: [fe-necessary-book](https://github.com/ddzy/fe-necessary-book)：为前端开发者提供的`优质书籍`和程序员们的`码农长寿指南`(pdf)
 
 ### 2019年6月15号添加
 ---
 #### ICKelin(深圳) - [Github](https://github.com/ICKelin)
-* :white_check_mark: [Notr](http://www.notr.tech)：独立开发的内网穿透服务
+* :x: [Notr](http://www.notr.tech)：独立开发的内网穿透服务
 
 #### Akkariin - [Github](https://github.com/kasuganosoras), [博客](https://blog.natfrp.org/)
-- :white_check_mark: [Cloudflare Workers Blog](https://blog.natfrp.org/)：利用 Cloudflare workers 边缘计算服务和 Github Pages 实现的无服务器博客系统 - [更多介绍](https://github.com/kasuganosoras/cloudflare-worker-blog)
+- :x: [Cloudflare Workers Blog](https://blog.natfrp.org/)：利用 Cloudflare workers 边缘计算服务和 Github Pages 实现的无服务器博客系统 - [更多介绍](https://github.com/kasuganosoras/cloudflare-worker-blog)
 - :white_check_mark: [Sakura Frp](https://www.natfrp.org/)：基于 Frp 的免费内网穿透平台
 - :white_check_mark: [Pigeon](https://github.com/kasuganosoras/Pigeon)：轻量化的留言板 / 记事本 / 社交系统 / 博客
 
@@ -2309,8 +2327,8 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [WeHalo](https://github.com/aquanlerou/WeHalo)：WeHalo 简约风 的微信小程序版博客 :sparkles:
 
 #### Qeesung - [Github](https://github.com/qeesung), [微博](https://www.weibo.com/qeesuny)
-* :white_check_mark: [Image2ASCII](https://github.com/qeesung/image2ascii.git) : 图片转化为 ASCII 码的命令行工具
-* :white_check_mark: [ASCIIPlayer](https://github.com/qeesung/asciiplayer) : 图片，GIF，视屏 ASCII 转化播放命令行工具
+* :white_check_mark: [Image2ASCII](https://github.com/qeesung/image2ascii.git)：图片转化为 ASCII 码的命令行工具
+* :white_check_mark: [ASCIIPlayer](https://github.com/qeesung/asciiplayer)：图片，GIF，视屏 ASCII 转化播放命令行工具
 
 #### 袁慠棱 - [Github](https://github.com/alengYuan), [博客](http://slothindie.org/)
 * :x: [LemonTea](http://lemontea.slothindie.org/)：极简且特别的静态网站生成器 - [更多介绍](http://lemontea.slothindie.org/book/index.html)

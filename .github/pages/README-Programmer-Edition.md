@@ -16,7 +16,65 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 29 号添加
+
+#### kyle641320 - [GitHub](https://github.com/kyle641320)
+* :white_check_mark: [TMF（True Memory Fragments）](https://github.com/kyle641320/true-memory-fragments)：开源的 AI 编程辅助工具，OpenClaw 插件能在写入前指出读过的依赖源码哪里变了，让助手先重读，再决定是否改稿。另提供本地 MCP 检索 - [中文演示](https://github.com/kyle641320/true-memory-fragments/blob/master/README.zh-CN.md)
+
+#### Quei
+* :white_check_mark: [QuoteMem](https://quotemem.github.io/QuoteMem/zh/)：本地记忆工具，让 Claude Code 和 Codex 共用记忆，每条都能查到原话，修改后保留旧版；需配置对话模型 API 密钥
+
+#### junejuneli - [Github](https://github.com/junejuneli)
+* :white_check_mark: [NewRouters](https://newrouters.com/zh)：面向开发者的图片、视频生成与 Gemini 协议语言模型 API，图片和视频通过 POST /v1/tasks 异步提交再按任务 ID 查询结果，免登录可查实时模型目录 /v1/models 与公开价目 /v1/public-model-pricing，按量计费 - [接入文档](https://newrouters.com/zh/docs)
+
 ### 2026 年 12 月 28 号添加
+
+#### zichen0116 - [Github](https://github.com/zichen0116)
+* :white_check_mark: [Commit Coast](https://zichen0116.github.io/commit-coast/?lang=zh)：GitHub 贡献图生成器，输入用户名就能看到像素列车驶过一年的记录，支持本地导入 Git 日期和导出 GIF、SVG 动画 - [更多介绍](https://github.com/zichen0116/commit-coast/blob/main/README.zh-CN.md)
+
+#### BulkMail - [Github](https://github.com/bulkmail-dev)
+* :white_check_mark: [BulkMail](https://bulkmail.dev/zh/)：邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)
+
+#### XKX - [GitHub](https://github.com/S1e1K)
+* :white_check_mark: [Countersign](https://github.com/S1e1K/countersign)：需求改到一半时只重派受影响的任务。与 Superpowers 并行调度技能用同一款 GPT-6.3 Astra 跑打包和修复两道模拟题，12 对都通过验收，每对都更快、含缓存的 Token 更少 - [打包数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/packing) · [修复数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/repairs)
+* :white_check_mark: [Catchword](https://github.com/S1e1K/catchword)：按出处和读者权限交接 AI 记忆，[120 轮权限切换测试](https://github.com/S1e1K/catchword/blob/main/tests/test_memory.py)中，获授权者每次都读到最新决定，另一人的定向查询全部被拒
+* :white_check_mark: [Colophon](https://github.com/S1e1K/colophon)：发网站 ZIP 前核对验收清单，[9 个测试包](https://github.com/S1e1K/colophon/blob/main/tests/test_release.py)都能正常解压，8 个交付错误全部被拦下，只改打包顺序的正确版本通过
+
+#### kevinflynn0503 - [Github](https://github.com/kevinflynn0503)
+* :white_check_mark: [Align](https://align-site.pages.dev/)：Apple 芯片 Mac 上的编程助手工作台，用独立的 Git 工作树并行运行本机 Claude Code 和 Codex，合并前逐项查看改动 - [更多介绍](https://github.com/kevinflynn0503/align)
+
+#### jason-namehard - [GitHub](https://github.com/jason-namehard)
+* :white_check_mark: [TaskBaton](https://github.com/jason-namehard/TaskBaton)：让一个编程助手写代码，另一个在独立会话里审查，重试时分清每条回复属于哪一轮 - [五组回执实验](https://juejin.cn/post/7723987073485766656)
+
+#### 51909058-cpu - [Github](https://github.com/51909058-cpu)
+* :white_check_mark: [栖光工作室](https://github.com/51909058-cpu/ai-state-dock)：Windows 桌宠，把 Codex、Claude Code 等最多四个编程助手放进同一间小屋，谁在写代码、谁在等你确认一眼就能看到，也能投到 ESP32-P4 触屏 - [免安装试玩](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#waiting)
+
+#### xwdeshenghuo - [Github](https://github.com/xwdeshenghuo)
+* :white_check_mark: [数卡星球 Shuka Planet](https://shukaplanet.com)：AI 订阅第三方报价比价站，ChatGPT Plus/Claude/Gemini 等同规格报价按价格排序，免费价格 API 与 MCP 查询免登录可用；本站自营 Plus ¥128/月（2026-12-28 核价），自营条目有标识、不置顶 - [更多介绍](https://github.com/xwdeshenghuo/ai-subscription-price-compare)
+
+#### joinwell52 - [Github](https://github.com/joinwell52-AI)
+* :white_check_mark: [微信桥（Weixin Bridge）](https://github.com/joinwell52-AI/weixin-bridge)：开源 MCP 工具，电脑保持在线时，用个人微信继续已有的 Codex 桌面对话、查看任务进度、下载文件原件
+
+#### bearea - [GitHub](https://github.com/bearea)
+* :white_check_mark: [Glean](https://github.com/bearea/Glean)：自托管语音笔记，搜一句话就能回听原声，「每日回响」把后来的进展放回当天的待办旁 - [更多介绍](https://bearea.github.io/Glean/daily-echo-zh.html)
+
+#### 蓝天 BlueSky - [Github](https://github.com/359392475-blue-sky), [作品集](https://lowpower.me/)
+* :white_check_mark: [太长不看](https://lowpower.me/projects/too-long-to-read/)：Agent Skill（智能体技能），把长文章和文档整理成结论优先的一屏短消息，保留影响判断的条件、关键数字和风险，可用于 Codex、Claude - [源码](https://github.com/359392475-blue-sky/too-long-to-read)
+
+#### tony-sha - [GitHub](https://github.com/tony-sha)
+* :white_check_mark: [Holm](https://tony-sha.github.io/holm/zh/)：给 Claude Code / Codex 用的 macOS & iOS 原生 SwiftUI 交互外壳（Rust 核心 + 本地 SQLite），Agent 干活时调一条 MCP 就能弹出可缩放原生面板，支持截图点击打点视觉验收、分层架构拓扑图、耗时瀑布流、带自定义想法的多方案拍板卡与代码 Diff，确认后结构化 JSON 直接回传终端，MIT 开源免登录零遥测 - [更多介绍](https://github.com/tony-sha/holm)
+
+#### DODO Code 团队
+* :clock8: [Bingo 个人版](https://dodocode.top/go/m-f2fb3766a6f8c79a)：基于 OpenMinis 自研的安卓和 iPhone 编程助手，接入 GPT-6.3 Astra 后，可用 @ 选文件改代码、补测试；配置 SSH 后可连回自己的开发电脑
+
+#### ll12136 - [GitHub](https://github.com/ll12136)
+* :white_check_mark: [QuotaSlate](https://quotaslate.neonhyssop256.chatgpt.site/?lang=zh&ref=directory)：Codex 用量核对工具，在浏览器本地对多份日志去重，找出用量最高的连续 5 分钟，免费导出不含对话、代码和路径的中英文核对单，可隐藏时间；另有多报告对比版，目前只接受询价（由 Codex 辅助开发） - [试用模拟日志](https://quotaslate.neonhyssop256.chatgpt.site/tool#zh)
+
+#### CHILUN LAB - [GitHub](https://github.com/chilunlab)
+* :white_check_mark: [Chilun UI（齿轮组件库）](https://ui.chilunlab.com)：11,997 项浏览器实时交互的 React/Tailwind 前端资产与 AI 复刻提示词工作台（170 款 React+Motion 动效、842 款 Shadow DOM 纯 CSS 微动效、134 套品牌 DESIGN.md 规范、配色/图标/字体/底纹），配套零依赖 `npx chilun-ui` CLI 与 `chilun-ui-mcp` MCP 服务接入 Cursor/Claude/WorkBuddy；核心 120 款动效与全站基础资产永久 MIT 免费，50 款 Pro 扩展微件支持月付 ¥18/$5 或永久 ¥99/$29 - [源码](https://github.com/chilunlab/chilun-ui)
+
+#### TranscriptFeed - [GitHub](https://github.com/transcriptfeed)
+* :white_check_mark: [TranscriptFeed](https://transcriptfeed.com)：YouTube 字幕与视频数据 API，支持 REST 与 9 个只读工具的 Streamable HTTP MCP，返回 JSON、Markdown、SRT、纯文本与章节感知 RAG 分块；提供 90 天 100 积分免卡试用，正式包为永不过期按量积分（`$10/5K` 至 `$450/500K`，实时 `$0.90–$2.00/1K`、缓存 `0.5` 积分、确认错误与直连 RSS 为 `0` 积分） - [接口文档](https://transcriptfeed.com/docs)
 
 #### sunsiyuan - [GitHub](https://github.com/sunsiyuan)
 * :white_check_mark: [HaryAI](https://haryai.com/zh)：视频、图片和对话模型的 API，有 Seedance、可灵、Wan、DeepSeek、Claude 等，预充值、按用量扣费，能在 Claude Code、Codex、ComfyUI、n8n 里用 - [接口文档](https://haryai.com/zh/docs/api)
@@ -122,7 +180,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### stillcuriouscat - [GitHub](https://github.com/stillcuriouscat), [博客](https://stillcuriouscat.com)
 * :white_check_mark: [orchplay](https://github.com/stillcuriouscat/orchplay)：编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI - [更多介绍](https://stillcuriouscat.com/orchplay/)
-* :white_check_mark: [VoType](https://github.com/stillcuriouscat/votype)：Linux 离线语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，中英文可以混着说；开源免费，用命令行安装，支持 Ubuntu 22.04/24.04 的 Xorg 登录（不支持 Wayland）
+* :white_check_mark: [VoType](https://github.com/stillcuriouscat/votype)：Ubuntu 上的语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，一句话里能夹着说两种语言（比如西班牙语夹英语）；在自己电脑上识别、不需要显卡，开源免费，用一条命令安装，支持 Ubuntu 24.04/26.04 - [更多介绍](https://stillcuriouscat.com/votype/)
 
 #### Fruit(长沙) - [Github](https://github.com/cscxigua)
 * :white_check_mark: [水果 AI 中转站](https://www.cscxigua.com/pricing.html)：大模型 API 中转站，OpenAI 兼容，一个 Key 调 Claude、GPT、Gemini、DeepSeek；预付按量计费、余额不过期，充值 ¥6.8 / ¥34 / ¥68 / ¥136 / ¥340 五档（¥6.8 = $1），新注册不赠送额度

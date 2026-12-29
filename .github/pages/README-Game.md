@@ -4,6 +4,21 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### Qingdui
+* :white_check_mark: [潮汐邮船](https://wakeward-mail.workspace-080544.chatgpt.site/)：24 关的航线解谜游戏，收走信件后小船就不能再停在原处，得借浮标和水流规划返航路线
+
+#### Neivewang
+* :white_check_mark: [有空马聚一起](https://youkongma-redblack.neive.chatgpt.site/)：多人聚会游戏小程序，用 6 位号码加入同一局，手机同步出牌、猜数和揭晓结果。网页可先玩一局红黑牌猜人挑战，还有 18 道聚会破冰题
+
+#### Charbo - [GitHub](https://github.com/Charbo23)
+* :white_check_mark: [火花](https://spark.charbos.com/?utm_source=1c7)：装在火柴盒里的网页小游戏，一盒一世界，划一根火柴打开一盒；现有弹珠台、玩具滑雪、圣诞木头人三盒，手机电脑都能玩，免费免登录，更多游戏持续开发中
+
+#### Levin - [GitHub](https://github.com/levindong2026)
+* :white_check_mark: [Rue Express](https://levindong2026.github.io/parle-french-pronunciation-data/rue-express/)：法语问路网页游戏，按法语提示送快递，先在路口选方向，再判断门在街道哪一侧。共 24 条路线，可查看英文提示，免费免注册 - [听法语指路示例](https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/)
+
+#### pingcheng - [Github](https://github.com/pingcheng)
+* :white_check_mark: [Wickhollow](https://wickhollow.pingchengtech.com/)：免费 3D 网页肉鸽割草游戏，点开就能玩；同时点亮四座火盆灼烧全场敌人，带上会打拳的兔子，看你能撑几夜，支持中英文
+
 #### xianliflc - [GitHub](https://github.com/xianliflc)
 * :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)
 

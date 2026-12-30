@@ -16,7 +16,29 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 31 号添加
+
+#### iPwnXX - [GitHub](https://github.com/iPwnXX)
+* :white_check_mark: [Film2Doc](https://github.com/iPwnXX/Film2Doc)：开源 AI 拉片工具，把电影和剧集转成带时间码的 Markdown 文档，可离线搜画面、台词和声音，载入原片就能跳到对应镜头回看、取帧 - [在线体验](https://ipwnxx.github.io/Film2Doc/archive.html)
+
 ### 2026 年 12 月 30 号添加
+
+#### firzen - [Github](https://github.com/firzen)
+* :white_check_mark: [PocketSSH](https://pocketssh.github.io/)：在 Mac 和安卓手机上按项目管理 SSH、数据库、操作笔记和动态验证码，用自己的 S3、R2 或 OneDrive 免费加密同步，存储费用另计
+* :white_check_mark: [StoneSVN](https://stonesvn.github.io/)：同一文件里混着修复和未完成的改动时，可先搁置选中的代码行，提交修复后再恢复，免费开源，支持 macOS、Windows 和 Linux
+
+#### 沐言 AI - [GitHub](https://github.com/muyanaicode)
+* :white_check_mark: [PostPilot](https://github.com/muyanaicode/postpilot)：开源（Apache-2.0）18 平台社媒内容发布浏览器扩展与 24/7 定时排期引擎，支持国内 7 + 海外 11 平台，内置 55 个 MCP 工具、CLI、A2A 与 Skill 四入口
+* :white_check_mark: [OPC Vault](https://github.com/muyanaicode/opc-vault)：本地优先、端到端加密的一人公司/小微企业主体与账套金库（Go + Vue 3 + PWA，支持开源自托管）
+* :white_check_mark: [Paibao AI Operator](https://github.com/iPythoning/paibao-ai-operator)：开源 WordPress 外贸 B2B GEO 内容与 Article/FAQPage JSON-LD 结构化数据生成插件
+* :white_check_mark: [SSL 证书完全指南](https://www.paibaowork.com/ssl/)：中文 SSL 证书免费部署 6 条路线、故障排查与续期监控手册，附 AI 智能体提示词 - [源码](https://github.com/iPythoning/ssl-guide-zh)
+* :white_check_mark: [VibeDevOps Skill](https://github.com/iPythoning/VibeDevOps-skill)：面向 Vibe Coder 的生产级 DevOps 智能体技能（变更解释契约、密钥基线、CI 门禁与回滚预案）
+
+#### AP中转站运营者
+* :white_check_mark: [AP中转站](https://sub.ap-sub.com)：统一接入 GPT/Claude/Gemini/DeepSeek/GLM/Kimi/Qwen/MiniMax，兼容 OpenAI/Anthropic，支持 Claude Code/Codex/Cursor，按量计费的 API 中转服务
+
+#### AskPull - [GitHub](https://github.com/askpull)
+* :white_check_mark: [AskPull](https://askpull.app/)：AI 回答数据接口和 MCP，把问题发到豆包、DeepSeek、元宝、千问、Kimi、文心、ChatGPT 等平台的网页和 App，返回用户看到的回答、引用来源和搜索词，还能统计品牌被提到的比例；报价免费，按有效回答付费，每条 $0.0016 起，采集失败不收费 - [更多介绍](https://github.com/askpull/askpull)
 
 #### Anthony-Pan - [GitHub](https://github.com/Anthony-Pan)
 * :white_check_mark: [PeelCSS](https://anthony-pan.github.io/peelcss/?lang=zh)：CSS 布局调试工具，自动删减 HTML 和 CSS，逐像素复测溢出、重叠或换行，导出单个复现文件，可离线使用，也提供 Playwright 命令行版 - [源码](https://github.com/Anthony-Pan/peelcss)

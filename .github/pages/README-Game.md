@@ -2,6 +2,24 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 31 号添加
+
+#### 小满研究所
+* :white_check_mark: [十年后的亲戚](https://xiaoman-relative.surge.sh)：除夕饭桌答题小游戏，10 道题看你十年后会变成哪种长辈，8 种结果，约两分钟，能存成海报（AI 辅助开发）
+* :white_check_mark: [忙就别回来了](https://xiaoman-chat.surge.sh)：聊天式互动故事，妈妈发来三条消息，怎么回，后面就怎么走，12 种结局（AI 辅助开发）
+
+#### slimwangyue - [GitHub](https://github.com/slimwangyue)
+* :white_check_mark: [冰块铺](https://slimwangyue.itch.io/ice-block-shop)：开冰铺的网页小游戏，收来冻着东西的冰块，自己下凿取出来卖掉，每晚交租，撑过八天算赢。裂缝按落点、角度和力道当场计算，同一块冰换个地方凿，碎法就不一样。免费，无需注册，约 16 MB 就能开始；打开后在设置里换中文，itch.io 在国内有时较慢。代码、文字、模型和音乐主要由 Claude Code 写成或生成，人物头像用 Qwen-Image-Edit-2511
+
+#### superknight - [GitHub](https://github.com/superknight)
+* :white_check_mark: [一念解绳](https://github.com/user-attachments/assets/25e46630-4b1b-4225-bf39-731a6e699b51)：微信霓虹接线解谜小游戏，拖动插头消除交叉、点亮夜城，包含 1000 关与 10 种电路机制，支持好友排行。微信搜索「一念解绳」即可免费试玩
+
+#### Duck Loop Studio
+* :white_check_mark: [橡皮别掉！团队杯](https://desk-knockout-cup.deed.page/?lang=zh-CN&src=indiecn)：年会同屏对战小游戏。两人共用一台电脑，蓝队按 F、红队按 J，第一下定方向，第二下定力度，把对方的橡皮擦弹下桌。四队轮流打三场就能决出冠军。免费试玩使用固定队名，免登录，附可打印的[主持人手卡](https://desk-knockout-cup.deed.page/host.html?src=indiecn)
+
+#### Terrence - [GitHub](https://github.com/terrence1101-sudo)
+* :white_check_mark: [经纬纪元 · 五季挑战](https://github.com/terrence1101-sudo/meridian-epoch-community/blob/main/play/CHN-build.md)：策略游戏的免安装分支试玩，手头有 5 枚筹码，先决定是否派团和签约，展开结果，再看要不要花 46 预算办艺术节。共 15 种开局，开放的是试玩章节 - [更多介绍](https://github.com/terrence1101-sudo/meridian-epoch-community)
+
 ### 2026 年 12 月 30 号添加
 
 #### 1234-i

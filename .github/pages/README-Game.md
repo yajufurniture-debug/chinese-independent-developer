@@ -2,6 +2,23 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2027 年 1 月 2 号添加
+
+#### Ivan Loh - [GitHub](https://github.com/IvanLohCK)
+* :white_check_mark: [HealthPets](https://apps.apple.com/hk/app/healthpets/id6833379830)：iPhone 宠物养成游戏，授权读取「健康」中的步数后，走路就能让宠物长大，还能沿 10 条插画小径收集 40 件宝藏。英文界面，免费游玩，有可选内购和激励广告。仅在中国大陆以外的 App Store 上架，包括新加坡、马来西亚及港澳台地区。宠物插画和动画帧由 AI 生成
+
+### 2027 年 1 月 1 号添加
+
+#### J.K. Studio - [微博](https://weibo.com/u/5405647094)
+* :white_check_mark: [爱豆请就位·练习生访谈](https://idoldebut.cc/zh-Hans/onair/)：扮演偶像练习生回答三道现场访谈题，体验四种结局，网页可免费试玩，微信小游戏《爱豆请就位》完整版还可排课训练、参加月评和争取出道 - [更多介绍](https://idoldebut.cc/zh-Hans/game/)
+
+#### XiaoLr - [褪白之庭](https://xiaolr.work/)
+* :white_check_mark: [方格指挥部](https://xiaolr.work/games/grid-war-neon-command/)：单人领土策略游戏，在迷雾中侦察、分兵和争夺据点，战后可回看关键回合，用同一张地图再试另一种打法。支持中文、英语和日语
+* :white_check_mark: [深渊时途](https://xiaolr.work/games/abyss-time/)：地城探索角色扮演游戏，创建旅人、与伙伴同行，在食水和照明耗尽前决定继续深入还是返回城镇。可导出存档接着玩
+
+#### iamzhahui - [GitHub](https://github.com/iamzhahui)
+* :white_check_mark: [年到万家](https://nian.iamzhahui.cn/)：3D 新春网页游戏，在九座城里找 144 盏灯，每城点亮三盏就能集一枚印记。可邀朋友一起在西湖划船、挂灯，手机和电脑都能免费玩，无需注册（AI 辅助开发） - [更多介绍](https://github.com/iamzhahui/new-year-homecoming)
+
 ### 2026 年 12 月 31 号添加
 
 #### 小满研究所
@@ -200,7 +217,7 @@
 * :white_check_mark: [薯条建筑师 FriesCraft](https://yuzhang-zhong.github.io/mcd-fries-architect/)：浏览器 3D 物理堆叠小游戏，用薯条搭塔并在风里稳住 5 秒，Three.js + cannon-es，免安装免构建，开源 MIT - [源码](https://github.com/yuzhang-zhong/mcd-fries-architect)
 
 #### 卷死得了工作室 - [GitHub](https://github.com/Ryeblablabla)
-* :clock8: [精灵奇想物语](https://koudaiclick.com/)：像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发
+* :white_check_mark: [精灵奇想物语](https://koudaiclick.com/)：像素抓宠放置页游，图鉴收录 829 种精灵，能挂机刷闪光，也能把进化前后的精灵编进同一队爬塔。手机和电脑都能直接试玩，免费公测中，AI 辅助开发
 
 #### Anoxia Liu (Shanghai) - [GitHub](https://github.com/bobkingdom)
 * :white_check_mark: [NBA Krillion](https://nbakrillion.org/)：每日七道 NBA 球员竞猜题，为每条线索猜一名球员，答案越冷门得分越高，七次机会内争取拿到 12 分；浏览器内免费游玩，支持英文与简体中文，无需注册

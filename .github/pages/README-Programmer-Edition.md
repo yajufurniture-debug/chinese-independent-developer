@@ -16,6 +16,42 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2027 年 1 月 2 号添加
+
+#### sqa2022 - [GitHub](https://github.com/sqa2022)
+* :white_check_mark: [Agent Autotune](https://sqa2022.github.io/agent-autotune/)：回放编程智能体的重试日志，调整次数上限，查看能省多少 token、会错过哪些本来能通过的用例 - [源码](https://github.com/sqa2022/agent-autotune)
+* :white_check_mark: [Self-Evolving Frontend](https://sqa2022.github.io/self-evolving-frontend/)：让 Codex 从你确认过的界面改动中记住样式偏好，下一页复用，指定页面保留例外 - [源码](https://github.com/sqa2022/self-evolving-frontend)
+* :white_check_mark: [ReproPair](https://github.com/sqa2022/repropair)：把 Playwright 失败记录缩成回归测试，每删一步都检查旧版仍能重现故障、修复版能通过
+* :white_check_mark: [KVAdmit](https://github.com/sqa2022/kvadmit)：用 Python 回放大模型请求，比较不同 KV 缓存策略的命中率、写入次数和预填充开销，无需 GPU
+
+#### Emmet-Ray - [GitHub](https://github.com/Emmet-Ray)
+* :white_check_mark: [节奏训练](https://github.com/Emmet-Ray/a-rhythm-trainer)：面向音乐自学者的节奏训练工具，自由定义练习内容，哪里不会练哪里：击拍练习、听写练习、AI对话练习、单键节奏游戏 - [功能演示](https://github.com/Emmet-Ray/a-rhythm-trainer/blob/main/demo/README.md)
+
+### 2027 年 1 月 1 号添加
+
+#### p1z2h3H - [GitHub](https://github.com/p1z2h3H)
+* :white_check_mark: [PromptParcel](https://p1z2h3h.github.io/promptparcel/?lang=zh)：代码分包工具，给大模型发代码前，按 token 预算把完整文件分成多份 Markdown，逐份预览哪些文件能放下 - [源码](https://github.com/p1z2h3H/promptparcel)
+* :white_check_mark: [Codex Token Timeline](https://p1z2h3h.github.io/codex-token-timeline/?lang=zh)：Codex 本地日志查看器，逐轮对照输入、缓存和输出，一键定位未缓存输入增加最多的两条相邻记录 - [源码](https://github.com/p1z2h3H/codex-token-timeline)
+* :white_check_mark: [PathReef](https://p1z2h3h.github.io/pathreef/?lang=zh)：跨平台文件名检查工具，Git 克隆成功却无法检出时，可直接检查 Git 树或 ZIP 目录，找出大小写冲突和 Windows 保留名 - [源码](https://github.com/p1z2h3H/pathreef)
+
+#### williamjinq - [GitHub](https://github.com/williamjinq)
+* :white_check_mark: [Cetus](https://github.com/williamjinq/cetus)：开源 Mac 应用，给 Claude Code、Codex 等 Agent 一个长期目标，让它自己排期干活、核对效果、修订工作规则（beta），要你拍板的事可以在 Mac 或 iPhone 上批准。需先装好并登录至少一个 Agent CLI，仅支持 Apple 芯片、macOS 13 及以上 - [官网](https://cetus.run)
+
+#### Jedi-ming - [GitHub](https://github.com/Jedi-ming)
+* :white_check_mark: [HarBeacon](https://jedi-ming.github.io/harbeacon/)：HAR 瀑布图分析工具，在浏览器本地找出最慢的请求，导出耗时报告时省去域名、路径和请求内容 - [源码](https://github.com/Jedi-ming/harbeacon)
+* :white_check_mark: [CronHuddle](https://jedi-ming.github.io/cronhuddle/)：Cron 排期检查工具，填入表达式和预计耗时，查看一天里哪些任务撞车、跨夜备份占了多久、最早几点能空出半小时 - [源码](https://github.com/Jedi-ming/cronhuddle)
+* :white_check_mark: [TermFlare](https://jedi-ming.github.io/termflare/)：终端演示图生成器，把命令和输出粘进去，下载能嵌进 README 的 SVG 动画，无需录屏或执行命令 - [源码](https://github.com/Jedi-ming/termflare)
+* :white_check_mark: [VibeGit](https://github.com/Jedi-ming/vibegit)：Git 工作区快照工具，交给 AI 改代码前保存尚未提交的改动和未跟踪文件，改坏后可以取回单个文件或回到检查点 - [本地演示](https://github.com/Jedi-ming/vibegit#try-the-demo)
+
+#### windsup516 - [GitHub](https://github.com/windsup516)
+* :white_check_mark: [TraceDiff](https://github.com/windsup516/TraceDiff)：本地运行对比工具，把两次执行的调用图、每步耗时和输入输出放在一起看，还能标出改过却没跑到的 Python 代码行。单文件 HTML 可离线查看，无需数据库 - [交互实测：64 条查询排名没变，为什么重建了 9,957 节？](https://windsup516.github.io/TraceDiff/field/)
+
+#### Tianfang Han - [GitHub](https://github.com/tianfanghan)
+* :white_check_mark: [Tidegrid Mono](https://github.com/tianfanghan/tidegrid-mono)：开源编程字体，把 Monaspace 的 Texture Healing 引入 JetBrains Mono，让 m、w 借用相邻字符的留白，代码仍按列对齐。附可离线试排的 HTML，支持 VS Code 和 Cursor - [中文说明](https://github.com/tianfanghan/tidegrid-mono/blob/master/README.zh-CN.md)
+
+#### congzhangzh - [GitHub](https://github.com/congzhangzh)
+* :white_check_mark: [Soul](https://github.com/congzhangzh/soul-desktop)：轻量的 Wayland 桌面，含程序坞、菜单栏、窗口平铺、多个桌面和 12 套主题；约 4300 行 Python 加一个 C 文件，保存规则文件桌面立刻改变，打开的窗口不会关闭；目前 alpha 版，可在 Wayland 桌面中开一个窗口用 uvx soul-desktop run 试用
+
 ### 2026 年 12 月 31 号添加
 
 #### seeyouwzy-sketch - [GitHub](https://github.com/seeyouwzy-sketch)
@@ -29,6 +65,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
 * :white_check_mark: [Agent Context Diff](https://github.com/shengtenghou4-star/agent-context-diff)：同一份代码换到另一个 Git 工作树，Codex 怎么少读了一条规则？用两份启动记录对照，找出漏掉的指令文件和被截断的内容 - [复现实例](https://github.com/shengtenghou4-star/agent-context-diff#replay-the-worktree-demo)
+* :white_check_mark: [Loop Watch](https://github.com/shengtenghou4-star/opencode-loop-watch)：OpenCode 插件。遇到代理反复重跑同一套测试，在会话里输入 `/loop-recover`，把最近的失败线索交还给代理 - [社区修复案例](https://github.com/shengtenghou4-star/opencode-loop-watch/pull/2)
 
 #### 晋元网络团队（郑州） - [GitHub](https://github.com/whatmryang)
 * :white_check_mark: [AibotOps Community](https://www.jyops.cn/products/aibotops.html)：开源 Linux 运维面板，收到飞书告警后可用 AI 解读 CPU、内存和根分区占用率，从对应主机卡片打开网页 SSH 终端排查。Docker Compose 自托管，社区版最多管理 3 台主机 - [开源仓库](https://github.com/whatmryang/AibotOps-Community)
@@ -1014,6 +1051,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### LinkAGI - [Github](https://github.com/16871233)
 * :white_check_mark: [LinkAGI](https://api.linktoagi.com/)：面向开发者的 AI API 聚合服务，提供 OpenAI、Anthropic 与 Gemini 风格的接口；控制台可创建独立 API Key、查看模型价格和调用日志，支持人民币按量计费 - [使用文档](https://docs.linktoagi.com/)
+* :white_check_mark: [LinkAGI 缓存费用计算器](https://16871233.github.io/linkagi-api-starter/cache-cost.html)：输入总量、读缓存比例和输出长度，按 LinkAGI 的 Pro 或 Pro+ 单价分别算出三笔费用。中英文网页，免登录，可离线，不用上传日志 - [源码与计价说明](https://github.com/16871233/linkagi-api-starter)
 
 ### 2026 年 10 月 8 号添加
 
@@ -2368,6 +2406,8 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ---
 #### Wang Shidong - [Github](https://github.com/wsdjeg)
 * :white_check_mark: [SpaceVim](https://spacevim.org/)：模块化、支持多种编程语言的 Vim 开发环境 - [更多介绍](https://github.com/SpaceVim/SpaceVim)
+* :white_check_mark: [chat.nvim](https://nvim.chat)：在 Neovim 里直接与 AI 对话的插件，支持工具调用、SSE 流式回复与定时任务 - [更多介绍](https://wsdjeg.net/integrate-ai-chat-into-neovim/)
+* :white_check_mark: [Nova](https://github.com/wsdjeg/Nova)：chat.nvim 的 Android 客户端，手机也能连上你自建的对话服务端 - [更多介绍](https://wsdjeg.net/introducing-nova/)
 
 #### Aquanlerou - [Github](https://github.com/aquanlerou), [博客](https://blog.eunji.cn)
 * :white_check_mark: [WeHalo](https://github.com/aquanlerou/WeHalo)：WeHalo 简约风 的微信小程序版博客 :sparkles:
